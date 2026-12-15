@@ -1,0 +1,28 @@
+{
+  "command": "scripts/run_mistap.py",
+  "args": {
+    "embeddings": null,
+    "trials": 500,
+    "seed": 707,
+    "cal_trials": 500,
+    "cal_seed": 101,
+    "flag_quantile": 0.8
+  },
+  "git_commit": "669108fc528386edbfa5bc3a385472d6bda93a8f",
+  "timestamp_utc": "2026-12-15T08:14:44+00:00",
+  "embeddings_file": "dinov2-small_v2-agml-hf_224.npz",
+  "embeddings_sha256": "c42032d5389b2f82abb8caf8574d5a356218153970e1842c71dc7df3193a1b76",
+  "dataset_version": "v2-agml-hf",
+  "dataset_fingerprint": "25aa97dfbbf996e4e05ef5570a70e805542e2c10b57aa1d74f30ef06c14d31a0",
+  "model_id": "facebook/dinov2-small",
+  "model_revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "n_images": 5539,
+  "ks": [
+    5,
+    10
+  ],
+  "directions": [
+    "weed tagged as crop",
+    "crop tagged as weed"
+  ]
+}

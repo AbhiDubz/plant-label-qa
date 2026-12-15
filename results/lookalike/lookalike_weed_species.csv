@@ -1,0 +1,100 @@
+crop,k,weed_species,share_of_flagged_sets,share_of_all_sets
+Maize,3,Common Chickweed,0.16748768472906403,0.172
+Maize,3,Sugar beet,0.22167487684729065,0.157
+Maize,3,Fat Hen,0.1330049261083744,0.112
+Maize,3,Scentless Mayweed,0.12315270935960591,0.1
+Maize,3,Cleavers,0.06896551724137931,0.086
+Maize,3,Loose Silky-bent,0.08374384236453201,0.084
+Maize,3,Charlock,0.04926108374384237,0.079
+Maize,3,Common wheat,0.059113300492610835,0.066
+Maize,3,Shepherd's Purse,0.054187192118226604,0.059
+Maize,3,Small-flowered Cranesbill,0.014778325123152709,0.053
+Maize,3,Black-grass,0.024630541871921183,0.032
+Maize,5,Sugar beet,0.27358490566037735,0.21
+Maize,5,Common Chickweed,0.21226415094339623,0.178
+Maize,5,Fat Hen,0.12264150943396226,0.122
+Maize,5,Scentless Mayweed,0.07075471698113207,0.098
+Maize,5,Loose Silky-bent,0.10377358490566038,0.078
+Maize,5,Cleavers,0.05188679245283019,0.077
+Maize,5,Common wheat,0.07075471698113207,0.062
+Maize,5,Charlock,0.04245283018867924,0.061
+Maize,5,Shepherd's Purse,0.04245283018867924,0.051
+Maize,5,Small-flowered Cranesbill,0.0047169811320754715,0.039
+Maize,5,Black-grass,0.0047169811320754715,0.024
+Maize,10,Sugar beet,0.20833333333333334,0.25
+Maize,10,Common Chickweed,0.17592592592592593,0.168
+Maize,10,Scentless Mayweed,0.10648148148148148,0.116
+Maize,10,Fat Hen,0.1574074074074074,0.113
+Maize,10,Loose Silky-bent,0.11574074074074074,0.081
+Maize,10,Cleavers,0.037037037037037035,0.076
+Maize,10,Common wheat,0.08796296296296297,0.068
+Maize,10,Charlock,0.032407407407407406,0.049
+Maize,10,Shepherd's Purse,0.046296296296296294,0.04
+Maize,10,Small-flowered Cranesbill,0.018518518518518517,0.024
+Maize,10,Black-grass,0.013888888888888888,0.015
+Common wheat,3,Loose Silky-bent,0.3875598086124402,0.263
+Common wheat,3,Common Chickweed,0.14832535885167464,0.153
+Common wheat,3,Fat Hen,0.15311004784688995,0.125
+Common wheat,3,Sugar beet,0.13875598086124402,0.115
+Common wheat,3,Scentless Mayweed,0.0430622009569378,0.079
+Common wheat,3,Black-grass,0.09569377990430622,0.073
+Common wheat,3,Cleavers,0.019138755980861243,0.056
+Common wheat,3,Maize,0.009569377990430622,0.039
+Common wheat,3,Shepherd's Purse,0.004784688995215311,0.036
+Common wheat,3,Small-flowered Cranesbill,0.0,0.033
+Common wheat,3,Charlock,0.0,0.028
+Common wheat,5,Loose Silky-bent,0.3854166666666667,0.276
+Common wheat,5,Common Chickweed,0.09375,0.173
+Common wheat,5,Fat Hen,0.15625,0.128
+Common wheat,5,Black-grass,0.16666666666666666,0.114
+Common wheat,5,Sugar beet,0.14583333333333334,0.113
+Common wheat,5,Scentless Mayweed,0.03125,0.064
+Common wheat,5,Shepherd's Purse,0.005208333333333333,0.048
+Common wheat,5,Cleavers,0.005208333333333333,0.039
+Common wheat,5,Maize,0.010416666666666666,0.02
+Common wheat,5,Small-flowered Cranesbill,0.0,0.015
+Common wheat,5,Charlock,0.0,0.01
+Common wheat,10,Loose Silky-bent,0.32989690721649484,0.331
+Common wheat,10,Fat Hen,0.20103092783505155,0.149
+Common wheat,10,Common Chickweed,0.08247422680412371,0.147
+Common wheat,10,Sugar beet,0.17010309278350516,0.135
+Common wheat,10,Black-grass,0.17525773195876287,0.122
+Common wheat,10,Scentless Mayweed,0.015463917525773196,0.046
+Common wheat,10,Cleavers,0.015463917525773196,0.028
+Common wheat,10,Shepherd's Purse,0.0,0.021
+Common wheat,10,Maize,0.010309278350515464,0.015
+Common wheat,10,Small-flowered Cranesbill,0.0,0.005
+Common wheat,10,Charlock,0.0,0.001
+Sugar beet,3,Common Chickweed,0.36619718309859156,0.191
+Sugar beet,3,Fat Hen,0.2323943661971831,0.145
+Sugar beet,3,Loose Silky-bent,0.09154929577464789,0.135
+Sugar beet,3,Scentless Mayweed,0.06338028169014084,0.095
+Sugar beet,3,Cleavers,0.04225352112676056,0.091
+Sugar beet,3,Shepherd's Purse,0.056338028169014086,0.081
+Sugar beet,3,Charlock,0.02112676056338028,0.071
+Sugar beet,3,Common wheat,0.08450704225352113,0.065
+Sugar beet,3,Maize,0.02112676056338028,0.053
+Sugar beet,3,Black-grass,0.02112676056338028,0.041
+Sugar beet,3,Small-flowered Cranesbill,0.0,0.032
+Sugar beet,5,Common Chickweed,0.40725806451612906,0.261
+Sugar beet,5,Fat Hen,0.20967741935483872,0.164
+Sugar beet,5,Loose Silky-bent,0.125,0.144
+Sugar beet,5,Cleavers,0.03225806451612903,0.076
+Sugar beet,5,Scentless Mayweed,0.03225806451612903,0.074
+Sugar beet,5,Shepherd's Purse,0.04838709677419355,0.073
+Sugar beet,5,Common wheat,0.08870967741935484,0.073
+Sugar beet,5,Maize,0.016129032258064516,0.045
+Sugar beet,5,Black-grass,0.03225806451612903,0.044
+Sugar beet,5,Charlock,0.008064516129032258,0.033
+Sugar beet,5,Small-flowered Cranesbill,0.0,0.013
+Sugar beet,10,Common Chickweed,0.43137254901960786,0.302
+Sugar beet,10,Fat Hen,0.3137254901960784,0.22
+Sugar beet,10,Loose Silky-bent,0.09803921568627451,0.148
+Sugar beet,10,Common wheat,0.0784313725490196,0.085
+Sugar beet,10,Shepherd's Purse,0.013071895424836602,0.057
+Sugar beet,10,Cleavers,0.013071895424836602,0.056
+Sugar beet,10,Scentless Mayweed,0.013071895424836602,0.052
+Sugar beet,10,Black-grass,0.032679738562091505,0.041
+Sugar beet,10,Maize,0.006535947712418301,0.024
+Sugar beet,10,Charlock,0.0,0.011
+Sugar beet,10,Small-flowered Cranesbill,0.0,0.004

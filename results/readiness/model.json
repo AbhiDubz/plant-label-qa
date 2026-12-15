@@ -1,0 +1,112 @@
+{
+  "nearest": {
+    "k only": {
+      "features": [
+        "log2_k"
+      ],
+      "coef": [
+        0.05181851348841015
+      ],
+      "intercept": 0.6351869428069715,
+      "target": "balanced accuracy",
+      "fitted_on": "4500 trials, all three crops, k in (2, 3, 5, 10, 20)"
+    },
+    "tags only": {
+      "features": [
+        "loo_margin_mean",
+        "loo_margin_min",
+        "loo_accuracy",
+        "max_cross_sim",
+        "log2_k"
+      ],
+      "coef": [
+        -0.11359607569424142,
+        0.08137053701745155,
+        0.031137036111711133,
+        -0.10577082572207631,
+        0.05589078821365505
+      ],
+      "intercept": 0.7031488272375053,
+      "target": "balanced accuracy",
+      "fitted_on": "4500 trials, all three crops, k in (2, 3, 5, 10, 20)"
+    },
+    "tags + unlabeled": {
+      "features": [
+        "loo_margin_mean",
+        "loo_margin_min",
+        "loo_accuracy",
+        "max_cross_sim",
+        "unl_mean_abs_margin",
+        "unl_low_margin_share",
+        "log2_k"
+      ],
+      "coef": [
+        -0.047221277546353246,
+        0.07351640310106444,
+        0.010364258876187542,
+        -0.12334950909501413,
+        -0.6611547428084074,
+        -0.32782377993339024,
+        0.05835645648012055
+      ],
+      "intercept": 0.8562995623017009,
+      "target": "balanced accuracy",
+      "fitted_on": "4500 trials, all three crops, k in (2, 3, 5, 10, 20)"
+    }
+  },
+  "prototype": {
+    "k only": {
+      "features": [
+        "log2_k"
+      ],
+      "coef": [
+        0.04223094298465426
+      ],
+      "intercept": 0.6547502017362626,
+      "target": "balanced accuracy",
+      "fitted_on": "4500 trials, all three crops, k in (2, 3, 5, 10, 20)"
+    },
+    "tags only": {
+      "features": [
+        "loo_margin_mean",
+        "loo_margin_min",
+        "loo_accuracy",
+        "max_cross_sim",
+        "log2_k"
+      ],
+      "coef": [
+        -0.3231538653156512,
+        0.19830752157060155,
+        0.028474633640363015,
+        -0.12467783533895843,
+        0.05135687396351875
+      ],
+      "intercept": 0.7562399408246554,
+      "target": "balanced accuracy",
+      "fitted_on": "4500 trials, all three crops, k in (2, 3, 5, 10, 20)"
+    },
+    "tags + unlabeled": {
+      "features": [
+        "loo_margin_mean",
+        "loo_margin_min",
+        "loo_accuracy",
+        "max_cross_sim",
+        "unl_mean_abs_margin",
+        "unl_low_margin_share",
+        "log2_k"
+      ],
+      "coef": [
+        -0.12367566692351256,
+        0.1658060446306422,
+        0.0008124873827914842,
+        -0.1832854150273459,
+        -0.8160537378268715,
+        -0.26240166626240763,
+        0.04693424860279162
+      ],
+      "intercept": 0.9493695262012031,
+      "target": "balanced accuracy",
+      "fitted_on": "4500 trials, all three crops, k in (2, 3, 5, 10, 20)"
+    }
+  }
+}
