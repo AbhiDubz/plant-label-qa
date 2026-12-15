@@ -225,3 +225,4 @@ __marimo__/
 # Project data (images and embeddings are never committed)
 data/
 .DS_Store
+.claude/

@@ -28,31 +28,39 @@ Setting: an ag-robotics weeder uses a few-shot plant model. A farmer taps a few 
 
 Plant Seedlings Dataset, Aarhus University / University of Southern Denmark. Page: https://vision.eng.au.dk/plant-seedlings-dataset/
 - License: CC BY-SA 4.0. Use requires citing Giselsson et al. 2017, "A Public Image Database for Benchmark of Plant Seedling Classification Algorithms", arXiv:1711.05458. The README must include this citation.
-- We use **V2 nonsegmented single plants** (V1 had some multi-plant samples, which V2 removed). V1 is the Kaggle-competition version and is an acceptable fallback; record which version was used.
+- We use **V2 nonsegmented single plants** (V1 had some multi-plant samples, which V2 removed). The official download links were broken in December 2026, so the images come from the AgML copy on Hugging Face (`Project-AgML/plant_seedlings_aarhus`, 5,539 images, same count as V2), unpacked by `scripts/unpack_hf_parquet.py`. Dataset version string: `v2-agml-hf`.
 - 12 species. **Crops:** Maize, Common wheat, Sugar beet. **Weeds:** Black-grass, Charlock, Cleavers, Common Chickweed, Fat Hen, Loose Silky-bent, Scentless Mayweed, Shepherd's Purse, Small-flowered Cranesbill.
 - Expected layout: `data/raw/plant-seedlings/<Species>/*.png`. Folder names vary by version, so `src/plant_label_qa/config.py` matches them after normalising (lowercase, letters only). Run `uv run python scripts/check_dataset.py` to validate.
 - **Leakage caveat:** the dataset has about 960 unique plants imaged at several growth stages, so the same physical plant can appear in several images. We know of no plant-ID metadata. A tag and a query may therefore be the same plant, which would inflate accuracy. This must be stated as a limitation unless we find a way to group images by plant (check filenames/metadata in the archive first).
 - `data/` is gitignored. Never commit images or embeddings.
 
-## Pipeline (weekend 1)
+## Status (15 December 2026)
 
-1. **Embed once.** `scripts/embed_dataset.py`: run every image through DINOv2, L2-normalise and save to `data/embeddings/` (`.npz` with `emb` = L2-normalised CLS token, raw `cls` and `patch_mean`, `species`, `paths`, and run metadata; a `.json` sidecar repeats the metadata). The model revision is pinned in `embed.py`. Preprocessing resizes the whole image to 224×224 with no centre crop. Load with `plant_label_qa.embed.load_embeddings`. Everything downstream reads this file and never touches images.
-2. **Few-shot baseline.** Pick one crop species and treat all 11 others as "weed" (the other two crops included). Tag k crop and k weed images at random and classify the rest by cosine similarity with two rules: `nearest` (1-NN to any tag) and `prototype` (nearest class mean). Sweep k (e.g. 1, 2, 3, 5, 10, 20).
-3. **Evaluation.** Hundreds of seeded random trials per (crop, k, rule). Per trial:
-   - crop-kill rate = true crop predicted weed / true crop
-   - weed-miss rate = true weed predicted crop / true weed
-   Tagged images are excluded from scoring.
-4. **Checks**
-   - **a. Look-alike warning:** flag crop/weed tag pairs whose cosine similarity is too high. Show that flagged tag sets have higher crop-kill than unflagged ones, using a threshold set on calibration trials.
-   - **b. Tag-next suggestions (headline chart):** suggest the untagged plants the model is least sure of (smallest margin between crop and weed similarity). Run 10 rounds of adding the suggested tag vs adding a random tag, paired on the same starting tags. Plot crop-kill and weed-miss per round with intervals.
-   - **c. Readiness score:** estimate quality from the tags alone (no ground truth on untagged plants), e.g. leave-one-out accuracy among tags and crop-vs-weed separation. Plot it against actual accuracy across trials and report rank correlation (Spearman) with an interval.
-   - **Bonus, missing-weed detector:** leave one weed species out of the tags entirely and flag clusters of untagged plants unlike every tag. Report how well the flagged group recovers the held-out species.
+Weekend 1 and the demo are built and run on real data. Full tables: `results/RESULTS.md`. What the runs showed:
 
-## Weekend 2
+- **Baseline:** nearest tag is the default classifier (crop-kill keeps falling with more tags; class average stalls for maize and sugar beet). This was decided from the baseline run before the other experiments.
+- **Tag-next:** the crop/weed mix of the tags matters far more than which plant is picked. Least-sure suggestions are almost all weeds; they give small ranking gains and no consistent gain once every other tag is a crop.
+- **Look-alike:** flagged sets are not clearly worse when tags are correct. The check is useful for catching a crop plant mis-tapped as weed.
+- **Readiness:** for nearest tag the score is no better than counting tags; for class average it adds signal.
+- **Missing-weed detector (bonus):** does not work (alerts in every control trial).
 
-- Streamlit tap-to-tag demo (`app/`), using precomputed embeddings
-- README with charts, method, results (from `results/` only), limitations and dataset citation
-- A short demo video
+Not done: the demo video, and a screenshot of the app for the README.
+
+## Pipeline
+
+1. **Embed once.** `scripts/embed_dataset.py` writes `data/embeddings/dinov2-small_v2-agml-hf_224.npz` (`emb` = L2-normalised CLS token, raw `cls` and `patch_mean`, `species`, `paths`, run metadata) plus a `.json` sidecar. The model revision is pinned in `embed.py`. Preprocessing resizes the whole image to 224×224 with no centre crop. Load with `plant_label_qa.embed.load_embeddings`.
+2. **Baseline** (`run_baseline.py`, seed 0): one crop vs the 11 other species; k crop + k weed random tags; `nearest` and `prototype` (shown to readers as "class average") rules; k in 1, 2, 3, 5, 10, 20; 500 trials each.
+3. **Tag-next** (`run_tagnext.py`, seed 606): half the plants held out for scoring; start from 2+2 tags; 10 rounds; five strategies (see `checks/suggest.py`); records crop-kill, weed-miss and AUROC. Seeds 404 and 505 were pilots used while designing the strategies. Do not report from them, and do not redesign against seed 606.
+4. **Look-alike** (`run_lookalike.py`, calibration seed 101, evaluation seed 202) and **mis-tap** (`run_mistap.py`, seed 707).
+5. **Readiness** (`run_readiness.py`, seed 303): leave-one-crop-out linear score; always compare against the "k only" control and report same-size correlations.
+6. **Missing-weed detector** (`run_novelty.py`, seed 808; 10-tag sensitivity run seed 809).
+7. **Report** (`make_report.py`): formats `results/**` into `results/RESULTS.md`. The README quotes only numbers that appear there.
+
+If a method is changed after seeing results, rerun the reported numbers on a seed that the change never looked at, and say so in the README.
+
+## Demo
+
+`app/streamlit_app.py` renders; all logic is in `src/plant_label_qa/demo.py` (`assess`). Each check in the app carries a caption with what the experiments found about it. If results change, update those captions.
 
 ## Repo layout
 
@@ -60,33 +68,39 @@ Plant Seedlings Dataset, Aarhus University / University of Southern Denmark. Pag
 src/plant_label_qa/   library code (importable, tested)
   config.py           paths, species list, crop set, name normalisation
   data.py             dataset index: image paths + species labels
-  embed.py            DINOv2 loading + batch embedding (MPS/CPU)
-  fewshot.py          tag sampling + nearest / prototype classifiers
-  metrics.py          crop-kill, weed-miss, intervals
-  runinfo.py          provenance for output sidecars (commit, hashes, args)
+  embed.py            DINOv2 loading, batch embedding, save/load
+  fewshot.py          tag sampling + nearest / prototype margins
+  metrics.py          crop-kill, weed-miss, AUROC, bootstrap intervals
+  experiments.py      shared trial runner, summaries, run.json writer
+  runinfo.py          provenance (commit, hashes, args)
   checks/             lookalike.py, suggest.py, readiness.py, novelty.py
-  plots.py            shared Matplotlib style + figure helpers
-scripts/              thin CLI entry points; each writes to results/
-app/                  Streamlit demo (weekend 2)
-tests/                pytest; use small synthetic embeddings, never real data
+  demo.py             everything the app shows, computed from a tag set
+  plots.py            Matplotlib style, palette, figure header
+scripts/              one CLI per experiment; each writes to results/
+app/                  Streamlit demo
+tests/                pytest on synthetic embeddings, never real data
 data/                 gitignored: raw images, embeddings
-results/              JSON/CSV outputs + figures; every README number traces here
+results/              per-trial data, summaries, figures, RESULTS.md
 ```
 
 ## Conventions
 
-- Library code goes in `src/plant_label_qa`. Scripts parse args, call library functions and write outputs. No logic lives only in a script.
-- Every script takes `--seed` and writes a JSON sidecar with its args, git commit, dataset version, embedding file hash and timestamp next to its output.
-- Use `numpy.random.Generator` passed explicitly. No global `np.random.seed`.
-- Vectorise the trial loops with NumPy. Embeddings are small (~5k × 384), so hundreds of trials should take seconds, not minutes.
-- Figures: save PNG (and SVG for the README) to `results/figures/`, and label axes with units/definitions (e.g. "crop-kill rate (crop predicted weed)").
+- Library code goes in `src/plant_label_qa`. Scripts parse args, call library functions and write outputs.
+- Every script takes `--seed` and writes `run.json` (args, git commit, dataset version, embedding hash, timestamp) next to its outputs.
+- Use `numpy.random.Generator` passed explicitly (`experiments.trial_rng`). No global seeding.
+- Charts: `plots.apply_style()`, `plots.header()` for title, subtitle and legend; at most three colours (blue, orange, aqua) plus line style or marker for a fourth series; PNG to `results/figures/`. Look at every figure after generating it.
+- Reader-facing names: "nearest tag" and "class average" for the rules; "crop-kill" and "weed-miss" for the errors.
 
 ## Commands
 
 ```bash
-uv sync                                   # install deps into .venv
-uv run python scripts/check_dataset.py    # validate the download
-uv run pytest                             # tests
-uv run python scripts/embed_dataset.py --dataset-version v2                  # step 1: embed all images
-uv run python scripts/embed_dataset.py --dataset-version v2 --per-species 5  # quick smoke run
+uv sync                                                              # install deps
+uv run pytest                                                        # tests (no dataset needed)
+uv run python -I scripts/unpack_hf_parquet.py --src data/raw/hf-agml  # parquet -> species folders
+uv run python scripts/check_dataset.py --open-all                    # validate images
+uv run python scripts/embed_dataset.py --dataset-version v2-agml-hf  # embed all images
+uv run python scripts/run_baseline.py                                # then run_tagnext, run_lookalike,
+                                                                     # run_mistap, run_readiness, run_novelty
+uv run python scripts/make_report.py                                 # rebuild results/RESULTS.md
+uv run streamlit run app/streamlit_app.py                            # demo
 ```

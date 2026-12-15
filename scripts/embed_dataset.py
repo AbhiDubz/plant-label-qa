@@ -30,7 +30,7 @@ from plant_label_qa.runinfo import base_metadata, dataset_fingerprint, file_sha2
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--dataset-version", required=True, choices=["v2", "v1-kaggle"],
+    ap.add_argument("--dataset-version", required=True, choices=["v2", "v2-agml-hf", "v1-kaggle"],
                     help="which archive is in --root (recorded in the output)")
     ap.add_argument("--root", type=Path, default=RAW_DIR)
     ap.add_argument("--out", type=Path, default=None, help="output .npz path")
