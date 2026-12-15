@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tag check</title>
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body data-mode="crop">
+
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <nav class="rail" aria-label="Tagging tool">
+    <p class="status" id="status" aria-hidden="true"></p>
+    <div class="modes" role="radiogroup" aria-label="What a tap does">
+      <button class="mode" data-mode="crop" role="radio" aria-checked="true">
+        <span class="mode-name">Crop</span><kbd>C</kbd>
+      </button>
+      <button class="mode" data-mode="weed" role="radio" aria-checked="false">
+        <span class="mode-name">Weed</span><kbd>W</kbd>
+      </button>
+      <button class="mode" data-mode="erase" role="radio" aria-checked="false">
+        <span class="mode-name">Erase</span><kbd>E</kbd>
+      </button>
+    </div>
+    <button class="sheet-toggle" id="sheet-toggle" aria-expanded="false" aria-controls="panel">
+      Checks<span id="sheet-count"></span>
+    </button>
+  </nav>
+
+  <main class="field" aria-label="Plants in the field">
+    <div class="sheet" id="field"></div>
+  </main>
+
+  <aside class="panel" id="panel" aria-label="Checks before you run">
+    <header class="panel-head">
+      <div class="title-row">
+        <h1>Before you run</h1>
+        <span class="busy" id="busy" hidden>Checking</span>
+        <button class="plain sheet-close" id="sheet-close">Done</button>
+      </div>
+      <label class="field-pick">Crop in this field
+        <span class="select"><select id="crop"></select></span>
+      </label>
+    </header>
+
+    <p class="notice" id="notice" hidden></p>
+
+    <section id="start" class="block">
+      <p class="lead">Pick <b>Crop</b> or <b>Weed</b>, then tap plants.</p>
+      <p class="quiet">Tag at least one of each and the checks appear here.</p>
+    </section>
+
+    <section id="summary" class="block" hidden>
+      <div class="counts">
+        <p class="count count-crop"><b id="n-crop">0</b> crop</p>
+        <p class="count count-weed"><b id="n-weed">0</b> weed</p>
+      </div>
+      <p class="advice" id="advice" hidden></p>
+    </section>
+
+    <section id="accuracy" class="block" hidden>
+      <h2>Estimated accuracy</h2>
+      <p class="figure" id="accuracy-value"></p>
+      <p class="quiet" id="accuracy-note"></p>
+    </section>
+
+    <section id="issues" class="block" hidden>
+      <h2 id="issues-title">Check these tags</h2>
+      <p class="quiet" id="issues-none">No tag stands out. That is not proof they are all right.</p>
+      <ul class="issue-list" id="issue-list"></ul>
+    </section>
+
+    <section id="next" class="block" hidden>
+      <h2>Tag next</h2>
+      <p class="quiet">The machine is least sure about these. Tap to tag them.</p>
+      <div class="mini-grid" id="next-grid"></div>
+    </section>
+
+    <section id="unknown" class="block" hidden>
+      <h2>Unlike any tag</h2>
+      <p class="quiet" id="unknown-note"></p>
+      <div class="mini-grid" id="unknown-grid"></div>
+    </section>
+
+    <section id="preview" class="block" hidden>
+      <label class="switch">
+        <input type="checkbox" id="preview-toggle">
+        <span class="switch-track" aria-hidden="true"></span>
+        Show what the machine would do
+      </label>
+      <p class="quiet" id="preview-note"></p>
+    </section>
+
+    <details class="block fold" id="truth">
+      <summary>Answer key (demo only)</summary>
+      <div id="truth-body">
+        <p class="quiet">Tag one crop plant and one weed first.</p>
+      </div>
+    </details>
+
+    <details class="block fold">
+      <summary>How reliable are these checks?</summary>
+      <p><b>Estimated accuracy</b> was off by 5 to 9 points on average in tests. With the
+        nearest-tag setting it was no better than counting your tags.</p>
+      <p><b>Look-alike tags</b> did not make results clearly worse when every tag was right.
+        They are worth a look because they often point at a crop plant tagged as weed.</p>
+      <p><b>Tags the others disagree with</b> catch most mis-taps, but 19% to 39% of correct
+        tags also trip it.</p>
+      <p><b>Tag next</b> suggestions are almost always weeds. Keep adding crop tags too: tag
+        sets heavy on weeds killed far more crop.</p>
+      <p><b>Unlike any tag</b> is weak. It found a group in every trial, even when every
+        species had been tagged.</p>
+    </details>
+
+    <details class="block fold" id="settings">
+      <summary>Field settings</summary>
+      <label class="row">Classify plants by
+        <span class="select"><select id="rule">
+          <option value="nearest">Nearest tag</option>
+          <option value="prototype">Class average</option>
+        </select></span>
+      </label>
+      <label class="row">Plants in the field
+        <span class="select"><select id="size"></select></span>
+      </label>
+      <label class="row">Field number
+        <input id="seed" type="number" min="0" max="9999" inputmode="numeric">
+      </label>
+      <button class="plain" id="clear">Clear all tags</button>
+      <p class="quiet">Images: Plant Seedlings Dataset, Aarhus University, CC BY-SA 4.0.</p>
+    </details>
+  </aside>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

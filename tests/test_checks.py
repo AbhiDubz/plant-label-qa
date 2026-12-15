@@ -164,3 +164,48 @@ def test_demo_assessment_end_to_end(data):
     a = assess(E, field_idx, tags, "nearest")
     assert a.suspicious_tags and a.suspicious_tags[0][0] == int(idx[0])
     assert any("more crop" in s for s in a.advice)
+
+
+def test_web_request_validation():
+    from plant_label_qa.webapi import parse_request
+    ok = parse_request({"crop": "Maize", "tags": {"3": "crop", "9": "weed"}}, n_total=100)
+    assert ok.tags == {3: True, 9: False} and ok.rule == "nearest" and ok.size == 600
+    for bad in ({"crop": "Rice"}, {"crop": "Maize", "rule": "magic"},
+                {"crop": "Maize", "size": 601}, {"crop": "Maize", "seed": -1},
+                {"crop": "Maize", "tags": {"100": "crop"}}, {"crop": "Maize", "tags": {"1": "tree"}},
+                {"crop": "Maize", "tags": {"x": "crop"}}, {"crop": "Maize", "tags": [1, 2]}):
+        with pytest.raises(ValueError):
+            parse_request(bad, n_total=100)
+
+
+def test_web_payloads(data, monkeypatch):
+    from plant_label_qa import webapi
+    E, species = data
+    species = np.where(species == "s0", "Maize", species)
+    y = crop_labels(species, "Maize")
+    monkeypatch.setattr(webapi, "FIELD_SIZES", (120,))
+    req0 = webapi.parse_request({"crop": "Maize", "size": 120, "tags": {}}, len(E))
+    empty = webapi.assess_payload(E, req0, None, None)
+    assert not empty["ready"] and empty["predictions"] == {}
+    assert webapi.truth_payload(E, species, req0) == {"ready": False}
+
+    field, order = webapi.field_plants(len(E), 120, 7)
+    assert sorted(order) == list(field) and len(set(order)) == 120
+    crop = [int(i) for i in field if y[i]][:3]
+    weeds = [int(i) for i in field if not y[i]]
+    weed = weeds[:: len(weeds) // 6][:6]  # spread over every weed species
+    tags = {str(i): "crop" for i in crop} | {str(i): "weed" for i in weed}
+    req = webapi.parse_request({"crop": "Maize", "size": 120, "tags": tags}, len(E))
+    out = webapi.assess_payload(E, req, None, None)
+    assert out["ready"] and (out["n_crop"], out["n_weed"]) == (3, 6)
+    assert len(out["predictions"]) == 120 - 9
+    assert out["predicted_crop"] + out["predicted_weed"] == 120 - 9
+    assert len(out["suggestions"]) == 6 and not {s["id"] for s in out["suggestions"]} & set(map(int, tags))
+    import json
+    json.dumps(out)  # every value must be plain JSON
+
+    truth = webapi.truth_payload(E, species, req)
+    assert truth["ready"] and truth["crop_kill"] == 0.0 and truth["weed_miss"] == 0.0
+    assert sum(r["plants"] for r in truth["species"]) == 120 - 9
+    assert sum(r["tags"] for r in truth["species"]) <= 9
+    json.dumps(truth)

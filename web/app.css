@@ -1,0 +1,434 @@
+/* Tag check
+   Photos edge to edge on black, like a contact sheet; white tool surfaces.
+   Tokens come in three layers: primitive values, semantic roles, component settings.
+   Components below use only semantic and component tokens. */
+
+:root {
+  /* ---------- 1. Primitive tokens: raw values ---------- */
+  --black: #000;
+  --white: #fff;
+  --grey-900: #2b2b2b;
+  --grey-700: #3d424a;
+  --grey-300: #c9ccd1;
+  --blue-600: #0f3fd4;    /* white text on it: 7.8:1 */
+  --blue-500: #2f6bff;    /* brighter; for marks on photos and black */
+  --orange-500: #ff6a13;  /* black text on it: 7.3:1 */
+  --yellow-400: #ffd60a;  /* black text on it: 14.9:1 */
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --size-xs: 12px;
+  --size-sm: 14px;
+  --size-md: 16px;
+  --size-lg: 18px;
+  --size-xl: 21px;
+  --size-2xl: 28px;
+  --size-3xl: 48px;
+
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-full: 999px;
+  --stroke: 2px;
+  --fast: 120ms;
+
+  --family-text: "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif;
+  --family-narrow: "Avenir Next Condensed", "Avenir Next", "Arial Narrow", system-ui, sans-serif;
+
+  /* ---------- 2. Semantic tokens: what a value is for ---------- */
+  --surface: var(--white);
+  --sheet-bg: var(--black);            /* behind the photos */
+  --photo-loading: var(--grey-900);
+  --text: var(--black);
+  --text-quiet: var(--grey-700);       /* 10:1 on white */
+  --text-on-dark: var(--white);
+  --border: var(--grey-300);
+  --border-strong: var(--black);
+  --focus: var(--black);
+  --focus-on-photo: var(--white);
+
+  --crop: var(--blue-600);             /* filled controls and labels */
+  --crop-mark: var(--blue-500);        /* frames and bars on photos */
+  --on-crop: var(--white);
+  --weed: var(--orange-500);
+  --on-weed: var(--black);
+  --check: var(--yellow-400);          /* "look at this tag" */
+  --on-check: var(--black);
+
+  --touch: 44px;                       /* smallest tap target */
+
+  /* ---------- 3. Component tokens ---------- */
+  --rail-width: 104px;
+  --panel-width: 348px;
+  --mode-height: 80px;
+  --tile-min: 132px;
+  --tile-gap: var(--space-2);          /* 8 px: a mis-tap is a wrong tag */
+  --frame-width: 5px;
+  --stake-band: 9px;
+  --control-height: var(--touch);
+  --thumb-size: 58px;
+  --switch-width: 52px;
+  --switch-height: 30px;
+  --switch-knob: 20px;
+}
+
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; overflow: hidden; }
+body {
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 1fr) var(--panel-width);
+  grid-template-rows: minmax(0, 1fr);  /* one row, exactly the screen height */
+  height: 100dvh;
+  background: var(--surface);
+  color: var(--text);
+  font: 400 var(--size-md)/1.45 var(--family-text);
+  -webkit-text-size-adjust: 100%;
+}
+button, select, input { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+[hidden] { display: none !important; }
+.sr-only {
+  position: absolute; left: 0; top: 0; width: 1px; height: 1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.rail, .field, .panel { min-height: 0; }
+
+/* ---------------------------------------------------------------- rail: what a tap does */
+.rail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-right: 1px solid var(--border);
+}
+.modes { display: flex; flex-direction: column; gap: var(--space-2); }
+
+/* Mode button states: default, hover, pressed, chosen, focus. */
+.mode {
+  position: relative;
+  height: var(--mode-height);
+  padding: 0;
+  border: var(--stroke) solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  font: 600 var(--size-xl)/1 var(--family-narrow);
+  transition: transform var(--fast) ease-out;
+}
+.mode::before {            /* a bar in the colour the button tags with */
+  content: "";
+  position: absolute;
+  left: var(--space-3); right: var(--space-3); bottom: var(--space-3);
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--border-strong);
+}
+.mode[data-mode="crop"]::before { background: var(--crop); }
+.mode[data-mode="weed"]::before { background: var(--weed); }
+.mode[data-mode="erase"]::before {
+  height: 0; background: none; border-top: var(--stroke) dashed var(--border-strong);
+}
+.mode-name { position: relative; top: -6px; }
+.mode kbd {
+  position: absolute;
+  top: var(--space-2); right: var(--space-2);
+  font: 500 var(--size-xs)/1 var(--family-text);
+  color: var(--text-quiet);
+}
+@media (hover: hover) { .mode:hover { background: color-mix(in srgb, var(--border) 35%, var(--surface)); } }
+.mode:active { transform: scale(0.96); }
+.mode[aria-checked="true"] { border-color: transparent; }
+.mode[aria-checked="true"]::before { background: currentColor; border-color: currentColor; }
+.mode[aria-checked="true"] kbd { color: inherit; }
+.mode[data-mode="crop"][aria-checked="true"] { background: var(--crop); color: var(--on-crop); }
+.mode[data-mode="weed"][aria-checked="true"] { background: var(--weed); color: var(--on-weed); }
+.mode[data-mode="erase"][aria-checked="true"] { background: var(--border-strong); color: var(--text-on-dark); }
+@media (hover: none) { .mode kbd { display: none; } }
+.status, .sheet-toggle, .sheet-close { display: none; }
+
+/* ---------------------------------------------------------------- field: the contact sheet */
+.field { overflow-y: auto; background: var(--sheet-bg); overscroll-behavior: contain; }
+/* The grid sits inside the scroller so its rows keep their natural height. */
+.sheet {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--tile-min), 1fr));
+  gap: var(--tile-gap);
+  padding: var(--tile-gap);
+}
+
+/* Plant tile states: default, hover, pressed, focus, tagged crop, tagged weed,
+   needs a check, found (after "Show"), plus the machine's guess when previewing. */
+.plant {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;           /* space is reserved before the photo loads */
+  padding: 0;
+  border: 0;
+  background: var(--photo-loading);
+  overflow: hidden;
+}
+.plant img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (hover: hover) { .plant:hover img { filter: brightness(1.12); } }
+.plant:active img { filter: brightness(0.85); }
+.plant:focus-visible { outline: 4px solid var(--focus-on-photo); outline-offset: -4px; z-index: 1; }
+
+/* A tag is a frame plus a stake label, so it never rests on colour alone:
+   crop has a solid frame and a square label, weed a dashed frame and a notched label. */
+.plant.is-crop::after, .plant.is-weed::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: var(--frame-width) solid var(--crop-mark);
+  pointer-events: none;
+}
+.plant.is-weed::after { border: var(--frame-width) dashed var(--weed); }
+.stake {
+  position: absolute;
+  top: var(--space-3); left: 0;
+  display: none;
+  padding: 5px 10px 5px var(--space-2);
+  border-left: var(--stake-band) solid var(--crop-mark);
+  background: var(--surface);
+  color: var(--text);
+  font: 700 var(--size-md)/1 var(--family-narrow);
+}
+.plant.is-crop .stake, .plant.is-weed .stake { display: block; }
+.plant.is-weed .stake {
+  border-left-color: var(--weed);
+  padding-right: 18px;
+  clip-path: polygon(0 0, 100% 0, calc(100% - var(--stake-band)) 50%, 100% 100%, 0 100%);
+}
+.plant.just-tagged .stake { animation: stake-in var(--fast) ease-out; }
+@keyframes stake-in { from { transform: translateX(-100%); } }
+.flag {
+  position: absolute;
+  left: 0; bottom: var(--space-3);
+  display: none;
+  padding: var(--space-1) var(--space-2);
+  background: var(--check);
+  color: var(--on-check);
+  font: 700 var(--size-sm)/1 var(--family-narrow);
+}
+.plant.needs-check .flag { display: block; }
+.guess {
+  position: absolute;
+  right: 0; bottom: 0;
+  display: none;
+  padding: 3px 7px;
+  font: 600 var(--size-xs)/1.1 var(--family-narrow);
+}
+body.show-guess .plant.guess-crop .guess { display: block; background: var(--crop); color: var(--on-crop); }
+body.show-guess .plant.guess-weed .guess { display: block; background: var(--weed); color: var(--on-weed); }
+.plant.found { outline: 6px solid var(--check); outline-offset: -6px; z-index: 2; }
+
+/* ---------------------------------------------------------------- panel: before you run */
+.panel {
+  overflow-y: auto;
+  padding: var(--space-5) var(--space-5) var(--space-7);
+  border-left: 1px solid var(--border);
+  overscroll-behavior: contain;
+}
+.panel h1 { margin: 0; font: 600 var(--size-2xl)/1.1 var(--family-narrow); }
+.panel h2 { margin: 0 0 var(--space-1); font: 600 var(--size-lg)/1.25 var(--family-text); }
+.panel p { margin: 0 0 var(--space-2); }
+.block { margin-top: var(--space-5); }
+.panel-head { padding-bottom: var(--space-4); border-bottom: var(--stroke) solid var(--border-strong); }
+.title-row { display: flex; align-items: baseline; gap: var(--space-3); margin-bottom: var(--space-3); }
+.busy { font-size: var(--size-sm); color: var(--text-quiet); }
+.field-pick, .row { display: grid; gap: var(--space-1); font-size: var(--size-sm); color: var(--text-quiet); }
+.row { margin-bottom: var(--space-3); }
+.lead { font: 500 var(--size-xl)/1.3 var(--family-text); }
+.quiet { color: var(--text-quiet); font-size: var(--size-sm); line-height: 1.4; }
+.notice { margin-top: var(--space-4); padding: var(--space-3); background: var(--border-strong); color: var(--text-on-dark); }
+
+/* Select and number field states: default, hover, focus. */
+.select { position: relative; display: block; }
+.select::after {           /* a drawn chevron in place of the system arrow */
+  content: "";
+  position: absolute;
+  right: var(--space-4); top: 50%;
+  width: 9px; height: 9px;
+  border-right: var(--stroke) solid var(--text);
+  border-bottom: var(--stroke) solid var(--text);
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+}
+select, input[type="number"] {
+  width: 100%;
+  height: var(--control-height);
+  padding: 0 var(--space-3);
+  border: var(--stroke) solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  color: var(--text);
+  font: 500 var(--size-md)/1 var(--family-text);
+}
+select { appearance: none; -webkit-appearance: none; padding-right: var(--space-7); }
+
+.counts { display: flex; gap: var(--space-6); }
+.count { margin: 0; font: 500 var(--size-md)/1.2 var(--family-text); }
+.count b {
+  display: block;
+  width: max-content;
+  min-width: 34px;
+  margin-bottom: var(--space-1);
+  padding-bottom: 2px;
+  border-bottom: 6px solid var(--crop-mark);
+  font: 600 var(--size-3xl)/1 var(--family-narrow);
+}
+.count-weed b { border-bottom: 6px dashed var(--weed); }
+.advice { margin-top: var(--space-4) !important; padding-left: var(--space-3); border-left: 6px solid var(--check); }
+.figure { margin-bottom: var(--space-1) !important; font: 600 var(--size-3xl)/1 var(--family-narrow); }
+
+.issue-list { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; gap: var(--space-3); }
+.issue { display: grid; grid-template-columns: auto 1fr; gap: var(--space-3); align-items: center; }
+.issue-thumbs { display: flex; gap: 3px; }
+.issue-thumbs img { display: block; width: var(--thumb-size); height: var(--thumb-size); object-fit: cover; }
+.issue-thumbs img.t-crop { border-bottom: var(--frame-width) solid var(--crop-mark); }
+.issue-thumbs img.t-weed { border-bottom: var(--frame-width) dashed var(--weed); }
+.issue p { margin: 0 0 var(--space-1); font-size: var(--size-sm); line-height: 1.3; }
+
+/* Plain button states: default, hover, pressed, focus. */
+.plain {
+  min-height: var(--control-height);
+  padding: 0 var(--space-4);
+  border: var(--stroke) solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  font: 500 var(--size-sm)/1 var(--family-text);
+}
+@media (hover: hover) { .plain:hover { background: color-mix(in srgb, var(--border) 35%, var(--surface)); } }
+.plain:active { background: var(--border-strong); color: var(--text-on-dark); }
+
+.mini-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-1); margin-top: var(--space-3); }
+.mini-grid .stake { top: 6px; padding: var(--space-1) var(--space-2) var(--space-1) 6px; border-left-width: 7px; font-size: var(--size-sm); }
+.mini-grid .plant.is-weed .stake { padding-right: 15px; }
+.mini-grid .lean {
+  position: absolute; left: 0; bottom: 0;
+  padding: 3px 6px;
+  background: var(--surface); color: var(--text);
+  font: 500 var(--size-xs)/1.1 var(--family-text);
+}
+.mini-grid .plant.is-crop .lean, .mini-grid .plant.is-weed .lean { display: none; }
+
+/* Switch states: off, on, focus. */
+.switch { position: relative; display: flex; align-items: center; gap: var(--space-3); min-height: var(--touch); font-weight: 500; cursor: pointer; }
+.switch input { position: absolute; left: 0; top: 0; opacity: 0; width: 1px; height: 1px; }
+.switch-track {
+  position: relative;
+  flex: none;
+  width: var(--switch-width); height: var(--switch-height);
+  border: var(--stroke) solid var(--border-strong);
+  border-radius: var(--radius-full);
+  background: var(--surface);
+}
+.switch-track::after {
+  content: "";
+  position: absolute;
+  top: 3px; left: 3px;
+  width: var(--switch-knob); height: var(--switch-knob);
+  border-radius: 50%;
+  background: var(--border-strong);
+  transition: transform var(--fast) ease-out;
+}
+.switch input:checked + .switch-track { background: var(--border-strong); }
+.switch input:checked + .switch-track::after { transform: translateX(calc(var(--switch-width) - var(--switch-height))); background: var(--surface); }
+.switch input:focus-visible + .switch-track { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+.fold { margin-top: var(--space-5); padding-top: var(--space-3); border-top: 1px solid var(--border); }
+.fold + .fold { margin-top: var(--space-3); }
+.fold summary { min-height: var(--touch); display: flex; align-items: center; gap: var(--space-2); font: 600 var(--size-md)/1.3 var(--family-text); cursor: pointer; list-style: none; }
+.fold summary::-webkit-details-marker { display: none; }
+.fold summary::before {    /* plus when closed, minus when open */
+  content: "+";
+  flex: none;
+  width: 1ch;
+  font: 500 var(--size-xl)/1 var(--family-text);
+}
+.fold[open] summary::before { content: "\2212"; }
+.fold[open] summary { margin-bottom: var(--space-2); }
+.fold p { font-size: var(--size-sm); line-height: 1.45; }
+.fold .plain { margin: var(--space-1) 0 var(--space-4); }
+
+.key { display: flex; gap: var(--space-6); margin-bottom: var(--space-2); }
+.key p { margin: 0; font-size: var(--size-sm); }
+.key b { display: block; font: 600 var(--size-2xl)/1.1 var(--family-narrow); }
+table.species { width: 100%; margin-top: var(--space-3); border-collapse: collapse; font-size: var(--size-sm); }
+table.species th { padding: var(--space-1) 0; border-bottom: var(--stroke) solid var(--border-strong); text-align: left; font-weight: 600; }
+table.species td { padding: 6px 0; border-bottom: 1px solid var(--border); vertical-align: middle; }
+table.species td.num, table.species th.num { padding-left: var(--space-2); text-align: right; }
+table.species tr.the-crop td:first-child { font-weight: 600; }
+.bar { display: block; width: 0; height: 8px; background: var(--weed); }
+tr.the-crop .bar { background: var(--crop-mark); }
+td.bar-cell, th.bar-cell { width: 34%; padding-left: var(--space-2); }
+
+/* ---------------------------------------------------------------- narrow screens */
+@media (max-width: 860px) {
+  :root { --tile-min: 104px; --mode-height: 56px; }
+  body { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
+  .field { grid-row: 1; }
+  .rail {
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--space-2);
+    padding: var(--space-2);
+    border-right: 0;
+    border-top: 1px solid var(--border);
+  }
+  /* The panel is tucked away here, so the bar above the buttons keeps the status in view. */
+  .status {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: var(--space-4);
+    align-items: baseline;
+    min-height: 22px;
+    padding: 0 var(--space-1);
+    font: 500 var(--size-sm)/1.3 var(--family-text);
+  }
+  .status b { font: 700 var(--size-lg)/1 var(--family-narrow); }
+  .status .s-crop { border-bottom: 3px solid var(--crop-mark); }
+  .status .s-weed { border-bottom: 3px dashed var(--weed); }
+  .status .s-note { margin-left: auto; color: var(--text-quiet); }
+  .modes { flex-direction: row; }
+  .mode { flex: 1; }
+  .mode-name { top: -4px; }
+  .sheet-toggle {
+    display: block;
+    height: var(--mode-height);
+    padding: 0 var(--space-4);
+    border: var(--stroke) solid var(--border-strong);
+    border-radius: var(--radius-md);
+    background: var(--surface);
+    font: 600 var(--size-lg)/1 var(--family-narrow);
+  }
+  .sheet-toggle[aria-expanded="true"] { background: var(--border-strong); color: var(--text-on-dark); }
+  #sheet-count:not(:empty) {
+    margin-left: 6px; padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    background: var(--check); color: var(--on-check);
+  }
+  .panel {
+    position: fixed;
+    left: 0; right: 0; bottom: var(--rail-bottom, 104px);
+    max-height: 72dvh;
+    display: none;
+    border-left: 0;
+    border-top: var(--stroke) solid var(--border-strong);
+    background: var(--surface);
+    z-index: 5;
+  }
+  body.sheet-open .panel { display: block; }
+  .title-row { justify-content: space-between; align-items: center; }
+  .sheet-close { display: block; margin-left: auto; }
+  .mini-grid { grid-template-columns: repeat(6, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}

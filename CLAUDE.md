@@ -60,14 +60,23 @@ If a method is changed after seeing results, rerun the reported numbers on a see
 
 ## Demo
 
-`app/streamlit_app.py` renders; all logic is in `src/plant_label_qa/demo.py` (`assess`). Each check in the app carries a caption with what the experiments found about it. If results change, update those captions.
+The main demo is a hand-built page in `web/` (`index.html`, `app.css`, `app.js`; no build step, no frameworks), served by `src/plant_label_qa/server.py` (Starlette). Run `uv run python -m plant_label_qa.server` and open http://127.0.0.1:8765.
 
-Design of the app:
-- Colours and radius are tokens in `.streamlit/config.toml` (green `#15803D` primary, gold `#A16207` for weed, dark green text on white). The small CSS block at the top of the app only covers what the theme cannot.
-- Crop is green, weed is gold, everywhere. A tagged plant shows a solid, bold option with a check mark; never signal state by colour alone.
-- Touch targets are at least 44 px. Use Material icons (`:material/name:`), not emoji.
-- Text that matters uses `note()` or `finding()`, not `st.caption` (captions are too faint).
-- The config serves on localhost only. Restart Streamlit after editing the config or anything under `src/`.
+- The page keeps the tags (and saves them in the browser); the server is stateless. Request parsing and JSON payloads live in `webapi.py` and are unit tested; the checks themselves come from `demo.py` (`assess`).
+- The answer key is the only endpoint that uses true species (`/api/truth`). Everything else must stay label-free.
+- Restart the server after changing Python code. Changes under `web/` only need a page reload.
+
+Design of the page (keep to it):
+- Photos edge to edge on black, like a contact sheet. Tool surfaces are white with black text. Flat: no cards, shadows, gradients or icon sets.
+- **Tokens:** `web/app.css` starts with three layers of CSS variables: primitive values, semantic roles (`--crop`, `--weed`, `--check`, `--text-quiet`, `--touch` ...), and component settings (`--tile-gap`, `--mode-height` ...). Rules below the `:root` block use only semantic and component tokens: no raw hex, and sizes from the scale. Add a token before adding a new value.
+- **Colour only carries meaning:** blue = crop, orange = weed, yellow = look at this tag. A tag is a frame plus a stake label; crop is a solid frame with a square label, weed a dashed frame with a notched label, so it never rests on colour alone. Text on colour is at least 7:1 (white on `--blue-600`, black on orange and yellow); `--blue-500` is only for marks on photos.
+- **Type:** Avenir Next, with Avenir Next Condensed for labels and large numbers (both ship with macOS and iPadOS; no font files are bundled). Sentence case, no all-caps labels.
+- **Touch:** targets are at least 44 px, and plant tiles sit 8 px apart, because a mis-tap is a wrong tag. Mode buttons sit on the left edge (bottom on narrow screens).
+- **Feedback:** every tap confirms itself (the label slides in), "Checking" shows only when the server is slow, and a status line (tag counts and the estimate) is always in view: in the panel on wide screens, above the buttons on narrow ones. It is also announced to screen readers.
+- **Stable layout:** panel sections keep their place when empty (for example "No tag stands out") so content does not jump after a tap.
+- **Words** are short and from the operator's side: Crop, Weed, Erase, Before you run, Tag next.
+
+`app/streamlit_app.py` is the earlier Streamlit version, kept as a fallback. Its theme is in `.streamlit/config.toml`. Each check in both versions states what the experiments found about it; if results change, update that text in `web/index.html`, `web/app.js` and the Streamlit app.
 
 ## Repo layout
 
@@ -81,10 +90,13 @@ src/plant_label_qa/   library code (importable, tested)
   experiments.py      shared trial runner, summaries, run.json writer
   runinfo.py          provenance (commit, hashes, args)
   checks/             lookalike.py, suggest.py, readiness.py, novelty.py
-  demo.py             everything the app shows, computed from a tag set
+  demo.py             everything the demo shows, computed from a tag set
+  webapi.py           request parsing and JSON payloads for the web demo
+  server.py           web demo server (Starlette)
   plots.py            Matplotlib style, palette, figure header
 scripts/              one CLI per experiment; each writes to results/
-app/                  Streamlit demo
+web/                  demo page: index.html, app.css, app.js
+app/                  earlier Streamlit version of the demo
 tests/                pytest on synthetic embeddings, never real data
 data/                 gitignored: raw images, embeddings
 results/              per-trial data, summaries, figures, RESULTS.md
@@ -109,5 +121,6 @@ uv run python scripts/embed_dataset.py --dataset-version v2-agml-hf  # embed all
 uv run python scripts/run_baseline.py                                # then run_tagnext, run_lookalike,
                                                                      # run_mistap, run_readiness, run_novelty
 uv run python scripts/make_report.py                                 # rebuild results/RESULTS.md
-uv run streamlit run app/streamlit_app.py                            # demo
+uv run python -m plant_label_qa.server                                # demo at http://127.0.0.1:8765
+uv run streamlit run app/streamlit_app.py                            # earlier Streamlit demo
 ```

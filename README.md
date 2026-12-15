@@ -150,16 +150,25 @@ In this embedding, plants of one species at different growth stages are as far a
 
 ## Demo
 
-A Streamlit app where you tap plants to tag them and see the checks update.
+A tap-to-tag page built for a tablet. Start it, then open http://127.0.0.1:8765.
+
+```bash
+uv run python -m plant_label_qa.server
+```
+
+- **Tag:** pick Crop, Weed or Erase on the left (or press C, W, E), then tap plants. A tagged plant gets a frame and a label. Tags survive a page reload.
+- **Before you run:** the panel on the right updates after every tap: tag counts, an accuracy estimate, tags worth a second look, and the plants to tag next.
+- **Show what the machine would do:** marks every untagged plant as "Keep" or "Weed". This uses no answer key, so it would work in a real field.
+- **Answer key (demo only):** the actual crop-kill and weed-miss for your tags, which only a labelled dataset can show.
+- **How reliable are these checks?** states what the experiments above found about each check.
+
+The page is plain HTML, CSS and JavaScript in `web/`, served by a small Python server that reuses the same check code as the experiments. It listens on this computer only; add `--host 0.0.0.0` to open it from a tablet on the same network.
+
+An earlier Streamlit version of the demo is still in the repo:
 
 ```bash
 uv run streamlit run app/streamlit_app.py
 ```
-
-- **Tag plants**: pick the crop at the top, browse the field, and tap Crop or Weed under each plant. Tap the same choice again to remove the tag.
-- **Suggested next**: the plants the classifier is least sure about.
-- **Checks**: look-alike pairs, tags the other tags disagree with, and the experimental unknown group. Each check states what the tests above found about it.
-- **Reveal truth**: the actual crop-kill and weed-miss for your tags, which only a labelled dataset can show.
 
 ## Reproduce
 
@@ -218,7 +227,8 @@ DINOv2 (`facebook/dinov2-small`) is released under Apache 2.0.
 ```
 src/plant_label_qa/   library: embedding, classifiers, metrics, the checks, demo logic
 scripts/              one script per experiment; each writes to results/
-app/                  Streamlit demo
+web/                  demo page (HTML, CSS, JavaScript)
+app/                  earlier Streamlit version of the demo
 tests/                tests on synthetic embeddings (no dataset needed)
 results/              tables, per-trial data, figures, RESULTS.md
 data/                 images and embeddings (not committed)

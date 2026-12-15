@@ -12,10 +12,12 @@ dependencies = [
     "pyarrow>=26.0.1",
     "scikit-learn>=1.10.0",
     "scipy>=1.18.1",
+    "starlette>=1.10.0",
     "streamlit>=1.68.0",
     "torch>=2.15.0",
     "tqdm>=4.70.1",
     "transformers>=5.27.1",
+    "uvicorn>=0.57.0",
 ]
 
 [build-system]
