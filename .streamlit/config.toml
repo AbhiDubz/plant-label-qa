@@ -1,0 +1,17 @@
+# Design tokens for the demo. Palette: earth green + harvest gold on white.
+[theme]
+base = "light"
+primaryColor = "#15803D"             # actions and selected state
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0FDF4" # inputs, sidebar, quiet surfaces
+textColor = "#14532D"
+borderColor = "#BBF7D0"
+baseRadius = "medium"
+font = "sans-serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Serve on this computer only. Remove this line to open the demo from a tablet on the same network.
+address = "localhost"

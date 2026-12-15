@@ -156,7 +156,7 @@ A Streamlit app where you tap plants to tag them and see the checks update.
 uv run streamlit run app/streamlit_app.py
 ```
 
-- **Tag plants**: browse the field and tap Crop or Weed under each plant.
+- **Tag plants**: pick the crop at the top, browse the field, and tap Crop or Weed under each plant. Tap the same choice again to remove the tag.
 - **Suggested next**: the plants the classifier is least sure about.
 - **Checks**: look-alike pairs, tags the other tags disagree with, and the experimental unknown group. Each check states what the tests above found about it.
 - **Reveal truth**: the actual crop-kill and weed-miss for your tags, which only a labelled dataset can show.

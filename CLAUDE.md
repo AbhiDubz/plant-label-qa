@@ -62,6 +62,13 @@ If a method is changed after seeing results, rerun the reported numbers on a see
 
 `app/streamlit_app.py` renders; all logic is in `src/plant_label_qa/demo.py` (`assess`). Each check in the app carries a caption with what the experiments found about it. If results change, update those captions.
 
+Design of the app:
+- Colours and radius are tokens in `.streamlit/config.toml` (green `#15803D` primary, gold `#A16207` for weed, dark green text on white). The small CSS block at the top of the app only covers what the theme cannot.
+- Crop is green, weed is gold, everywhere. A tagged plant shows a solid, bold option with a check mark; never signal state by colour alone.
+- Touch targets are at least 44 px. Use Material icons (`:material/name:`), not emoji.
+- Text that matters uses `note()` or `finding()`, not `st.caption` (captions are too faint).
+- The config serves on localhost only. Restart Streamlit after editing the config or anything under `src/`.
+
 ## Repo layout
 
 ```
