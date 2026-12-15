@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data (images and embeddings are never committed)
+data/
+.DS_Store
