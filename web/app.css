@@ -365,7 +365,7 @@ table.species td.num, table.species th.num { padding-left: var(--space-2); text-
 table.species tr.the-crop td:first-child { font-weight: 600; }
 .bar { display: block; width: 0; height: 8px; background: var(--weed); }
 tr.the-crop .bar { background: var(--crop-mark); }
-td.bar-cell, th.bar-cell { width: 34%; padding-left: var(--space-2); }
+table.species td.bar-cell, table.species th.bar-cell { width: 34%; padding-left: var(--space-2); }
 
 /* ---------------------------------------------------------------- narrow screens */
 @media (max-width: 860px) {

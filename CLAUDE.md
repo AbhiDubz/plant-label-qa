@@ -44,7 +44,7 @@ Weekend 1 and the demo are built and run on real data. Full tables: `results/RES
 - **Readiness:** for nearest tag the score is no better than counting tags; for class average it adds signal.
 - **Missing-weed detector (bonus):** does not work (alerts in every control trial).
 
-Not done: the demo video. The README screenshot is `docs/demo.jpg`; retake it if the page changes.
+The README uses `docs/demo.jpg` (screenshot) and `docs/demo.mp4` and `docs/demo_narrated.mp4` (videos). If the page or results change, retake the screenshot and rerun `uv run python scripts/record_demo.py`, with and without `--voice docs/narration`, with the server running (macOS only: it needs Chrome and Swift). The recorder reads every number from the demo or `results/` and saves what it showed in `results/demo_video/` and `results/demo_video_narrated/`. The video's second step adds the next two wheat plants in field order; do not swap in plants or a field that give a nicer result. The narration is a computer-generated voice (details in `docs/narration/lines.json`) and is labelled that way in the README. If a spoken number changes, the recorder stops until that line is made again.
 
 ## Pipeline
 
@@ -100,7 +100,7 @@ web/                  demo page: index.html, app.css, app.js
 app/                  earlier Streamlit version of the demo
 tests/                pytest on synthetic embeddings, never real data
 data/                 gitignored: raw images, embeddings
-docs/                 demo screenshot used in the README
+docs/                 demo screenshot, videos and narration audio
 results/              per-trial data, summaries, figures, RESULTS.md
 ```
 

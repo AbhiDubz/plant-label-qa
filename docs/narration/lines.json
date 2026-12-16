@@ -1,0 +1,68 @@
+{
+  "voice": "Mark (computer-generated)",
+  "model": "Eleven v4 (ElevenLabs), made through Higgsfield",
+  "note": "The text must match the script in scripts/record_demo.py exactly. If a result changes, make that line again.",
+  "lines": [
+    {
+      "file": "00.mp3",
+      "text": "A farmer tags a few plants, and the weeding machine decides the rest. Can you tell whether those tags are good, before it runs?"
+    },
+    {
+      "file": "01.mp3",
+      "text": "Here the crop is wheat. Tap a couple of wheat plants as crop."
+    },
+    {
+      "file": "02.mp3",
+      "text": "Then tag a few weeds."
+    },
+    {
+      "file": "03.mp3",
+      "text": "The panel checks the tags after every tap. Here it warns that most of them are weeds."
+    },
+    {
+      "file": "04.mp3",
+      "text": "It also points out a tag that disagrees with the others."
+    },
+    {
+      "file": "05.mp3",
+      "text": "You can preview what the machine would do with every other plant: keep it, or treat it as a weed."
+    },
+    {
+      "file": "06.mp3",
+      "text": "This dataset has the answers, so the demo can check itself. A real field can't."
+    },
+    {
+      "file": "07.mp3",
+      "text": "In this one example, it would kill 37 percent of the wheat, and miss 43.4 percent of the weeds."
+    },
+    {
+      "file": "08.mp3",
+      "text": "So take its advice, and tag the next two wheat plants."
+    },
+    {
+      "file": "09.mp3",
+      "text": "The warning clears, and the estimate rises from 72 percent to 75 percent."
+    },
+    {
+      "file": "10.mp3",
+      "text": "But crop killed barely moves, from 37 percent to 36 percent. And it misses more weeds."
+    },
+    {
+      "file": "11.mp3",
+      "text": "One field proves nothing. So this was tested on hundreds of random tag sets."
+    },
+    {
+      "file": "12.mp3",
+      "text": "What mattered most was the mix of tags. For wheat, making every other tag a crop brought crop losses down from about 49 percent to about 14 percent. It helped the other two crops too. The catch: more weeds are missed."
+    },
+    {
+      "file": "13.mp3",
+      "text": "Some ideas didn't work. Suggesting which plant to tag next gave no consistent gain. Scoring the tags was no better than counting them. And the check for a forgotten weed raised a false alarm in 60 out of 60 runs where nothing was missing."
+    },
+    {
+      "file": "14.mp3",
+      "text": "The code, the full results, and the limitations are on GitHub."
+    }
+  ],
+  "stability": 0.7
+}
