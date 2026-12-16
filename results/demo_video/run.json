@@ -1,0 +1,21 @@
+{
+  "command": "scripts/record_demo.py",
+  "args": {
+    "url": "http://127.0.0.1:8765/",
+    "out": "demo.mp4",
+    "voice": null,
+    "seed": 7
+  },
+  "git_commit": "286089691bd27415ea2cb29ec9fb4fc9251bf572",
+  "timestamp_utc": "2026-12-16T04:40:45+00:00",
+  "embeddings_file": "dinov2-small_v2-agml-hf_224.npz",
+  "embeddings_sha256": "c42032d5389b2f82abb8caf8574d5a356218153970e1842c71dc7df3193a1b76",
+  "dataset_version": "v2-agml-hf",
+  "dataset_fingerprint": "25aa97dfbbf996e4e05ef5570a70e805542e2c10b57aa1d74f30ef06c14d31a0",
+  "model_id": "facebook/dinov2-small",
+  "model_revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+  "n_images": 5539,
+  "crop": "Common wheat",
+  "field_size": 600,
+  "rule": "nearest"
+}

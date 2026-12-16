@@ -1,0 +1,153 @@
+{
+  "mix_card": [
+    {
+      "crop": "Maize",
+      "strategy": "random",
+      "measure": "crop_kill",
+      "mean": 0.40533730982702837,
+      "lo": 0.38784594151411134,
+      "hi": 0.4231102987181704,
+      "n_trials": 300
+    },
+    {
+      "crop": "Maize",
+      "strategy": "random_balanced",
+      "measure": "crop_kill",
+      "mean": 0.13294498405952024,
+      "lo": 0.12315523090382277,
+      "hi": 0.14298426820801005,
+      "n_trials": 300
+    },
+    {
+      "crop": "Common wheat",
+      "strategy": "random",
+      "measure": "crop_kill",
+      "mean": 0.49208153681706496,
+      "lo": 0.47050860101505043,
+      "hi": 0.5146162020047584,
+      "n_trials": 300
+    },
+    {
+      "crop": "Common wheat",
+      "strategy": "random_balanced",
+      "measure": "crop_kill",
+      "mean": 0.1410694683672898,
+      "lo": 0.13014721350611205,
+      "hi": 0.15292259010365966,
+      "n_trials": 300
+    },
+    {
+      "crop": "Sugar beet",
+      "strategy": "random",
+      "measure": "crop_kill",
+      "mean": 0.22924989672807178,
+      "lo": 0.2140095055612373,
+      "hi": 0.24483475530347712,
+      "n_trials": 300
+    },
+    {
+      "crop": "Sugar beet",
+      "strategy": "random_balanced",
+      "measure": "crop_kill",
+      "mean": 0.0810124552059308,
+      "lo": 0.0749033129831124,
+      "hi": 0.08741427128303536,
+      "n_trials": 300
+    },
+    {
+      "crop": "Maize",
+      "strategy": "random",
+      "measure": "weed_miss",
+      "mean": 0.04974715933856947,
+      "lo": 0.04487258238160849,
+      "hi": 0.05495850989384766,
+      "n_trials": 300
+    },
+    {
+      "crop": "Maize",
+      "strategy": "random_balanced",
+      "measure": "weed_miss",
+      "mean": 0.19223960541584384,
+      "lo": 0.1803830389938105,
+      "hi": 0.20404601084179086,
+      "n_trials": 300
+    },
+    {
+      "crop": "Common wheat",
+      "strategy": "random",
+      "measure": "weed_miss",
+      "mean": 0.11842971895603042,
+      "lo": 0.11148556109026131,
+      "hi": 0.12548849054982394,
+      "n_trials": 300
+    },
+    {
+      "crop": "Common wheat",
+      "strategy": "random_balanced",
+      "measure": "weed_miss",
+      "mean": 0.32561122151640726,
+      "lo": 0.3152451376624178,
+      "hi": 0.3361097431746947,
+      "n_trials": 300
+    },
+    {
+      "crop": "Sugar beet",
+      "strategy": "random",
+      "measure": "weed_miss",
+      "mean": 0.1780347824482697,
+      "lo": 0.16605264147715085,
+      "hi": 0.19059562466384458,
+      "n_trials": 300
+    },
+    {
+      "crop": "Sugar beet",
+      "strategy": "random_balanced",
+      "measure": "weed_miss",
+      "mean": 0.4034635148256532,
+      "lo": 0.38990583547153507,
+      "hi": 0.4178073059599067,
+      "n_trials": 300
+    }
+  ],
+  "control_alerts": 60,
+  "control_trials": 60,
+  "before": {
+    "estimate": "72%",
+    "crop_killed": "37.0%",
+    "weeds_missed": "43.4%",
+    "sentence": "10 of 27 untagged crop plants would be treated as weed, and 246 of 567 untagged weeds would be left standing. Only a labelled dataset can show this; a real field has no answer key."
+  },
+  "after": {
+    "estimate": "75%",
+    "crop_killed": "36.0%",
+    "weeds_missed": "48.0%",
+    "sentence": "9 of 25 untagged crop plants would be treated as weed, and 272 of 567 untagged weeds would be left standing. Only a labelled dataset can show this; a real field has no answer key."
+  },
+  "tags_before": {
+    "crop": [
+      6,
+      18
+    ],
+    "weed": [
+      1,
+      2,
+      8,
+      16
+    ]
+  },
+  "tags_after": {
+    "crop": [
+      6,
+      18,
+      42,
+      49
+    ],
+    "weed": [
+      1,
+      2,
+      8,
+      16
+    ]
+  },
+  "narration": []
+}

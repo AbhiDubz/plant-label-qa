@@ -1,0 +1,229 @@
+{
+  "mix_card": [
+    {
+      "crop": "Maize",
+      "strategy": "random",
+      "measure": "crop_kill",
+      "mean": 0.40533730982702837,
+      "lo": 0.38784594151411134,
+      "hi": 0.4231102987181704,
+      "n_trials": 300
+    },
+    {
+      "crop": "Maize",
+      "strategy": "random_balanced",
+      "measure": "crop_kill",
+      "mean": 0.13294498405952024,
+      "lo": 0.12315523090382277,
+      "hi": 0.14298426820801005,
+      "n_trials": 300
+    },
+    {
+      "crop": "Common wheat",
+      "strategy": "random",
+      "measure": "crop_kill",
+      "mean": 0.49208153681706496,
+      "lo": 0.47050860101505043,
+      "hi": 0.5146162020047584,
+      "n_trials": 300
+    },
+    {
+      "crop": "Common wheat",
+      "strategy": "random_balanced",
+      "measure": "crop_kill",
+      "mean": 0.1410694683672898,
+      "lo": 0.13014721350611205,
+      "hi": 0.15292259010365966,
+      "n_trials": 300
+    },
+    {
+      "crop": "Sugar beet",
+      "strategy": "random",
+      "measure": "crop_kill",
+      "mean": 0.22924989672807178,
+      "lo": 0.2140095055612373,
+      "hi": 0.24483475530347712,
+      "n_trials": 300
+    },
+    {
+      "crop": "Sugar beet",
+      "strategy": "random_balanced",
+      "measure": "crop_kill",
+      "mean": 0.0810124552059308,
+      "lo": 0.0749033129831124,
+      "hi": 0.08741427128303536,
+      "n_trials": 300
+    },
+    {
+      "crop": "Maize",
+      "strategy": "random",
+      "measure": "weed_miss",
+      "mean": 0.04974715933856947,
+      "lo": 0.04487258238160849,
+      "hi": 0.05495850989384766,
+      "n_trials": 300
+    },
+    {
+      "crop": "Maize",
+      "strategy": "random_balanced",
+      "measure": "weed_miss",
+      "mean": 0.19223960541584384,
+      "lo": 0.1803830389938105,
+      "hi": 0.20404601084179086,
+      "n_trials": 300
+    },
+    {
+      "crop": "Common wheat",
+      "strategy": "random",
+      "measure": "weed_miss",
+      "mean": 0.11842971895603042,
+      "lo": 0.11148556109026131,
+      "hi": 0.12548849054982394,
+      "n_trials": 300
+    },
+    {
+      "crop": "Common wheat",
+      "strategy": "random_balanced",
+      "measure": "weed_miss",
+      "mean": 0.32561122151640726,
+      "lo": 0.3152451376624178,
+      "hi": 0.3361097431746947,
+      "n_trials": 300
+    },
+    {
+      "crop": "Sugar beet",
+      "strategy": "random",
+      "measure": "weed_miss",
+      "mean": 0.1780347824482697,
+      "lo": 0.16605264147715085,
+      "hi": 0.19059562466384458,
+      "n_trials": 300
+    },
+    {
+      "crop": "Sugar beet",
+      "strategy": "random_balanced",
+      "measure": "weed_miss",
+      "mean": 0.4034635148256532,
+      "lo": 0.38990583547153507,
+      "hi": 0.4178073059599067,
+      "n_trials": 300
+    }
+  ],
+  "control_alerts": 60,
+  "control_trials": 60,
+  "before": {
+    "estimate": "72%",
+    "crop_killed": "37.0%",
+    "weeds_missed": "43.4%",
+    "sentence": "10 of 27 untagged crop plants would be treated as weed, and 246 of 567 untagged weeds would be left standing. Only a labelled dataset can show this; a real field has no answer key."
+  },
+  "after": {
+    "estimate": "75%",
+    "crop_killed": "36.0%",
+    "weeds_missed": "48.0%",
+    "sentence": "9 of 25 untagged crop plants would be treated as weed, and 272 of 567 untagged weeds would be left standing. Only a labelled dataset can show this; a real field has no answer key."
+  },
+  "tags_before": {
+    "crop": [
+      6,
+      18
+    ],
+    "weed": [
+      1,
+      2,
+      8,
+      16
+    ]
+  },
+  "tags_after": {
+    "crop": [
+      6,
+      18,
+      42,
+      49
+    ],
+    "weed": [
+      1,
+      2,
+      8,
+      16
+    ]
+  },
+  "narration": [
+    {
+      "start": 0.4,
+      "end": 7.94,
+      "text": "A farmer tags a few plants, and the weeding machine decides the rest. Can you tell whether those tags are good, before it runs?"
+    },
+    {
+      "start": 8.33,
+      "end": 12.79,
+      "text": "Here the crop is wheat. Tap a couple of wheat plants as crop."
+    },
+    {
+      "start": 13.17,
+      "end": 14.8,
+      "text": "Then tag a few weeds."
+    },
+    {
+      "start": 17.27,
+      "end": 23.07,
+      "text": "The panel checks the tags after every tap. Here it warns that most of them are weeds."
+    },
+    {
+      "start": 23.43,
+      "end": 26.74,
+      "text": "It also points out a tag that disagrees with the others."
+    },
+    {
+      "start": 27.33,
+      "end": 33.14,
+      "text": "You can preview what the machine would do with every other plant: keep it, or treat it as a weed."
+    },
+    {
+      "start": 34.33,
+      "end": 39.79,
+      "text": "This dataset has the answers, so the demo can check itself. A real field can't."
+    },
+    {
+      "start": 40.17,
+      "end": 47.09,
+      "text": "In this one example, it would kill 37 percent of the wheat, and miss 43.4 percent of the weeds."
+    },
+    {
+      "start": 47.47,
+      "end": 50.87,
+      "text": "So take its advice, and tag the next two wheat plants."
+    },
+    {
+      "start": 53.2,
+      "end": 58.64,
+      "text": "The warning clears, and the estimate rises from 72 percent to 75 percent."
+    },
+    {
+      "start": 60.03,
+      "end": 66.95,
+      "text": "But crop killed barely moves, from 37 percent to 36 percent. And it misses more weeds."
+    },
+    {
+      "start": 67.33,
+      "end": 73.05,
+      "text": "One field proves nothing. So this was tested on hundreds of random tag sets."
+    },
+    {
+      "start": 73.43,
+      "end": 88.51,
+      "text": "What mattered most was the mix of tags. For wheat, making every other tag a crop brought crop losses down from about 49 percent to about 14 percent. It helped the other two crops too. The catch: more weeds are missed."
+    },
+    {
+      "start": 88.9,
+      "end": 104.39,
+      "text": "Some ideas didn't work. Suggesting which plant to tag next gave no consistent gain. Scoring the tags was no better than counting them. And the check for a forgotten weed raised a false alarm in 60 out of 60 runs where nothing was missing."
+    },
+    {
+      "start": 104.77,
+      "end": 108.74,
+      "text": "The code, the full results, and the limitations are on GitHub."
+    }
+  ]
+}
