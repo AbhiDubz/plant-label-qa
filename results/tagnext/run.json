@@ -8,8 +8,8 @@
     "rounds": 10,
     "headline_rule": "nearest"
   },
-  "git_commit": "669108fc528386edbfa5bc3a385472d6bda93a8f",
-  "timestamp_utc": "2026-12-15T08:13:51+00:00",
+  "git_commit": "6c37ba7f33fa9c9f54ff5a5e0c249041ec6bdf91",
+  "timestamp_utc": "2026-12-16T03:07:58+00:00",
   "embeddings_file": "dinov2-small_v2-agml-hf_224.npz",
   "embeddings_sha256": "c42032d5389b2f82abb8caf8574d5a356218153970e1842c71dc7df3193a1b76",
   "dataset_version": "v2-agml-hf",

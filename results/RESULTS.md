@@ -59,24 +59,24 @@ A tag set is flagged when its most similar crop/weed tag pair is above a thresho
 
 | crop | k | classifier | flagged sets | crop-kill flagged | crop-kill unflagged | crop-kill difference | weed-miss flagged | weed-miss unflagged | weed-miss difference |
 |---|---|---|---|---|---|---|---|---|---|
-| Maize | 3 | nearest tag | 203 of 1000 | 17.4% | 22.2% | -4.8 [-6.9, -2.7] | 27.5% | 25.6% | +1.9 [-0.3, +4.3] |
-| Maize | 3 | class average | 203 of 1000 | 24.5% | 27.3% | -2.8 [-5.2, -0.2] | 22.6% | 22.1% | +0.6 [-1.8, +2.9] |
-| Maize | 5 | nearest tag | 212 of 1000 | 13.6% | 15.6% | -2.0 [-3.5, -0.6] | 23.7% | 21.8% | +1.9 [+0.2, +3.8] |
-| Maize | 5 | class average | 212 of 1000 | 21.2% | 23.3% | -2.1 [-4.2, -0.1] | 17.6% | 16.5% | +1.1 [-0.5, +2.8] |
-| Maize | 10 | nearest tag | 216 of 1000 | 8.6% | 10.5% | -2.0 [-2.7, -1.1] | 18.7% | 16.1% | +2.6 [+1.4, +3.9] |
-| Maize | 10 | class average | 216 of 1000 | 17.8% | 20.4% | -2.6 [-4.2, -0.9] | 11.8% | 11.0% | +0.9 [-0.1, +1.8] |
-| Common wheat | 3 | nearest tag | 209 of 1000 | 23.6% | 21.3% | +2.4 [-0.1, +4.9] | 36.0% | 41.0% | -5.0 [-7.2, -2.9] |
-| Common wheat | 3 | class average | 209 of 1000 | 24.9% | 21.6% | +3.2 [+0.5, +6.1] | 34.8% | 38.6% | -3.8 [-6.2, -1.5] |
-| Common wheat | 5 | nearest tag | 192 of 1000 | 18.3% | 16.5% | +1.9 [+0.2, +3.7] | 31.9% | 37.4% | -5.5 [-7.1, -3.9] |
-| Common wheat | 5 | class average | 192 of 1000 | 19.4% | 17.5% | +2.0 [-0.4, +4.4] | 31.1% | 34.7% | -3.6 [-5.4, -1.8] |
-| Common wheat | 10 | nearest tag | 194 of 1000 | 12.3% | 12.2% | +0.1 [-1.0, +1.4] | 28.5% | 30.2% | -1.8 [-2.9, -0.7] |
-| Common wheat | 10 | class average | 194 of 1000 | 14.5% | 12.5% | +2.0 [+0.2, +3.8] | 27.0% | 29.2% | -2.2 [-3.6, -0.7] |
-| Sugar beet | 3 | nearest tag | 142 of 1000 | 10.4% | 11.2% | -0.8 [-2.3, +1.0] | 51.2% | 47.9% | +3.3 [+0.6, +5.9] |
-| Sugar beet | 3 | class average | 142 of 1000 | 14.2% | 15.7% | -1.4 [-3.6, +0.8] | 45.7% | 41.9% | +3.8 [+0.6, +6.9] |
-| Sugar beet | 5 | nearest tag | 248 of 1000 | 7.1% | 8.7% | -1.6 [-2.4, -0.9] | 46.4% | 43.8% | +2.6 [+1.1, +4.3] |
-| Sugar beet | 5 | class average | 248 of 1000 | 13.0% | 15.2% | -2.2 [-3.3, -1.1] | 37.7% | 35.5% | +2.2 [+0.2, +4.3] |
-| Sugar beet | 10 | nearest tag | 153 of 1000 | 5.7% | 6.6% | -0.9 [-1.5, -0.3] | 37.9% | 37.5% | +0.4 [-1.1, +2.0] |
-| Sugar beet | 10 | class average | 153 of 1000 | 15.9% | 16.5% | -0.7 [-1.9, +0.5] | 27.4% | 26.5% | +0.9 [-0.5, +2.4] |
+| Maize | 3 | nearest tag | 203 of 1000 | 17.4% [15.8%, 19.2%] | 22.2% [21.2%, 23.3%] | -4.8 [-6.9, -2.7] | 27.5% [25.5%, 29.4%] | 25.6% [24.4%, 26.8%] | +1.9 [-0.3, +4.3] |
+| Maize | 3 | class average | 203 of 1000 | 24.5% [22.4%, 26.7%] | 27.3% [26.1%, 28.4%] | -2.8 [-5.2, -0.2] | 22.6% [20.7%, 24.8%] | 22.1% [20.8%, 23.2%] | +0.6 [-1.8, +2.9] |
+| Maize | 5 | nearest tag | 212 of 1000 | 13.6% [12.3%, 14.9%] | 15.6% [14.9%, 16.3%] | -2.0 [-3.5, -0.6] | 23.7% [22.2%, 25.4%] | 21.8% [21.0%, 22.7%] | +1.9 [+0.2, +3.8] |
+| Maize | 5 | class average | 212 of 1000 | 21.2% [19.5%, 23.0%] | 23.3% [22.3%, 24.3%] | -2.1 [-4.2, -0.1] | 17.6% [16.2%, 19.1%] | 16.5% [15.7%, 17.4%] | +1.1 [-0.5, +2.8] |
+| Maize | 10 | nearest tag | 216 of 1000 | 8.6% [7.9%, 9.3%] | 10.5% [10.1%, 10.9%] | -2.0 [-2.7, -1.1] | 18.7% [17.7%, 19.8%] | 16.1% [15.5%, 16.6%] | +2.6 [+1.4, +3.9] |
+| Maize | 10 | class average | 216 of 1000 | 17.8% [16.4%, 19.4%] | 20.4% [19.6%, 21.2%] | -2.6 [-4.2, -0.9] | 11.8% [11.0%, 12.7%] | 11.0% [10.5%, 11.4%] | +0.9 [-0.1, +1.8] |
+| Common wheat | 3 | nearest tag | 209 of 1000 | 23.6% [21.3%, 25.8%] | 21.3% [20.1%, 22.5%] | +2.4 [-0.1, +4.9] | 36.0% [34.3%, 37.8%] | 41.0% [39.9%, 42.0%] | -5.0 [-7.2, -2.9] |
+| Common wheat | 3 | class average | 209 of 1000 | 24.9% [22.5%, 27.4%] | 21.6% [20.3%, 22.9%] | +3.2 [+0.5, +6.1] | 34.8% [32.8%, 36.8%] | 38.6% [37.5%, 39.7%] | -3.8 [-6.2, -1.5] |
+| Common wheat | 5 | nearest tag | 192 of 1000 | 18.3% [16.8%, 19.8%] | 16.5% [15.6%, 17.3%] | +1.9 [+0.2, +3.7] | 31.9% [30.5%, 33.3%] | 37.4% [36.6%, 38.2%] | -5.5 [-7.1, -3.9] |
+| Common wheat | 5 | class average | 192 of 1000 | 19.4% [17.3%, 21.6%] | 17.5% [16.4%, 18.6%] | +2.0 [-0.4, +4.4] | 31.1% [29.7%, 32.7%] | 34.7% [33.8%, 35.6%] | -3.6 [-5.4, -1.8] |
+| Common wheat | 10 | nearest tag | 194 of 1000 | 12.3% [11.3%, 13.4%] | 12.2% [11.6%, 12.8%] | +0.1 [-1.0, +1.4] | 28.5% [27.5%, 29.4%] | 30.2% [29.7%, 30.7%] | -1.8 [-2.9, -0.7] |
+| Common wheat | 10 | class average | 194 of 1000 | 14.5% [12.9%, 16.2%] | 12.5% [11.7%, 13.4%] | +2.0 [+0.2, +3.8] | 27.0% [25.8%, 28.3%] | 29.2% [28.6%, 29.9%] | -2.2 [-3.6, -0.7] |
+| Sugar beet | 3 | nearest tag | 142 of 1000 | 10.4% [8.9%, 12.0%] | 11.2% [10.5%, 11.8%] | -0.8 [-2.3, +1.0] | 51.2% [48.7%, 53.4%] | 47.9% [46.8%, 49.2%] | +3.3 [+0.6, +5.9] |
+| Sugar beet | 3 | class average | 142 of 1000 | 14.2% [12.2%, 16.4%] | 15.7% [14.9%, 16.4%] | -1.4 [-3.6, +0.8] | 45.7% [42.8%, 48.4%] | 41.9% [40.5%, 43.2%] | +3.8 [+0.6, +6.9] |
+| Sugar beet | 5 | nearest tag | 248 of 1000 | 7.1% [6.5%, 7.8%] | 8.7% [8.3%, 9.2%] | -1.6 [-2.4, -0.9] | 46.4% [45.2%, 47.8%] | 43.8% [42.9%, 44.8%] | +2.6 [+1.1, +4.3] |
+| Sugar beet | 5 | class average | 248 of 1000 | 13.0% [12.1%, 14.0%] | 15.2% [14.5%, 15.9%] | -2.2 [-3.3, -1.1] | 37.7% [35.9%, 39.5%] | 35.5% [34.5%, 36.6%] | +2.2 [+0.2, +4.3] |
+| Sugar beet | 10 | nearest tag | 153 of 1000 | 5.7% [5.2%, 6.2%] | 6.6% [6.3%, 6.9%] | -0.9 [-1.5, -0.3] | 37.9% [36.5%, 39.3%] | 37.5% [36.8%, 38.1%] | +0.4 [-1.1, +2.0] |
+| Sugar beet | 10 | class average | 153 of 1000 | 15.9% [14.8%, 16.9%] | 16.5% [16.1%, 17.0%] | -0.7 [-1.9, +0.5] | 27.4% [26.1%, 28.8%] | 26.5% [25.9%, 27.2%] | +0.9 [-0.5, +2.4] |
 
 ### Mis-tap test: one tag given the wrong label
 
@@ -86,22 +86,22 @@ Damage is the change in error after the wrong tag replaces a correct one (neares
 
 | crop | k | wrong tag | trials | crop-kill change | weed-miss change | look-alike points at it | set flagged | same set flagged before the mis-tap | other tags disagree with it | correct tags also disagreed with |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Maize | 5 | weed tagged as crop | 500 | +2.1 [+1.5, +2.8] | +7.7 [+7.0, +8.6] | 51.4% [47.0%, 55.8%] | 38.4% | 20.4% | 80.8% | 29.5% |
-| Maize | 5 | crop tagged as weed | 500 | +10.2 [+9.4, +11.0] | +3.4 [+2.8, +4.0] | 62.6% [58.2%, 66.8%] | 53.4% | 19.2% | 85.6% | 30.7% |
-| Maize | 10 | weed tagged as crop | 500 | +0.6 [+0.4, +0.8] | +5.4 [+5.0, +5.9] | 41.4% [37.2%, 45.6%] | 42.6% | 23.4% | 86.6% | 18.8% |
-| Maize | 10 | crop tagged as weed | 500 | +6.7 [+6.1, +7.2] | +1.1 [+0.9, +1.4] | 62.2% [58.0%, 66.6%] | 51.2% | 21.2% | 92.4% | 18.9% |
-| Common wheat | 5 | weed tagged as crop | 500 | +3.2 [+2.6, +3.8] | +4.2 [+3.6, +4.9] | 27.6% [23.8%, 31.6%] | 22.6% | 16.6% | 65.6% | 34.8% |
-| Common wheat | 5 | crop tagged as weed | 500 | +10.4 [+9.6, +11.3] | +0.6 [+0.0, +1.2] | 60.6% [56.4%, 65.2%] | 50.0% | 24.0% | 88.2% | 38.8% |
-| Common wheat | 10 | weed tagged as crop | 500 | +1.1 [+0.8, +1.3] | +3.4 [+3.1, +3.8] | 19.2% [15.8%, 22.8%] | 27.2% | 21.4% | 73.0% | 26.1% |
-| Common wheat | 10 | crop tagged as weed | 500 | +6.5 [+5.9, +7.0] | +0.3 [+0.0, +0.6] | 52.4% [48.0%, 56.8%] | 39.4% | 18.2% | 88.8% | 25.6% |
-| Sugar beet | 5 | weed tagged as crop | 500 | +1.1 [+0.7, +1.4] | +2.7 [+2.1, +3.3] | 22.8% [19.2%, 26.4%] | 28.6% | 26.4% | 60.8% | 35.6% |
-| Sugar beet | 5 | crop tagged as weed | 500 | +13.0 [+12.0, +13.9] | -0.2 [-0.9, +0.5] | 70.4% [66.2%, 74.4%] | 62.2% | 22.6% | 91.6% | 36.1% |
-| Sugar beet | 10 | weed tagged as crop | 500 | +0.3 [+0.1, +0.5] | +2.5 [+2.1, +2.9] | 15.6% [12.6%, 18.8%] | 17.6% | 15.6% | 62.8% | 25.9% |
-| Sugar beet | 10 | crop tagged as weed | 500 | +8.1 [+7.6, +8.8] | +0.5 [+0.1, +0.9] | 60.0% [55.8%, 64.4%] | 43.8% | 17.0% | 94.4% | 27.6% |
+| Maize | 5 | weed tagged as crop | 500 | +2.1 [+1.5, +2.8] | +7.7 [+7.0, +8.6] | 51.4% [47.0%, 55.8%] | 38.4% [34.0%, 42.4%] | 20.4% [17.0%, 24.0%] | 80.8% [77.6%, 84.2%] | 29.5% [28.0%, 31.1%] |
+| Maize | 5 | crop tagged as weed | 500 | +10.2 [+9.4, +11.0] | +3.4 [+2.8, +4.0] | 62.6% [58.2%, 66.8%] | 53.4% [48.8%, 57.8%] | 19.2% [16.0%, 22.8%] | 85.6% [82.4%, 88.8%] | 30.7% [29.1%, 32.2%] |
+| Maize | 10 | weed tagged as crop | 500 | +0.6 [+0.4, +0.8] | +5.4 [+5.0, +5.9] | 41.4% [37.2%, 45.6%] | 42.6% [38.4%, 46.8%] | 23.4% [19.8%, 27.2%] | 86.6% [83.4%, 89.6%] | 18.8% [17.9%, 19.6%] |
+| Maize | 10 | crop tagged as weed | 500 | +6.7 [+6.1, +7.2] | +1.1 [+0.9, +1.4] | 62.2% [58.0%, 66.6%] | 51.2% [46.8%, 55.6%] | 21.2% [17.8%, 24.8%] | 92.4% [90.2%, 94.8%] | 18.9% [18.1%, 19.8%] |
+| Common wheat | 5 | weed tagged as crop | 500 | +3.2 [+2.6, +3.8] | +4.2 [+3.6, +4.9] | 27.6% [23.8%, 31.6%] | 22.6% [19.0%, 26.4%] | 16.6% [13.4%, 20.0%] | 65.6% [61.4%, 69.6%] | 34.8% [33.2%, 36.3%] |
+| Common wheat | 5 | crop tagged as weed | 500 | +10.4 [+9.6, +11.3] | +0.6 [+0.0, +1.2] | 60.6% [56.4%, 65.2%] | 50.0% [45.8%, 54.4%] | 24.0% [20.2%, 27.8%] | 88.2% [85.4%, 91.2%] | 38.8% [37.4%, 40.4%] |
+| Common wheat | 10 | weed tagged as crop | 500 | +1.1 [+0.8, +1.3] | +3.4 [+3.1, +3.8] | 19.2% [15.8%, 22.8%] | 27.2% [23.4%, 31.0%] | 21.4% [17.8%, 25.2%] | 73.0% [69.2%, 76.8%] | 26.1% [25.1%, 27.0%] |
+| Common wheat | 10 | crop tagged as weed | 500 | +6.5 [+5.9, +7.0] | +0.3 [+0.0, +0.6] | 52.4% [48.0%, 56.8%] | 39.4% [35.2%, 43.6%] | 18.2% [14.8%, 21.8%] | 88.8% [86.0%, 91.4%] | 25.6% [24.7%, 26.6%] |
+| Sugar beet | 5 | weed tagged as crop | 500 | +1.1 [+0.7, +1.4] | +2.7 [+2.1, +3.3] | 22.8% [19.2%, 26.4%] | 28.6% [24.6%, 32.6%] | 26.4% [22.4%, 30.4%] | 60.8% [56.2%, 65.0%] | 35.6% [34.2%, 37.1%] |
+| Sugar beet | 5 | crop tagged as weed | 500 | +13.0 [+12.0, +13.9] | -0.2 [-0.9, +0.5] | 70.4% [66.2%, 74.4%] | 62.2% [58.0%, 66.4%] | 22.6% [19.0%, 26.4%] | 91.6% [89.2%, 93.8%] | 36.1% [34.5%, 37.6%] |
+| Sugar beet | 10 | weed tagged as crop | 500 | +0.3 [+0.1, +0.5] | +2.5 [+2.1, +2.9] | 15.6% [12.6%, 18.8%] | 17.6% [14.4%, 21.0%] | 15.6% [12.6%, 19.0%] | 62.8% [58.6%, 67.0%] | 25.9% [25.0%, 26.9%] |
+| Sugar beet | 10 | crop tagged as weed | 500 | +8.1 [+7.6, +8.8] | +0.5 [+0.1, +0.9] | 60.0% [55.8%, 64.4%] | 43.8% [39.6%, 48.4%] | 17.0% [14.0%, 20.6%] | 94.4% [92.4%, 96.4%] | 27.6% [26.6%, 28.6%] |
 
 ## 3. Tag-next suggestions
 
-`scripts/run_tagnext.py` · commit `669108fc5283` · 2026-12-15T08:13:51+00:00 · embeddings `c42032d5389b`
+`scripts/run_tagnext.py` · commit `6c37ba7f33fa` · 2026-12-16T03:07:58+00:00 · embeddings `c42032d5389b`
 
 Start: 2 crop + 2 weed tags. Then 10 tags are added one at a time. Errors are measured on a held-out half of the plants. Values after 10 added tags. AUROC is the chance a random crop plant scores above a random weed (it does not depend on the crop/weed cut-off).
 
@@ -182,51 +182,68 @@ For the 'needs scanning' strategy: how many plants the farmer would look at befo
 
 | classifier | crop | looking for a | median plants looked at | mean | 90th percentile |
 |---|---|---|---|---|---|
-| nearest tag | Maize | crop | 46 | 91.8 | 231 |
-| nearest tag | Maize | weed | 1 | 1.0 | 1 |
-| class average | Maize | crop | 22 | 88.7 | 191 |
-| class average | Maize | weed | 1 | 1.0 | 1 |
-| nearest tag | Common wheat | crop | 42 | 94.4 | 214 |
-| nearest tag | Common wheat | weed | 1 | 1.0 | 1 |
-| class average | Common wheat | crop | 33 | 127.5 | 461 |
-| class average | Common wheat | weed | 1 | 1.0 | 1 |
-| nearest tag | Sugar beet | crop | 52 | 106.0 | 287 |
-| nearest tag | Sugar beet | weed | 1 | 1.0 | 1 |
-| class average | Sugar beet | crop | 26 | 75.5 | 190 |
-| class average | Sugar beet | weed | 1 | 1.0 | 1 |
+| nearest tag | Maize | crop | 46 [40, 52] | 91.8 | 231 |
+| nearest tag | Maize | weed | 1 [1, 1] | 1.0 | 1 |
+| class average | Maize | crop | 22 [20, 26] | 88.7 | 191 |
+| class average | Maize | weed | 1 [1, 1] | 1.0 | 1 |
+| nearest tag | Common wheat | crop | 42 [38, 46] | 94.4 | 214 |
+| nearest tag | Common wheat | weed | 1 [1, 1] | 1.0 | 1 |
+| class average | Common wheat | crop | 33 [28, 37] | 127.5 | 461 |
+| class average | Common wheat | weed | 1 [1, 1] | 1.0 | 1 |
+| nearest tag | Sugar beet | crop | 52 [46, 58] | 106.0 | 287 |
+| nearest tag | Sugar beet | weed | 1 [1, 1] | 1.0 | 1 |
+| class average | Sugar beet | crop | 26 [24, 31] | 75.5 | 190 |
+| class average | Sugar beet | weed | 1 [1, 1] | 1.0 | 1 |
 
 ## 4. Readiness score
 
-`scripts/run_readiness.py` · commit `669108fc5283` · 2026-12-15T08:15:13+00:00 · embeddings `c42032d5389b`
+`scripts/run_readiness.py` · commit `6c37ba7f33fa` · 2026-12-16T03:06:33+00:00 · embeddings `c42032d5389b`
 
-A linear score fitted on two crops predicts balanced accuracy on the third. 'Same size' columns are rank correlations among tag sets with the same number of tags; a score that only tracks the number of tags gets about 0 there.
+A linear score fitted on two crops predicts balanced accuracy on the third. 'Gain over k only' is the pooled rank correlation minus that of a score that only counts tags, on the same tag sets. 'Same size' is the rank correlation among tag sets with the same number of tags, averaged over the five sizes.
 
-| classifier | score | held-out crop | mean abs. error (points) | rank corr., pooled | same size, k=2 | same size, k=3 | same size, k=5 | same size, k=10 | same size, k=20 |
-|---|---|---|---|---|---|---|---|---|---|
-| nearest tag | k only | Maize | 8.3 | 0.78 | n/a | n/a | n/a | n/a | n/a |
-| nearest tag | k only | Common wheat | 5.0 | 0.80 | n/a | n/a | n/a | n/a | n/a |
-| nearest tag | k only | Sugar beet | 5.2 | 0.73 | n/a | n/a | n/a | n/a | n/a |
-| nearest tag | tags only | Maize | 8.6 | 0.77 [0.74, 0.79] | -0.01 | -0.01 | 0.17 | 0.21 | 0.12 |
-| nearest tag | tags only | Common wheat | 5.0 | 0.77 [0.74, 0.79] | -0.06 | -0.06 | -0.02 | 0.06 | 0.10 |
-| nearest tag | tags only | Sugar beet | 5.0 | 0.73 [0.70, 0.75] | 0.17 | 0.13 | 0.18 | 0.15 | 0.06 |
-| nearest tag | tags + unlabeled | Maize | 8.6 | 0.76 [0.74, 0.78] | -0.07 | 0.05 | 0.05 | 0.11 | 0.03 |
-| nearest tag | tags + unlabeled | Common wheat | 4.9 | 0.76 [0.74, 0.78] | 0.03 | -0.09 | -0.01 | -0.01 | 0.11 |
-| nearest tag | tags + unlabeled | Sugar beet | 4.8 | 0.72 [0.69, 0.75] | 0.08 | 0.06 | 0.01 | 0.19 | 0.26 |
-| class average | k only | Maize | 7.6 | 0.58 | n/a | n/a | n/a | n/a | n/a |
-| class average | k only | Common wheat | 5.4 | 0.67 | n/a | n/a | n/a | n/a | n/a |
-| class average | k only | Sugar beet | 5.1 | 0.62 | n/a | n/a | n/a | n/a | n/a |
-| class average | tags only | Maize | 7.9 | 0.68 [0.65, 0.71] | 0.07 | 0.36 | 0.55 | 0.72 | 0.82 |
-| class average | tags only | Common wheat | 5.6 | 0.69 [0.67, 0.72] | 0.18 | 0.13 | 0.42 | 0.49 | 0.47 |
-| class average | tags only | Sugar beet | 4.7 | 0.66 [0.63, 0.68] | 0.15 | 0.12 | 0.31 | 0.48 | 0.58 |
-| class average | tags + unlabeled | Maize | 8.2 | 0.68 [0.65, 0.70] | 0.07 | 0.28 | 0.50 | 0.66 | 0.79 |
-| class average | tags + unlabeled | Common wheat | 5.5 | 0.68 [0.65, 0.70] | 0.27 | 0.23 | 0.34 | 0.21 | -0.07 |
-| class average | tags + unlabeled | Sugar beet | 4.6 | 0.66 [0.64, 0.69] | 0.25 | 0.13 | 0.29 | 0.48 | 0.56 |
+| classifier | score | held-out crop | tag sets | mean abs. error (points) | rank corr., pooled | gain over k only | rank corr., same size |
+|---|---|---|---|---|---|---|---|
+| nearest tag | k only | Maize | 1500 | 8.4 [8.2, 8.6] | 0.79 [0.77, 0.81] | n/a | n/a |
+| nearest tag | k only | Common wheat | 1500 | 5.0 [4.8, 5.2] | 0.79 [0.77, 0.81] | n/a | n/a |
+| nearest tag | k only | Sugar beet | 1500 | 5.1 [5.0, 5.3] | 0.74 [0.71, 0.76] | n/a | n/a |
+| nearest tag | tags only | Maize | 1500 | 8.6 [8.4, 8.9] | 0.77 [0.75, 0.79] | -0.02 [-0.02, -0.01] | 0.04 [-0.01, 0.09] |
+| nearest tag | tags only | Common wheat | 1500 | 5.0 [4.8, 5.3] | 0.76 [0.74, 0.78] | -0.03 [-0.04, -0.02] | -0.03 [-0.08, 0.02] |
+| nearest tag | tags only | Sugar beet | 1500 | 5.0 [4.8, 5.2] | 0.74 [0.72, 0.77] | +0.01 [+0.00, +0.02] | 0.17 [0.12, 0.22] |
+| nearest tag | tags + unlabeled | Maize | 1500 | 8.5 [8.3, 8.8] | 0.78 [0.76, 0.80] | -0.01 [-0.02, -0.00] | 0.09 [0.04, 0.14] |
+| nearest tag | tags + unlabeled | Common wheat | 1500 | 5.0 [4.7, 5.2] | 0.76 [0.73, 0.78] | -0.04 [-0.05, -0.03] | -0.00 [-0.05, 0.04] |
+| nearest tag | tags + unlabeled | Sugar beet | 1500 | 4.7 [4.5, 4.9] | 0.73 [0.70, 0.75] | -0.01 [-0.02, +0.00] | 0.12 [0.07, 0.17] |
+| class average | k only | Maize | 1500 | 7.7 [7.5, 8.0] | 0.58 [0.54, 0.61] | n/a | n/a |
+| class average | k only | Common wheat | 1500 | 5.5 [5.2, 5.7] | 0.68 [0.65, 0.70] | n/a | n/a |
+| class average | k only | Sugar beet | 1500 | 5.0 [4.7, 5.2] | 0.67 [0.64, 0.69] | n/a | n/a |
+| class average | tags only | Maize | 1500 | 7.9 [7.6, 8.1] | 0.68 [0.65, 0.71] | +0.10 [+0.08, +0.12] | 0.48 [0.44, 0.51] |
+| class average | tags only | Common wheat | 1500 | 5.5 [5.3, 5.7] | 0.72 [0.69, 0.74] | +0.04 [+0.03, +0.05] | 0.39 [0.34, 0.43] |
+| class average | tags only | Sugar beet | 1500 | 4.7 [4.4, 4.9] | 0.71 [0.68, 0.73] | +0.04 [+0.03, +0.05] | 0.38 [0.33, 0.42] |
+| class average | tags + unlabeled | Maize | 1500 | 8.3 [8.1, 8.6] | 0.69 [0.66, 0.71] | +0.11 [+0.08, +0.13] | 0.46 [0.42, 0.49] |
+| class average | tags + unlabeled | Common wheat | 1500 | 5.5 [5.3, 5.8] | 0.69 [0.66, 0.72] | +0.02 [+0.00, +0.03] | 0.21 [0.17, 0.26] |
+| class average | tags + unlabeled | Sugar beet | 1500 | 4.5 [4.3, 4.8] | 0.71 [0.68, 0.73] | +0.04 [+0.02, +0.06] | 0.37 [0.33, 0.42] |
+
+### Rank correlation within each tag-set size
+
+| classifier | score | held-out crop | k=2 | k=3 | k=5 | k=10 | k=20 |
+|---|---|---|---|---|---|---|---|
+| nearest tag | tags only | Maize | -0.13 [-0.23, -0.03] | -0.02 [-0.13, 0.11] | 0.09 [-0.02, 0.20] | 0.16 [0.05, 0.26] | 0.11 [-0.02, 0.22] |
+| nearest tag | tags only | Common wheat | -0.12 [-0.22, -0.01] | -0.01 [-0.12, 0.09] | -0.14 [-0.24, -0.02] | 0.00 [-0.11, 0.10] | 0.10 [-0.00, 0.21] |
+| nearest tag | tags only | Sugar beet | 0.05 [-0.06, 0.16] | 0.27 [0.16, 0.37] | 0.27 [0.15, 0.37] | 0.22 [0.07, 0.33] | 0.05 [-0.06, 0.15] |
+| nearest tag | tags + unlabeled | Maize | -0.14 [-0.25, -0.03] | 0.01 [-0.10, 0.12] | 0.11 [0.00, 0.20] | 0.23 [0.12, 0.34] | 0.26 [0.16, 0.36] |
+| nearest tag | tags + unlabeled | Common wheat | 0.07 [-0.05, 0.17] | 0.04 [-0.08, 0.16] | -0.15 [-0.25, -0.04] | -0.05 [-0.15, 0.06] | 0.09 [-0.03, 0.20] |
+| nearest tag | tags + unlabeled | Sugar beet | -0.03 [-0.13, 0.10] | 0.05 [-0.08, 0.15] | 0.04 [-0.08, 0.15] | 0.21 [0.09, 0.31] | 0.33 [0.22, 0.42] |
+| class average | tags only | Maize | 0.06 [-0.05, 0.17] | 0.22 [0.11, 0.33] | 0.53 [0.44, 0.61] | 0.78 [0.73, 0.82] | 0.82 [0.77, 0.85] |
+| class average | tags only | Common wheat | 0.18 [0.08, 0.30] | 0.18 [0.06, 0.29] | 0.35 [0.24, 0.44] | 0.57 [0.47, 0.65] | 0.65 [0.58, 0.72] |
+| class average | tags only | Sugar beet | 0.20 [0.08, 0.31] | 0.17 [0.05, 0.27] | 0.31 [0.22, 0.42] | 0.49 [0.39, 0.57] | 0.73 [0.67, 0.78] |
+| class average | tags + unlabeled | Maize | -0.00 [-0.12, 0.11] | 0.22 [0.11, 0.33] | 0.50 [0.42, 0.58] | 0.74 [0.67, 0.79] | 0.81 [0.77, 0.85] |
+| class average | tags + unlabeled | Common wheat | 0.26 [0.17, 0.37] | 0.18 [0.08, 0.27] | 0.26 [0.16, 0.36] | 0.29 [0.19, 0.38] | 0.09 [-0.01, 0.20] |
+| class average | tags + unlabeled | Sugar beet | 0.20 [0.08, 0.31] | 0.20 [0.06, 0.33] | 0.32 [0.20, 0.42] | 0.50 [0.41, 0.58] | 0.64 [0.55, 0.71] |
 
 ## 5. Bonus: spotting an untagged weed species
 
 ### 3 tags per species
 
-`scripts/run_novelty.py` · commit `669108fc5283` · 2026-12-15T08:15:31+00:00 · embeddings `c42032d5389b`
+`scripts/run_novelty.py` · commit `6c37ba7f33fa` · 2026-12-16T03:08:15+00:00 · embeddings `c42032d5389b`
 
 | crop | trials | AUROC, untagged species vs the rest | untagged species caught in a group | tagged species wrongly in a group | alert raised | alert raised with nothing left out (control) |
 |---|---|---|---|---|---|---|
@@ -236,7 +253,7 @@ A linear score fitted on two crops predicts balanced accuracy on the third. 'Sam
 
 ### 10 tags per species (sensitivity check)
 
-`scripts/run_novelty.py --tags-per-species 10 --seed 809 --name novelty_10tags` · commit `669108fc5283` · 2026-12-15T08:15:44+00:00 · embeddings `c42032d5389b`
+`scripts/run_novelty.py --tags-per-species 10 --seed 809 --name novelty_10tags` · commit `6c37ba7f33fa` · 2026-12-16T03:08:29+00:00 · embeddings `c42032d5389b`
 
 | crop | trials | AUROC, untagged species vs the rest | untagged species caught in a group | tagged species wrongly in a group | alert raised | alert raised with nothing left out (control) |
 |---|---|---|---|---|---|---|
@@ -244,17 +261,17 @@ A linear score fitted on two crops predicts balanced accuracy on the third. 'Sam
 | Common wheat | 180 | 0.68 [0.66, 0.70] | 14.2% [12.4%, 16.1%] | 3.1% [2.8%, 3.4%] | 100% | 100% of 20 trials |
 | Sugar beet | 180 | 0.68 [0.66, 0.69] | 13.8% [11.9%, 15.8%] | 3.0% [2.8%, 3.3%] | 100% | 100% of 20 trials |
 
-### By untagged species (3 tags per species, mean over the three crops)
+### By untagged species (3 tags per species, all three crops together)
 
-| untagged species | AUROC | caught in a group | tagged species wrongly in a group |
-|---|---|---|---|
-| Small-flowered Cranesbill | 0.83 | 34.7% | 5.0% |
-| Charlock | 0.76 | 15.3% | 4.6% |
-| Scentless Mayweed | 0.69 | 20.4% | 5.4% |
-| Black-grass | 0.65 | 20.5% | 5.5% |
-| Cleavers | 0.64 | 3.0% | 5.5% |
-| Fat Hen | 0.64 | 8.1% | 5.3% |
-| Loose Silky-bent | 0.54 | 7.0% | 6.0% |
-| Shepherd's Purse | 0.51 | 2.7% | 4.7% |
-| Common Chickweed | 0.46 | 0.7% | 4.6% |
+| untagged species | trials | AUROC | caught in a group | tagged species wrongly in a group |
+|---|---|---|---|---|
+| Small-flowered Cranesbill | 60 | 0.83 [0.82, 0.85] | 34.7% [31.4%, 37.7%] | 5.0% [4.2%, 5.8%] |
+| Charlock | 60 | 0.76 [0.75, 0.77] | 15.3% [12.6%, 18.2%] | 4.6% [3.6%, 5.6%] |
+| Scentless Mayweed | 60 | 0.69 [0.68, 0.70] | 20.4% [18.4%, 22.5%] | 5.4% [4.3%, 6.5%] |
+| Black-grass | 60 | 0.65 [0.64, 0.66] | 20.5% [18.1%, 23.0%] | 5.5% [4.5%, 6.7%] |
+| Cleavers | 60 | 0.64 [0.63, 0.65] | 3.0% [2.0%, 4.0%] | 5.5% [4.6%, 6.5%] |
+| Fat Hen | 60 | 0.64 [0.63, 0.64] | 8.1% [6.7%, 9.5%] | 5.3% [4.5%, 6.1%] |
+| Loose Silky-bent | 60 | 0.54 [0.53, 0.56] | 7.0% [5.8%, 8.4%] | 6.0% [4.7%, 7.2%] |
+| Shepherd's Purse | 60 | 0.51 [0.50, 0.52] | 2.7% [1.8%, 3.6%] | 4.7% [3.8%, 5.6%] |
+| Common Chickweed | 60 | 0.46 [0.45, 0.47] | 0.7% [0.5%, 1.0%] | 4.6% [3.9%, 5.3%] |
 
