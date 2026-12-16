@@ -44,7 +44,7 @@ Weekend 1 and the demo are built and run on real data. Full tables: `results/RES
 - **Readiness:** for nearest tag the score is no better than counting tags; for class average it adds signal.
 - **Missing-weed detector (bonus):** does not work (alerts in every control trial).
 
-Not done: the demo video, and a screenshot of the app for the README.
+Not done: the demo video. The README screenshot is `docs/demo.jpg`; retake it if the page changes.
 
 ## Pipeline
 
@@ -100,6 +100,7 @@ web/                  demo page: index.html, app.css, app.js
 app/                  earlier Streamlit version of the demo
 tests/                pytest on synthetic embeddings, never real data
 data/                 gitignored: raw images, embeddings
+docs/                 demo screenshot used in the README
 results/              per-trial data, summaries, figures, RESULTS.md
 ```
 

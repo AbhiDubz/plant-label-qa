@@ -166,7 +166,13 @@ One possible reason is that plants of one species look very different at differe
 
 ## Demo
 
-A tap-to-tag page built for a tablet. Start it, then open http://127.0.0.1:8765.
+A tap-to-tag page built for a tablet.
+
+![The demo: tagged plant photos on the left, checks on the tags on the right](docs/demo.jpg)
+
+*One example tag set, not a result from the experiments. Plant photos: Plant Seedlings Dataset, Aarhus University, CC BY-SA 4.0.*
+
+Start it, then open http://127.0.0.1:8765.
 
 ```bash
 uv run python -m plant_label_qa.server
@@ -246,6 +252,7 @@ scripts/              one script per experiment; each writes to results/
 web/                  demo page (HTML, CSS, JavaScript)
 app/                  earlier Streamlit version of the demo
 tests/                tests on synthetic embeddings (no dataset needed)
+docs/                 demo screenshot
 results/              tables, per-trial data, figures, RESULTS.md
 data/                 images and embeddings (not committed)
 ```
