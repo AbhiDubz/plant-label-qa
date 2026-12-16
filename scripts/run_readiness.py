@@ -9,7 +9,11 @@ readiness scores are compared, each fitted on two crops and tested on the third:
 Rank correlation is reported pooled over k and within each k, because a score
 that only tracks the number of tags is no better than counting them.
 
-Usage: uv run python scripts/run_readiness.py [--trials 300] [--seed 303]
+The first run used seed 303. The "k only" control and the "tags + unlabeled"
+score were added after seeing it, so the reported run uses a seed that no
+design decision looked at.
+
+Usage: uv run python scripts/run_readiness.py [--trials 300] [--seed 909]
 Writes results/readiness/ and results/figures/readiness_*.png
 """
 
@@ -23,6 +27,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
+from scipy.stats import spearmanr
 from sklearn.linear_model import LinearRegression
 
 from plant_label_qa import plots
@@ -30,7 +35,7 @@ from plant_label_qa.checks.readiness import FEATURES
 from plant_label_qa.config import CROPS, FIGURES_DIR, RESULTS_DIR
 from plant_label_qa.experiments import load_default, run_trials, write_run_json
 from plant_label_qa.fewshot import RULES
-from plant_label_qa.metrics import spearman_ci
+from plant_label_qa.metrics import mean_ci, spearman_ci
 
 KS = (2, 3, 5, 10, 20)
 UNLABELED = ("unl_mean_abs_margin", "unl_low_margin_share")
@@ -44,12 +49,34 @@ def design(df: pd.DataFrame, features) -> np.ndarray:
                             for f in features])
 
 
+def rank_corr(a, b) -> float:
+    return float(spearmanr(a, b).statistic)
+
+
+def same_size_ci(score, actual, k, rng, n_boot: int = 500) -> tuple[float, float, float]:
+    """Rank correlation within each k, averaged over k, with a 95% bootstrap interval
+    (tag sets are resampled within each k)."""
+    groups = [np.flatnonzero(k == v) for v in KS]
+    stat = lambda idx: float(np.mean([rank_corr(score[i], actual[i]) for i in idx]))
+    boots = [stat([rng.choice(i, len(i)) for i in groups]) for _ in range(n_boot)]
+    return (stat(groups), *map(float, np.quantile(boots, [0.025, 0.975])))
+
+
+def corr_gain_ci(score, control, actual, rng, n_boot: int = 500) -> tuple[float, float, float]:
+    """How much higher the score's pooled rank correlation is than the control's, on the
+    same tag sets, with a 95% paired bootstrap interval."""
+    stat = lambda i: rank_corr(score[i], actual[i]) - rank_corr(control[i], actual[i])
+    n = len(actual)
+    boots = [stat(rng.integers(0, n, n)) for _ in range(n_boot)]
+    return (stat(np.arange(n)), *map(float, np.quantile(boots, [0.025, 0.975])))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--embeddings", type=Path, default=None)
     ap.add_argument("--trials", type=int, default=300, help="trials per crop and k")
-    ap.add_argument("--seed", type=int, default=303)
+    ap.add_argument("--seed", type=int, default=909)
     ap.add_argument("--figure-model", default="tags only", choices=list(MODELS))
     args = ap.parse_args()
 
@@ -76,25 +103,29 @@ def main() -> int:
     loco, preds = [], []
     for rule in RULES:
         d = df[df.rule == rule]
+        control = {}  # held-out crop -> predictions of the "k only" score
         for name, feats in MODELS.items():
             for held in CROPS:
                 train, test = d[d.crop != held], d[d.crop == held]
                 model = LinearRegression().fit(design(train, feats), train["balanced_acc"])
                 p = np.clip(model.predict(design(test, feats)), 0, 1)
+                actual, k = test["balanced_acc"].to_numpy(), test["k"].to_numpy()
                 preds.append(test.assign(readiness=p, model=name))
                 row = {"rule": rule, "model": name, "held_out_crop": held, "n_trials": len(test),
-                       "mean_abs_error": float(np.abs(p - test["balanced_acc"]).mean()),
-                       "mean_error": float((p - test["balanced_acc"]).mean())}
-                if name != "k only":
-                    rho, lo, hi = spearman_ci(p, test["balanced_acc"], rng, n_boot=500)
-                    row |= {"spearman": rho, "spearman_lo": lo, "spearman_hi": hi}
-                    for k in KS:
-                        sel = (test.k == k).to_numpy()
-                        w, wlo, whi = spearman_ci(p[sel], test["balanced_acc"][sel], rng, n_boot=300)
-                        row |= {f"spearman_k{k}": w, f"spearman_k{k}_lo": wlo, f"spearman_k{k}_hi": whi}
-                else:  # one score per k, so only the pooled rank correlation is defined
-                    from scipy.stats import spearmanr
-                    row["spearman"] = float(spearmanr(p, test["balanced_acc"]).statistic)
+                       "mean_error": float((p - actual).mean())}
+
+                def add(key, values):
+                    row.update(zip((key, f"{key}_lo", f"{key}_hi"), values))
+
+                add("mean_abs_error", mean_ci(np.abs(p - actual), rng))
+                add("spearman", spearman_ci(p, actual, rng, n_boot=500))
+                if name == "k only":  # one score per k, so nothing to rank within a size
+                    control[held] = p
+                else:
+                    add("gain_over_k_only", corr_gain_ci(p, control[held], actual, rng))
+                    add("same_size", same_size_ci(p, actual, k, rng))
+                    for v in KS:
+                        add(f"spearman_k{v}", spearman_ci(p[k == v], actual[k == v], rng, n_boot=300))
                 loco.append(row)
     loco, preds = pd.DataFrame(loco), pd.concat(preds)
 
@@ -133,11 +164,12 @@ def main() -> int:
             r = loco[(loco.rule == rule) & (loco.held_out_crop == crop)
                      & (loco.model == args.figure_model)].iloc[0]
             ax.set_title(f"{crop}")
-            within = np.mean([r[f"spearman_k{k}"] for k in KS])
-            ax.text(0.97, 0.03, f"rank corr., all sizes pooled: {r.spearman:.2f}\n"
-                                f"rank corr., same size (mean): {within:.2f}\n"
-                                f"mean abs. error: {r.mean_abs_error:.1%}", transform=ax.transAxes,
-                    va="bottom", ha="right", fontsize=9, color=plots.TEXT,
+            ax.text(0.97, 0.03,
+                    f"rank corr., all sizes: {r.spearman:.2f} [{r.spearman_lo:.2f}, {r.spearman_hi:.2f}]\n"
+                    f"rank corr., same size: {r.same_size:.2f} [{r.same_size_lo:.2f}, {r.same_size_hi:.2f}]\n"
+                    f"mean abs. error: {r.mean_abs_error:.1%} "
+                    f"[{r.mean_abs_error_lo:.1%}, {r.mean_abs_error_hi:.1%}]",
+                    transform=ax.transAxes, va="bottom", ha="right", fontsize=8, color=plots.TEXT,
                     bbox={"facecolor": "white", "alpha": 0.85, "edgecolor": "none", "pad": 2})
             ax.set_xlabel("readiness score (predicted from tags only)")
             ax.grid(axis="x", visible=True)
@@ -146,7 +178,7 @@ def main() -> int:
             ax.set_xlim(lo_lim, 1.005)
             ax.set_ylim(lo_lim, 1.005)
         axes[0].set_ylabel("actual balanced accuracy\non untagged plants")
-        plots.header(fig, "Readiness score vs actual accuracy",
+        plots.header(fig, "Readiness score vs actual balanced accuracy",
                      f"{plots.RULE_STYLE[rule]['label'].capitalize()} classifier; '{args.figure_model}' "
                      "score fitted on the other two crops; each dot is one random tag set; "
                      "dashed line = perfect.", axes[0])
@@ -156,7 +188,8 @@ def main() -> int:
         plots.save(fig, FIGURES_DIR / f"readiness_vs_actual_{rule}.png")
 
     pd.set_option("display.width", 250)
-    cols = ["rule", "model", "held_out_crop", "mean_abs_error", "spearman"] + [f"spearman_k{k}" for k in KS]
+    cols = ["rule", "model", "held_out_crop", "mean_abs_error", "spearman", "gain_over_k_only",
+            "gain_over_k_only_lo", "gain_over_k_only_hi", "same_size", "same_size_lo", "same_size_hi"]
     print(loco[cols].round(3).to_string(index=False))
     print(raw[raw.scope.isin(["all k pooled", "k=5"])][
         ["crop", "rule", "scope", "feature", "balanced_acc_spearman", "crop_kill_spearman",

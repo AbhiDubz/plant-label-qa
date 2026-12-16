@@ -174,8 +174,9 @@ n_warnings = len(a.lookalikes) + len(a.suspicious_tags)
 m1, m2, m3, m4 = st.columns(4)
 m1.metric("Crop tags", a.n_crop, border=True)
 m2.metric("Weed tags", a.n_weed, border=True)
-m3.metric("Readiness", "n/a" if a.readiness is None else f"{a.readiness:.0%}", border=True,
-          help="Predicted balanced accuracy, estimated from the tags alone. In our tests it was "
+m3.metric("Balanced accuracy (est.)", "n/a" if a.readiness is None else f"{a.readiness:.0%}", border=True,
+          help="The average of crop kept and weeds caught, estimated from the tags alone. It can "
+               "hide a high crop-kill rate. In our tests it was "
                "off by about 5 to 9 points on average, and for the nearest-tag classifier it was "
                "no better than counting tags.")
 m4.metric("Warnings", n_warnings, border=True, help="Look-alike tag pairs plus tags that "
@@ -296,7 +297,7 @@ with tab_checks:
         st.info(f"{sum(len(x) for x in a.unknown_groups)} untagged plants are unlike every tag. "
                 f"The largest group has {len(g)} plants. Is this a weed you have not tagged?",
                 icon=":material/help:")
-        finding("this check is weak. It raised a group in every trial, even when every species "
+        finding("this check is weak. It raised a group in all 60 test runs where every species "
                 "had been tagged, and caught only about 12% to 13% of a truly forgotten species.")
         grid(g[:PER_ROW], "unk")
 

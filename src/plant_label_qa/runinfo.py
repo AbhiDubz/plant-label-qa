@@ -13,11 +13,14 @@ from .config import REPO_ROOT
 
 
 def git_commit() -> str:
-    """Current commit hash, with '-dirty' if tracked files have uncommitted changes."""
+    """Current commit hash, with '-dirty' if tracked files have uncommitted changes.
+
+    results/ is ignored: the scripts write there, so it always changes during a run."""
     try:
         sha = subprocess.run(["git", "rev-parse", "HEAD"], cwd=REPO_ROOT, check=True,
                              capture_output=True, text=True).stdout.strip()
-        dirty = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no"],
+        dirty = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no",
+                                "--", ".", ":(exclude)results"],
                                cwd=REPO_ROOT, check=True, capture_output=True,
                                text=True).stdout.strip()
         return sha + ("-dirty" if dirty else "")

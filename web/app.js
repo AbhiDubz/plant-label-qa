@@ -254,7 +254,7 @@ function renderStatus(r) {
   let note = "Tag one of each to start";
   if (r.ready) {
     note = r.readiness === null ? "Tag 2 of each for an estimate"
-      : `About ${Math.round(r.readiness * 100)}% accurate`;
+      : `Balanced accuracy about ${Math.round(r.readiness * 100)}%`;
   }
   status.replaceChildren(crop, weed, el("span", "s-note", note));
   $("#live").textContent = `${plural(r.n_crop, "crop tag")}, ${plural(r.n_weed, "weed tag")}. ${note}.`;
@@ -293,7 +293,7 @@ function renderPanel(r) {
       : "Mostly crop. Tag more weeds, ideally one of each kind you can see.";
   }
 
-  // Estimated accuracy.
+  // Estimated balanced accuracy.
   $("#accuracy").hidden = false;
   if (r.readiness === null) {
     $("#accuracy-value").textContent = "Not yet";
@@ -301,7 +301,8 @@ function renderPanel(r) {
   } else {
     $("#accuracy-value").textContent = `${Math.round(r.readiness * 100)}%`;
     $("#accuracy-note").textContent =
-      "A rough estimate from the tags alone. In tests it was off by 5 to 9 points.";
+      "The average of crop kept and weeds caught, so it can hide a high crop kill. " +
+      "A rough guess from the tags alone: off by 5 to 9 points in tests.";
   }
 
   // Tags worth a second look.

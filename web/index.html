@@ -60,7 +60,7 @@
     </section>
 
     <section id="accuracy" class="block" hidden>
-      <h2>Estimated accuracy</h2>
+      <h2>Estimated balanced accuracy</h2>
       <p class="figure" id="accuracy-value"></p>
       <p class="quiet" id="accuracy-note"></p>
     </section>
@@ -101,7 +101,8 @@
 
     <details class="block fold">
       <summary>How reliable are these checks?</summary>
-      <p><b>Estimated accuracy</b> was off by 5 to 9 points on average in tests. With the
+      <p><b>Estimated balanced accuracy</b> is the average of two rates: crop kept and weeds caught.
+        A fair score can still hide a lot of killed crop. It was off by 5 to 9 points on average in tests. With the
         nearest-tag setting it was no better than counting your tags.</p>
       <p><b>Look-alike tags</b> did not make results clearly worse when every tag was right.
         They are worth a look because they often point at a crop plant tagged as weed.</p>
@@ -109,7 +110,7 @@
         tags also trip it.</p>
       <p><b>Tag next</b> suggestions are almost always weeds. Keep adding crop tags too: tag
         sets heavy on weeds killed far more crop.</p>
-      <p><b>Unlike any tag</b> is weak. It found a group in every trial, even when every
+      <p><b>Unlike any tag</b> is weak. It found a group in all 60 test runs where every
         species had been tagged.</p>
     </details>
 

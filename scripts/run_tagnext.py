@@ -86,6 +86,17 @@ def main() -> int:
     depths = pd.DataFrame(depths)
     scan = depths.groupby(["crop", "rule", "wanted"])["plants_looked_at"].describe(
         percentiles=[0.5, 0.9]).reset_index()
+    # 95% interval on the median, resampling whole trials (a trial's rounds are related).
+    scan_rng = np.random.default_rng(args.seed)
+    lows, highs = [], []
+    for _, s in scan.iterrows():
+        g = depths[(depths.crop == s.crop) & (depths.rule == s.rule) & (depths.wanted == s.wanted)]
+        m = g.pivot(index="trial", columns="round", values="plants_looked_at").to_numpy()
+        boots = [np.median(m[scan_rng.integers(0, len(m), len(m))]) for _ in range(2000)]
+        lo, hi = np.quantile(boots, [0.025, 0.975])
+        lows.append(lo)
+        highs.append(hi)
+    scan["median_lo"], scan["median_hi"] = lows, highs
     scan.to_csv(out / "scan_depth.csv", index=False)
     write_run_json(out, vars(args), emb, emb_path, {"arms": ARMS})
 

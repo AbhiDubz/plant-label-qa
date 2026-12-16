@@ -95,6 +95,8 @@ def main() -> int:
     summary.to_csv(out / "by_held_out_species.csv", index=False)
     control_summary.to_csv(out / "control_no_species_held_out.csv", index=False)
     overall.to_csv(out / "overall_by_crop.csv", index=False)
+    summarise(held.assign(alert=held.alert.astype(float)), ["held_out"], cols).to_csv(
+        out / "by_species_all_crops.csv", index=False)
     write_run_json(out, vars(args), emb, emb_path)
 
     plots.apply_style()

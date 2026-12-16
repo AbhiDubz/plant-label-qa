@@ -9,19 +9,19 @@ It builds the few-shot classifier on a public seedling dataset, measures its two
 - **Crop-kill rate**: crop predicted as weed. This is the costly error.
 - **Weed-miss rate**: weed predicted as crop.
 
-Every number in this README comes from a script in this repo. The full tables, with the command, seed and commit behind each, are in [results/RESULTS.md](results/RESULTS.md). Square brackets are 95% bootstrap intervals over random trials.
+Every number in this README comes from a script in this repo. The full tables, with the command, seed and commit behind each, are in [results/RESULTS.md](results/RESULTS.md). Square brackets are 95% bootstrap intervals over random trials. Where the text gives a range ("2.5 to 7.7 points"), it runs from the lowest to the highest average across crops and settings; the interval for each one is in the tables.
 
 ## What I found
 
-1. **Which class you tag matters more than which plant you tag.** Starting from 2 crop and 2 weed tags and adding 10 more, tagging "the plant the model is least sure about" every time left crop-kill at 35.2% (maize), 53.4% (wheat) and 22.0% (sugar beet), because almost every suggested plant is a weed. Making every other tag a crop gave 12.3%, 13.7% and 7.4%.
-2. **Least-sure suggestions help a little, and mainly on weeds.** They lowered weed-miss by 1.9 to 3.8 points compared with random tagging, and improved the model's ranking of crop above weed slightly. Once every other tag was a crop, the suggestions made no consistent difference.
-3. **The look-alike warning does not flag worse tag sets when the tags are correct.** Flagged and unflagged sets differed by a few points, in both directions. Its real use is catching a mis-tap: when a crop plant was wrongly tagged as weed, the closest crop/weed pair pointed at the wrong tag in 52.4% to 70.4% of cases.
-4. **The readiness score mostly counts tags.** For the nearest-tag classifier it was no better than a score built from the number of tags alone. For the class-average classifier it added real signal.
-5. **The bonus check (spotting a weed species nobody tagged) did not work.** It raised an alert in every trial, including the control where no species was left out.
+1. **Which class you tag matters more than which plant you tag.** Each trial starts from 2 crop and 2 weed tags and adds 10 more. Tagging "the plant the model is least sure about" every time left crop-kill at 35.2% [33.5%, 36.9%] for maize, 53.4% [51.4%, 55.5%] for wheat and 22.0% [20.5%, 23.6%] for sugar beet. Making every other tag a crop gave 12.3% [11.4%, 13.3%], 13.7% [12.6%, 14.8%] and 7.4% [6.7%, 8.1%]. The price is a higher weed-miss rate.
+2. **Least-sure suggestions help a little, and mainly on weeds.** With the nearest-tag classifier they lowered weed-miss by 1.9 to 3.8 points compared with random tagging, and slightly improved how well the model ranks crop above weed. Once every other tag was a crop, they made no consistent difference.
+3. **The look-alike warning does not flag worse tag sets when the tags are correct.** Flagged and unflagged sets differed by a few points, in both directions. It is more useful for catching a mis-tap: when a crop plant was wrongly tagged as weed, the closest crop/weed pair included the wrong tag in 52.4% to 70.4% of cases.
+4. **The readiness score mostly counts tags.** For the nearest-tag classifier it was no better overall than a score built from the number of tags alone. For the class-average classifier it added real signal.
+5. **The bonus check (spotting a weed species nobody tagged) did not work.** It raised an alert in all 60 control trials, where no species had been left out.
 
 ![Tag-next chart](results/figures/tagnext_nearest.png)
 
-*Headline chart. Blue lines use least-sure suggestions; orange lines tag at random. Solid lines make every other tag a crop; dashed lines take whatever plant comes. The gap between solid and dashed is far larger than the gap between blue and orange.*
+*Headline chart. Blue lines use least-sure suggestions; orange lines tag at random. Solid lines make every other tag a crop; dashed lines take whatever plant comes. On both error rates, the gap between solid and dashed is far larger than the gap between blue and orange.*
 
 ## Setup
 
@@ -49,14 +49,14 @@ Nearest-tag classifier, 500 random tag sets per row:
 
 ![Baseline errors by number of tags](results/figures/baseline_errors_vs_k.png)
 
-- With the nearest-tag classifier, crop-kill keeps falling as tags are added. With the class-average classifier it stalls for maize (20.4% at 20 tags per class) and sugar beet (17.4%). I therefore used nearest tag as the default classifier for the checks below. That choice was made from this baseline run, before the other experiments ran.
-- Weed-miss stays high because a few random weed tags cannot cover nine weed species.
+- With the nearest-tag classifier, crop-kill keeps falling as tags are added. With the class-average classifier it stalls for maize (20.4% [19.6%, 21.3%] at 20 tags per class) and sugar beet (17.4% [17.0%, 17.8%]). Nearest tag was my provisional default when I wrote the experiments, and I kept it after seeing this baseline. Results for both classifiers are in the full tables.
+- Weed-miss stays high. A likely reason, which I did not test, is that a few random weed tags cannot cover every other species.
 
 Which species get mistaken for the crop (5 tags per class, nearest tag):
 
 ![Species mistaken for the crop](results/figures/baseline_weed_miss_by_species.png)
 
-For wheat, the two grass weeds are the problem: 73.0% of black-grass and 61.7% of loose silky-bent plants were predicted as crop.
+For wheat, the two grass weeds are the problem: 73.0% [71.4%, 74.6%] of black-grass and 61.7% [59.6%, 63.6%] of loose silky-bent plants were predicted as crop.
 
 ### 2. Tag-next suggestions
 
@@ -66,27 +66,27 @@ Nearest-tag classifier, after 10 added tags:
 
 | crop | strategy | crop-kill | weed-miss |
 |---|---|---|---|
-| Maize | random plant every time | 40.5% | 5.0% |
-| Maize | least-sure plant every time | 35.2% | 3.1% |
-| Maize | a crop, then a random weed | 13.3% | 19.2% |
-| Maize | a crop, then the least-sure plant | 12.3% | 16.5% |
-| Common wheat | random plant every time | 49.2% | 11.8% |
-| Common wheat | least-sure plant every time | 53.4% | 8.1% |
-| Common wheat | a crop, then a random weed | 14.1% | 32.6% |
-| Common wheat | a crop, then the least-sure plant | 13.7% | 32.2% |
-| Sugar beet | random plant every time | 22.9% | 17.8% |
-| Sugar beet | least-sure plant every time | 22.0% | 15.3% |
-| Sugar beet | a crop, then a random weed | 8.1% | 40.3% |
-| Sugar beet | a crop, then the least-sure plant | 7.4% | 41.5% |
+| Maize | random plant every time | 40.5% [38.8%, 42.3%] | 5.0% [4.5%, 5.5%] |
+| Maize | least-sure plant every time | 35.2% [33.5%, 36.9%] | 3.1% [2.7%, 3.6%] |
+| Maize | a crop, then a random weed | 13.3% [12.3%, 14.3%] | 19.2% [18.0%, 20.4%] |
+| Maize | a crop, then the least-sure plant | 12.3% [11.4%, 13.3%] | 16.5% [15.3%, 17.6%] |
+| Common wheat | random plant every time | 49.2% [47.1%, 51.5%] | 11.8% [11.1%, 12.5%] |
+| Common wheat | least-sure plant every time | 53.4% [51.4%, 55.5%] | 8.1% [7.5%, 8.8%] |
+| Common wheat | a crop, then a random weed | 14.1% [13.0%, 15.3%] | 32.6% [31.5%, 33.6%] |
+| Common wheat | a crop, then the least-sure plant | 13.7% [12.6%, 14.8%] | 32.2% [31.0%, 33.4%] |
+| Sugar beet | random plant every time | 22.9% [21.4%, 24.5%] | 17.8% [16.6%, 19.1%] |
+| Sugar beet | least-sure plant every time | 22.0% [20.5%, 23.6%] | 15.3% [14.2%, 16.5%] |
+| Sugar beet | a crop, then a random weed | 8.1% [7.5%, 8.7%] | 40.3% [39.0%, 41.8%] |
+| Sugar beet | a crop, then the least-sure plant | 7.4% [6.7%, 8.1%] | 41.5% [39.8%, 43.1%] |
 
-- **Adding tags without adding crop tags makes crop-kill worse.** Maize started at 26.1% crop-kill with 4 tags and rose to 40.5% after 10 random tags, because the crop is a small share of the plants and nearly every added tag is a weed. The extra weed tags pull nearby crop plants over to "weed".
-- **Each strategy moves along a trade-off; none wins on both errors.** To compare strategies without that trade-off I also measured AUROC: the chance that a random crop plant scores above a random weed, which does not depend on where the crop/weed cut-off sits.
+- **Adding tags at random makes crop-kill worse.** Maize started at 26.1% [24.1%, 28.0%] crop-kill with 4 tags and rose to 40.5% [38.8%, 42.3%] after 10 random ones. The crop is a small share of the plants, so most randomly added tags are weeds. My reading is that the extra weed tags pull nearby crop plants over to "weed", which fits the crop-kill drop when every other tag is a crop.
+- **No strategy is best on both errors.** Those that cut crop-kill most leave more weeds. To compare strategies without that trade-off I also measured AUROC: the chance that a random crop plant scores above a random weed, which does not depend on where the crop/weed cut-off sits.
   - Least-sure vs random, any class: AUROC improved by +0.033 [+0.024, +0.041] for maize, +0.012 [+0.004, +0.020] for wheat and +0.010 [+0.003, +0.017] for sugar beet.
   - Least-sure vs random, when every other tag is a crop: +0.012 [+0.006, +0.018] for maize, +0.002 [-0.005, +0.009] for wheat and -0.009 [-0.016, -0.003] for sugar beet. No consistent gain.
-  - With the class-average classifier the gains were larger: +0.066, +0.037 and +0.038 in the any-class comparison.
-- **The least-sure list is almost all weeds.** To find a crop plant in it, a farmer would have to look through a median of 42 to 52 plants (nearest tag). The first weed is almost always the first plant in the list. A fifth strategy that does this scanning is in the full tables; it cut crop-kill further but is not practical.
+  - With the class-average classifier the gains in the any-class comparison were larger: +0.066 [+0.057, +0.075], +0.037 [+0.028, +0.046] and +0.038 [+0.029, +0.047].
+- **The least-sure list is almost all weeds.** To find a crop plant in it, a farmer would have to look through a median of 46 [40, 52] plants for maize, 42 [38, 46] for wheat and 52 [46, 58] for sugar beet (nearest tag). The first weed is almost always the first plant in the list. A fifth strategy that does this scanning is in the full tables; it cut crop-kill further but is not practical.
 
-**What the tool should say, given this:** "make every other tag a crop plant" is the advice that most reduces the costly error. The least-sure list is a reasonable way to choose the weed tags.
+**What the tool should say, given this:** "make every other tag a crop plant" is the practical advice that most reduces the costly error, at the price of more missed weeds. The least-sure list is one way to choose the weed tags, with little evidence that it beats picking weeds at random.
 
 This experiment was redesigned twice after pilot runs (I added the alternating strategies and AUROC after seeing that plain least-sure tagging raised crop-kill). The pilots used seeds 404 and 505. The numbers above come from a run with a fresh seed (606), with the strategies fixed before it ran.
 
@@ -104,32 +104,48 @@ A tag set is flagged when its most similar crop/weed tag pair is above a thresho
 | Common wheat | +1.9 [+0.2, +3.7] | -5.5 [-7.1, -3.9] |
 | Sugar beet | -1.6 [-2.4, -0.9] | +2.6 [+1.1, +4.3] |
 
-A close crop/weed pair often means the farmer has tagged the hard weed (for wheat, a grass weed), which helps as much as it hurts. So I ran a second test of what the warning is more plausibly for: catching a mis-tap. One tag per set was given the wrong label (500 trials per setting, 5 and 10 tags per class):
+One possible reason, which I did not test: a close crop/weed pair can mean the farmer has tagged a hard weed (for wheat, a grass weed), and that example may help as well as hurt.
 
-| wrong tag | damage (nearest tag) | closest pair points at the wrong tag | set flagged, after vs before the mis-tap |
-|---|---|---|---|
-| crop tagged as weed | crop-kill up 6.5 to 13.0 points | 52.4% to 70.4% | 39.4% to 62.2% vs 17.0% to 24.0% |
-| weed tagged as crop | weed-miss up 2.5 to 7.7 points | 15.6% to 51.4% | 17.6% to 42.6% vs 15.6% to 26.4% |
+After seeing this result I ran a second test of what the warning is more plausibly for: catching a mis-tap. One tag per set was given the wrong label (500 trials per row, 5 tags per class, nearest-tag classifier):
 
-The warning is useful for the costly mistake (a crop plant tagged as weed) and weak for the other one. A second signal, "the other tags would label this tag the opposite way", fired on 60.8% to 94.4% of wrong tags but also on 18.8% to 38.8% of correct ones, so it is a prompt to look, not a verdict.
+| crop | wrong tag | crop-kill change (points) | weed-miss change (points) | closest pair includes the wrong tag |
+|---|---|---|---|---|
+| Maize | crop tagged as weed | +10.2 [+9.4, +11.0] | +3.4 [+2.8, +4.0] | 62.6% [58.2%, 66.8%] |
+| Common wheat | crop tagged as weed | +10.4 [+9.6, +11.3] | +0.6 [+0.0, +1.2] | 60.6% [56.4%, 65.2%] |
+| Sugar beet | crop tagged as weed | +13.0 [+12.0, +13.9] | -0.2 [-0.9, +0.5] | 70.4% [66.2%, 74.4%] |
+| Maize | weed tagged as crop | +2.1 [+1.5, +2.8] | +7.7 [+7.0, +8.6] | 51.4% [47.0%, 55.8%] |
+| Common wheat | weed tagged as crop | +3.2 [+2.6, +3.8] | +4.2 [+3.6, +4.9] | 27.6% [23.8%, 31.6%] |
+| Sugar beet | weed tagged as crop | +1.1 [+0.7, +1.4] | +2.7 [+2.1, +3.3] | 22.8% [19.2%, 26.4%] |
+
+With 10 tags per class the pattern is the same (see the full tables). Across both sizes, the closest pair included the wrong tag in 52.4% to 70.4% of sets when a crop was tagged as weed, and in 15.6% to 51.4% when a weed was tagged as crop. So the warning is useful for the costly mistake and weak for the other one.
+
+A second signal, "the other tags would label this tag the opposite way", fired on 60.8% to 94.4% of wrong tags but also on 18.8% to 38.8% of correct ones. It is a prompt to look, not a verdict.
 
 ### 4. Readiness score
 
-The score predicts balanced accuracy (the average of the crop and weed accuracies) from the tags alone: how well each tag is labelled by the other tags, and how close the closest crop/weed pair is. It is fitted on two crops and tested on the third, over 1,500 tag sets per crop with 2 to 20 tags per class.
+The score predicts balanced accuracy (the average of two rates: crop kept and weeds caught) from the tags alone: how many there are, how well each one is labelled by the others, and how close the closest crop/weed pair is. It is fitted on two crops and tested on the third, over 1,500 tag sets per crop with 2 to 20 tags per class.
 
 ![Readiness vs actual, nearest tag](results/figures/readiness_vs_actual_nearest.png)
 
-| classifier | score | rank correlation with actual accuracy (three held-out crops) | among tag sets of the same size, k = 5 |
-|---|---|---|---|
-| nearest tag | number of tags only | 0.78, 0.80, 0.73 | not defined |
-| nearest tag | tags only | 0.77, 0.77, 0.73 | 0.17, -0.02, 0.18 |
-| class average | number of tags only | 0.58, 0.67, 0.62 | not defined |
-| class average | tags only | 0.68, 0.69, 0.66 | 0.55, 0.42, 0.31 |
+Rank correlation with the actual balanced accuracy (1 = perfect order, 0 = none):
 
-- The pooled correlation looks good, but for the nearest-tag classifier it is the same as a score that only counts tags. Among tag sets of the same size it barely separates good from bad.
-- For the class-average classifier the score does add signal, and more so with more tags (0.82, 0.47 and 0.58 at 20 tags per class).
-- The mean absolute error was 4.7 to 8.6 points of balanced accuracy.
-- Adding label-free information from the untagged plants (how confident the classifier is on them) did not help.
+| classifier | held-out crop | tag count only | readiness score | gain over tag count | among sets of the same size |
+|---|---|---|---|---|---|
+| nearest tag | Maize | 0.79 [0.77, 0.81] | 0.77 [0.75, 0.79] | -0.02 [-0.02, -0.01] | 0.04 [-0.01, 0.09] |
+| nearest tag | Common wheat | 0.79 [0.77, 0.81] | 0.76 [0.74, 0.78] | -0.03 [-0.04, -0.02] | -0.03 [-0.08, 0.02] |
+| nearest tag | Sugar beet | 0.74 [0.71, 0.76] | 0.74 [0.72, 0.77] | +0.01 [+0.00, +0.02] | 0.17 [0.12, 0.22] |
+| class average | Maize | 0.58 [0.54, 0.61] | 0.68 [0.65, 0.71] | +0.10 [+0.08, +0.12] | 0.48 [0.44, 0.51] |
+| class average | Common wheat | 0.68 [0.65, 0.70] | 0.72 [0.69, 0.74] | +0.04 [+0.03, +0.05] | 0.39 [0.34, 0.43] |
+| class average | Sugar beet | 0.67 [0.64, 0.69] | 0.71 [0.68, 0.73] | +0.04 [+0.03, +0.05] | 0.38 [0.33, 0.42] |
+
+- For the nearest-tag classifier the overall correlation looks good, but a score that only counts tags does as well: slightly better for maize and wheat, about the same for sugar beet. Among tag sets of the same size, the score barely separates good from bad.
+- For the class-average classifier the score adds signal for all three crops. The signal is weak with 2 or 3 tags per class and strongest with 20 (0.82 [0.77, 0.85] for maize, 0.65 [0.58, 0.72] for wheat, 0.73 [0.67, 0.78] for sugar beet).
+- The mean absolute error was 4.7 [4.4, 4.9] points of balanced accuracy at best and 8.6 [8.4, 8.9] at worst.
+- Adding label-free information from the untagged plants (how confident the classifier is on them) gave no consistent improvement.
+
+Balanced accuracy hides the split between the two errors, so a good score does not rule out a high crop-kill rate.
+
+I changed this experiment after its first run (seed 303), adding the tag-count control and the untagged-plant version. The numbers above come from a rerun on a fresh seed (909), with the scores fixed beforehand. The conclusions did not change.
 
 ![Readiness vs actual, class average](results/figures/readiness_vs_actual_prototype.png)
 
@@ -141,12 +157,12 @@ Each trial tags 5 crop plants and 3 plants of every other species except one wee
 
 This did not work:
 
-- It raised an alert in 100% of the 60 control trials where no species was left out.
-- It caught 11.9% to 13.1% of the left-out species, while wrongly grouping 4.9% to 5.3% of plants from tagged species.
-- Distance to the nearest tag separated the left-out species from the rest with an AUROC of only 0.63 to 0.64 (0.5 is chance). Small-flowered cranesbill was the easiest (0.83); common chickweed was at chance (0.46).
-- With 10 tags per species instead of 3, AUROC rose only to 0.68.
+- It raised an alert in all 60 control trials, where no species was left out.
+- It caught only a small part of the left-out species: 13.1% [11.3%, 14.9%] with maize as the crop, 11.9% [10.0%, 13.9%] with wheat and 12.5% [10.5%, 14.5%] with sugar beet. It also wrongly grouped about 5% of plants from tagged species.
+- Distance to the nearest tag barely separated the left-out species from the rest: AUROC 0.64 [0.62, 0.65], 0.63 [0.61, 0.65] and 0.64 [0.62, 0.66], where 0.5 is chance. Small-flowered cranesbill was the easiest to spot (0.83 [0.82, 0.85]); common chickweed was slightly worse than chance (0.46 [0.45, 0.47]).
+- With 10 tags per species instead of 3, AUROC rose only to 0.68 [0.66, 0.70] for maize and wheat and 0.68 [0.66, 0.69] for sugar beet.
 
-In this embedding, plants of one species at different growth stages are as far apart as plants of different species, so "far from every tag" is not a reliable sign of a new species.
+One possible reason is that plants of one species look very different at different growth stages. I could not test that, because the dataset copy has no growth-stage labels.
 
 ## Demo
 
@@ -157,7 +173,7 @@ uv run python -m plant_label_qa.server
 ```
 
 - **Tag:** pick Crop, Weed or Erase on the left (or press C, W, E), then tap plants. A tagged plant gets a frame and a label. Tags survive a page reload.
-- **Before you run:** the panel on the right updates after every tap: tag counts, an accuracy estimate, tags worth a second look, and the plants to tag next.
+- **Before you run:** the panel on the right updates after every tap: tag counts, an estimate of balanced accuracy, tags worth a second look, and the plants to tag next.
 - **Show what the machine would do:** marks every untagged plant as "Keep" or "Weed". This uses no answer key, so it would work in a real field.
 - **Answer key (demo only):** the actual crop-kill and weed-miss for your tags, which only a labelled dataset can show.
 - **How reliable are these checks?** states what the experiments above found about each check.
@@ -172,7 +188,7 @@ uv run streamlit run app/streamlit_app.py
 
 ## Reproduce
 
-Requires [uv](https://docs.astral.sh/uv/) and Python 3.12. Everything runs on a laptop CPU or Apple MPS; embedding the 5,539 images took 39 seconds on an Apple M5 Pro.
+Requires [uv](https://docs.astral.sh/uv/) and Python 3.12. Everything runs on a laptop CPU or Apple MPS.
 
 ```bash
 uv sync
@@ -209,7 +225,7 @@ uv run python scripts/make_report.py
 - **A stand-in model.** DINOv2 ViT-S is a small general-purpose model, not a model trained on plants. The conclusions are about this embedding and may not transfer to a production plant model.
 - **Plant size is thrown away.** Every image is resized to 224×224, so a seedling and a larger plant look the same size.
 - **The crop/weed task is synthetic.** "Weed" means the 11 other species, including two other crops. Tags are drawn at random and in equal numbers per class; farmers do neither.
-- **A fixed cut-off.** A plant is called crop when it is more similar to the crop tags than the weed tags. The mix of crop and weed tags shifts that cut-off, which drives much of the tag-next result. I did not try to calibrate it.
+- **A fixed cut-off.** A plant is called crop when it is more similar to the crop tags than the weed tags. The mix of crop and weed tags shifts where that cut-off falls, which probably drives much of the tag-next result. I did not try to calibrate it.
 - **Thresholds are tuned to this dataset.** The look-alike threshold is set per crop from calibration trials on the same images (with different seeds), and the readiness score is tested across only three crops.
 - **Dataset source.** The official download was unreachable, so the images come from a third-party copy whose image count matches V2. I could not compare it file by file with the original.
 - **The demo is untested with real users.**

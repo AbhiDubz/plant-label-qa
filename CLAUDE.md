@@ -38,7 +38,7 @@ Plant Seedlings Dataset, Aarhus University / University of Southern Denmark. Pag
 
 Weekend 1 and the demo are built and run on real data. Full tables: `results/RESULTS.md`. What the runs showed:
 
-- **Baseline:** nearest tag is the default classifier (crop-kill keeps falling with more tags; class average stalls for maize and sugar beet). This was decided from the baseline run before the other experiments.
+- **Baseline:** nearest tag is the default classifier (crop-kill keeps falling with more tags; class average stalls for maize and sugar beet). It was the provisional default when the scripts were written and was kept after the baseline run.
 - **Tag-next:** the crop/weed mix of the tags matters far more than which plant is picked. Least-sure suggestions are almost all weeds; they give small ranking gains and no consistent gain once every other tag is a crop.
 - **Look-alike:** flagged sets are not clearly worse when tags are correct. The check is useful for catching a crop plant mis-tapped as weed.
 - **Readiness:** for nearest tag the score is no better than counting tags; for class average it adds signal.
@@ -52,7 +52,7 @@ Not done: the demo video, and a screenshot of the app for the README.
 2. **Baseline** (`run_baseline.py`, seed 0): one crop vs the 11 other species; k crop + k weed random tags; `nearest` and `prototype` (shown to readers as "class average") rules; k in 1, 2, 3, 5, 10, 20; 500 trials each.
 3. **Tag-next** (`run_tagnext.py`, seed 606): half the plants held out for scoring; start from 2+2 tags; 10 rounds; five strategies (see `checks/suggest.py`); records crop-kill, weed-miss and AUROC. Seeds 404 and 505 were pilots used while designing the strategies. Do not report from them, and do not redesign against seed 606.
 4. **Look-alike** (`run_lookalike.py`, calibration seed 101, evaluation seed 202) and **mis-tap** (`run_mistap.py`, seed 707).
-5. **Readiness** (`run_readiness.py`, seed 303): leave-one-crop-out linear score; always compare against the "k only" control and report same-size correlations.
+5. **Readiness** (`run_readiness.py`, seed 909): leave-one-crop-out linear score; always compare against the "k only" control and report same-size correlations. Seed 303 was the first run, before the control and the "tags + unlabeled" score were added. Do not report from it.
 6. **Missing-weed detector** (`run_novelty.py`, seed 808; 10-tag sensitivity run seed 809).
 7. **Report** (`make_report.py`): formats `results/**` into `results/RESULTS.md`. The README quotes only numbers that appear there.
 
@@ -74,6 +74,7 @@ Design of the page (keep to it):
 - **Touch:** targets are at least 44 px, and plant tiles sit 8 px apart, because a mis-tap is a wrong tag. Mode buttons sit on the left edge (bottom on narrow screens).
 - **Feedback:** every tap confirms itself (the label slides in), "Checking" shows only when the server is slow, and a status line (tag counts and the estimate) is always in view: in the panel on wide screens, above the buttons on narrow ones. It is also announced to screen readers.
 - **Stable layout:** panel sections keep their place when empty (for example "No tag stands out") so content does not jump after a tap.
+- **The estimate is balanced accuracy** and is always labelled so, never just "accuracy", with a note that it can hide a high crop-kill rate.
 - **Words** are short and from the operator's side: Crop, Weed, Erase, Before you run, Tag next.
 
 `app/streamlit_app.py` is the earlier Streamlit version, kept as a fallback. Its theme is in `.streamlit/config.toml`. Each check in both versions states what the experiments found about it; if results change, update that text in `web/index.html`, `web/app.js` and the Streamlit app.

@@ -111,9 +111,9 @@ def main() -> int:
     for _, r in la.iterrows():
         rows.append({"crop": r.crop, "k": r.k, "classifier": RULE_NAMES[r.rule],
                      "flagged sets": f"{r.n_flagged} of {r.n_flagged + r.n_unflagged}",
-                     "crop-kill flagged": pct(r.crop_kill_flagged), "crop-kill unflagged": pct(r.crop_kill_unflagged),
+                     "crop-kill flagged": pct(r.crop_kill_flagged, r.crop_kill_flagged_lo, r.crop_kill_flagged_hi), "crop-kill unflagged": pct(r.crop_kill_unflagged, r.crop_kill_unflagged_lo, r.crop_kill_unflagged_hi),
                      "crop-kill difference": pts(r.crop_kill_diff, r.crop_kill_diff_lo, r.crop_kill_diff_hi),
-                     "weed-miss flagged": pct(r.weed_miss_flagged), "weed-miss unflagged": pct(r.weed_miss_unflagged),
+                     "weed-miss flagged": pct(r.weed_miss_flagged, r.weed_miss_flagged_lo, r.weed_miss_flagged_hi), "weed-miss unflagged": pct(r.weed_miss_unflagged, r.weed_miss_unflagged_lo, r.weed_miss_unflagged_hi),
                      "weed-miss difference": pts(r.weed_miss_diff, r.weed_miss_diff_lo, r.weed_miss_diff_hi)})
     md += [table(rows), ""]
 
@@ -129,9 +129,9 @@ def main() -> int:
                      "crop-kill change": pts(r.nearest_crop_kill_change, r.nearest_crop_kill_change_lo, r.nearest_crop_kill_change_hi),
                      "weed-miss change": pts(r.nearest_weed_miss_change, r.nearest_weed_miss_change_lo, r.nearest_weed_miss_change_hi),
                      "look-alike points at it": pct(r.lookalike_points_at_wrong_tag, r.lookalike_points_at_wrong_tag_lo, r.lookalike_points_at_wrong_tag_hi),
-                     "set flagged": pct(r.set_flagged), "same set flagged before the mis-tap": pct(r.clean_set_flagged),
-                     "other tags disagree with it": pct(r.nearest_loo_wrong_tag_negative),
-                     "correct tags also disagreed with": pct(r.nearest_loo_correct_tags_negative)})
+                     "set flagged": pct(r.set_flagged, r.set_flagged_lo, r.set_flagged_hi), "same set flagged before the mis-tap": pct(r.clean_set_flagged, r.clean_set_flagged_lo, r.clean_set_flagged_hi),
+                     "other tags disagree with it": pct(r.nearest_loo_wrong_tag_negative, r.nearest_loo_wrong_tag_negative_lo, r.nearest_loo_wrong_tag_negative_hi),
+                     "correct tags also disagreed with": pct(r.nearest_loo_correct_tags_negative, r.nearest_loo_correct_tags_negative_lo, r.nearest_loo_correct_tags_negative_hi)})
     md += [table(rows), ""]
 
     # ---------------------------------------------------------------- tag-next
@@ -176,22 +176,27 @@ def main() -> int:
            "For the 'needs scanning' strategy: how many plants the farmer would look at "
            "before finding one of the wanted class.", ""]
     md += [table([{"classifier": RULE_NAMES[r.rule], "crop": r.crop, "looking for a": r.wanted,
-                   "median plants looked at": f"{r['50%']:.0f}", "mean": f"{r['mean']:.1f}",
+                   "median plants looked at": f"{r['50%']:.0f} [{r.median_lo:.0f}, {r.median_hi:.0f}]", "mean": f"{r['mean']:.1f}",
                    "90th percentile": f"{r['90%']:.0f}"} for _, r in sc.iterrows()]), ""]
 
     # ---------------------------------------------------------------- readiness
     lo = pd.read_csv(R / "readiness" / "leave_one_crop_out.csv")
     md += ["## 4. Readiness score", "", run_line("readiness"), "",
            "A linear score fitted on two crops predicts balanced accuracy on the third. "
-           "'Same size' columns are rank correlations among tag sets with the same number of "
-           "tags; a score that only tracks the number of tags gets about 0 there.", ""]
-    rows = []
-    for _, r in lo.iterrows():
-        rows.append({"classifier": RULE_NAMES[r.rule], "score": r.model, "held-out crop": r.held_out_crop,
-                     "mean abs. error (points)": f"{r.mean_abs_error * 100:.1f}",
-                     "rank corr., pooled": num(r.spearman, r.get("spearman_lo"), r.get("spearman_hi"))
-                     if not pd.isna(r.get("spearman_lo")) else num(r.spearman),
-                     **{f"same size, k={k}": num(r.get(f"spearman_k{k}")) for k in (2, 3, 5, 10, 20)}})
+           "'Gain over k only' is the pooled rank correlation minus that of a score that only "
+           "counts tags, on the same tag sets. 'Same size' is the rank correlation among tag "
+           "sets with the same number of tags, averaged over the five sizes.", ""]
+    ci = lambda r, c, f=num: f(r[c], r[f"{c}_lo"], r[f"{c}_hi"]) if not pd.isna(r[c]) else "n/a"
+    err = lambda m, a, b: f"{m * 100:.1f} [{a * 100:.1f}, {b * 100:.1f}]"
+    gain = lambda m, a, b: f"{m:+.2f} [{a:+.2f}, {b:+.2f}]"
+    rows = [{"classifier": RULE_NAMES[r.rule], "score": r.model, "held-out crop": r.held_out_crop,
+             "tag sets": r.n_trials, "mean abs. error (points)": ci(r, "mean_abs_error", err),
+             "rank corr., pooled": ci(r, "spearman"), "gain over k only": ci(r, "gain_over_k_only", gain),
+             "rank corr., same size": ci(r, "same_size")} for _, r in lo.iterrows()]
+    md += [table(rows), "", "### Rank correlation within each tag-set size", ""]
+    rows = [{"classifier": RULE_NAMES[r.rule], "score": r.model, "held-out crop": r.held_out_crop,
+             **{f"k={k}": ci(r, f"spearman_k{k}") for k in (2, 3, 5, 10, 20)}}
+            for _, r in lo[lo.model != "k only"].iterrows()]
     md += [table(rows), ""]
 
     # ---------------------------------------------------------------- novelty
@@ -207,11 +212,13 @@ def main() -> int:
                        "alert raised": pct(r.alert_mean, d=0),
                        "alert raised with nothing left out (control)": f"{pct(ct.loc[r.crop, 'alert_mean'], d=0)} of {ct.loc[r.crop, 'n_trials']} trials"}
                       for _, r in ov.iterrows()]), ""]
-    sp = pd.read_csv(R / "novelty" / "by_held_out_species.csv")
-    g = sp.groupby("held_out")[["auroc_mean", "held_in_group_mean", "known_in_group_mean"]].mean().sort_values("auroc_mean", ascending=False)
-    md += ["### By untagged species (3 tags per species, mean over the three crops)", "",
-           table([{"untagged species": name, "AUROC": num(r.auroc_mean), "caught in a group": pct(r.held_in_group_mean),
-                   "tagged species wrongly in a group": pct(r.known_in_group_mean)} for name, r in g.iterrows()]), ""]
+    sp = pd.read_csv(R / "novelty" / "by_species_all_crops.csv").sort_values("auroc_mean", ascending=False)
+    md += ["### By untagged species (3 tags per species, all three crops together)", "",
+           table([{"untagged species": r.held_out, "trials": r.n_trials,
+                   "AUROC": num(r.auroc_mean, r.auroc_lo, r.auroc_hi),
+                   "caught in a group": pct(r.held_in_group_mean, r.held_in_group_lo, r.held_in_group_hi),
+                   "tagged species wrongly in a group": pct(r.known_in_group_mean, r.known_in_group_lo, r.known_in_group_hi)}
+                  for _, r in sp.iterrows()]), ""]
 
     (R / "RESULTS.md").write_text("\n".join(md) + "\n")
     print(f"Wrote {R / 'RESULTS.md'} ({len(md)} lines)")
