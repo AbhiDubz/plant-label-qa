@@ -19,8 +19,8 @@ def suggest_next(E: np.ndarray, tag_idx: np.ndarray, tag_y: np.ndarray,
 
 
 def run_tagging_trial(E: np.ndarray, y: np.ndarray, rng: np.random.Generator, rule: str,
-                      start_k: int = 2, rounds: int = 10, test_fraction: float = 0.5
-                      ) -> tuple[dict[str, np.ndarray], np.ndarray]:
+                      start_k: int = 2, rounds: int = 10, test_fraction: float = 0.5,
+                      keep_margins: bool = False):
     """One paired comparison of tagging strategies.
 
     The plants are split into a pool (where tags come from) and a held-out test
@@ -38,7 +38,11 @@ def run_tagging_trial(E: np.ndarray, y: np.ndarray, rng: np.random.Generator, ru
 
     Returns (curves, scan_depth). curves maps arm -> array of shape
     (rounds + 1, 3) with (crop-kill, weed-miss, AUROC). scan_depth has one entry per
-    round: how many plants of the list the farmer looked at in suggested_balanced."""
+    round: how many plants of the list the farmer looked at in suggested_balanced.
+
+    With keep_margins=True a third value is returned: a dict with the held-out
+    plants' labels under "y" and, per arm, their margins after the last round
+    (for scoring cut-offs other than zero). The random draws are the same either way."""
     n = len(y)
     perm = rng.permutation(n)
     test, pool = perm[: int(n * test_fraction)], perm[int(n * test_fraction):]
@@ -47,6 +51,7 @@ def run_tagging_trial(E: np.ndarray, y: np.ndarray, rng: np.random.Generator, ru
 
     out: dict[str, np.ndarray] = {}
     scan_depth = np.zeros(rounds, dtype=int)
+    final: dict[str, np.ndarray] = {"y": y_test}
     for arm in ARMS:
         arm_rng = np.random.default_rng(rng.integers(2**63))
         tags = list(start_idx)
@@ -59,6 +64,7 @@ def run_tagging_trial(E: np.ndarray, y: np.ndarray, rng: np.random.Generator, ru
             m = margins(E_test, E[tag_idx], y[tag_idx], rule)
             curve[r] = (*error_rates(m > 0, y_test), auroc(m, y_test))
             if r == rounds:
+                final[arm] = m
                 break
             cand = np.flatnonzero(available)
             if arm == "suggested" or (arm == "hybrid" and r % 2 == 1):
@@ -77,6 +83,8 @@ def run_tagging_trial(E: np.ndarray, y: np.ndarray, rng: np.random.Generator, ru
             tags.append(pick)
             available[pick] = False
         out[arm] = curve
+    if keep_margins:
+        return out, scan_depth, final
     return out, scan_depth
 
 

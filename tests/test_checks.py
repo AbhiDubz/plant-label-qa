@@ -3,6 +3,8 @@
 import numpy as np
 import pytest
 
+from plant_label_qa.checks.cutoff import (cutoff_for_balanced, cutoff_for_crop_kill, rates_at,
+                                          tradeoff)
 from plant_label_qa.checks.lookalike import lookalike_pairs, max_cross_similarity
 from plant_label_qa.checks.novelty import find_unknown_groups, novelty_scores
 from plant_label_qa.checks.readiness import loo_margins, readiness_features
@@ -209,3 +211,41 @@ def test_web_payloads(data, monkeypatch):
     assert sum(r["plants"] for r in truth["species"]) == 120 - 9
     assert sum(r["tags"] for r in truth["species"]) <= 9
     json.dumps(truth)
+
+
+def test_tradeoff_matches_direct_rates_and_handles_ties():
+    rng = np.random.default_rng(11)
+    margins, labels = [], []
+    for n in (40, 55, 70):  # trials of different sizes: rates are averaged per trial
+        y = rng.random(n) < 0.3
+        y[:2] = [True, False]
+        margins.append(np.round(rng.normal(size=n) + y, 1))  # rounding creates ties
+        labels.append(y)
+    c, kill, miss = tradeoff(margins, labels)
+    assert (np.diff(c) > 0).all() and (np.diff(kill) >= 0).all() and (np.diff(miss) <= 0).all()
+    assert kill[-1] == pytest.approx(1.0) and miss[-1] == pytest.approx(0.0)
+    for i in (0, len(c) // 3, len(c) // 2, len(c) - 1):
+        ck, wm = rates_at(margins, labels, c[i])
+        assert kill[i] == pytest.approx(ck.mean()) and miss[i] == pytest.approx(wm.mean())
+
+
+def test_cutoffs_hit_their_targets():
+    rng = np.random.default_rng(12)
+    labels = [rng.random(400) < 0.5 for _ in range(5)]
+    # crop margins centred on 1.0, weed on 0.0: the best cut-off is near 0.5, not 0
+    margins = [np.where(y, 1.0, 0.0) + 0.2 * rng.normal(size=len(y)) for y in labels]
+    assert cutoff_for_balanced(margins, labels) == pytest.approx(0.5, abs=0.15)
+    c = cutoff_for_crop_kill(margins, labels, 0.25)
+    assert rates_at(margins, labels, c)[0].mean() == pytest.approx(0.25, abs=0.01)
+
+
+def test_keep_margins_does_not_change_the_trial(data):
+    E, species = data
+    y = crop_labels(species, "s0")
+    out, depth = run_tagging_trial(E, y, np.random.default_rng(4), "nearest", rounds=4)
+    out2, depth2, final = run_tagging_trial(E, y, np.random.default_rng(4), "nearest", rounds=4,
+                                            keep_margins=True)
+    np.testing.assert_array_equal(depth, depth2)
+    for arm in ARMS:
+        np.testing.assert_array_equal(out[arm], out2[arm])
+        assert error_rates(final[arm] > 0, final["y"]) == tuple(out[arm][-1][:2])
