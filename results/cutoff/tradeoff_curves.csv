@@ -1,0 +1,3031 @@
+crop,rule,arm,crop_kill,weed_miss
+Maize,nearest,suggested_balanced,0.0,0.9794077569339156
+Maize,nearest,suggested_balanced,0.01,0.6161368676311324
+Maize,nearest,suggested_balanced,0.02,0.49293903705884723
+Maize,nearest,suggested_balanced,0.03,0.4129104678457809
+Maize,nearest,suggested_balanced,0.04,0.3553996791975771
+Maize,nearest,suggested_balanced,0.05,0.3114722502252133
+Maize,nearest,suggested_balanced,0.06,0.27441114742287087
+Maize,nearest,suggested_balanced,0.07,0.2459644963977573
+Maize,nearest,suggested_balanced,0.08,0.22176915581139345
+Maize,nearest,suggested_balanced,0.09,0.20280128193681735
+Maize,nearest,suggested_balanced,0.1,0.1856740778242184
+Maize,nearest,suggested_balanced,0.11,0.17016838994170158
+Maize,nearest,suggested_balanced,0.12,0.15613456573256468
+Maize,nearest,suggested_balanced,0.13,0.14441002474107223
+Maize,nearest,suggested_balanced,0.14,0.1344973613266358
+Maize,nearest,suggested_balanced,0.15,0.12460171251975727
+Maize,nearest,suggested_balanced,0.16,0.11500750281713346
+Maize,nearest,suggested_balanced,0.17,0.1078426464859884
+Maize,nearest,suggested_balanced,0.18,0.10120810188900209
+Maize,nearest,suggested_balanced,0.19,0.09485994600201653
+Maize,nearest,suggested_balanced,0.2,0.0889380513092009
+Maize,nearest,suggested_balanced,0.21,0.08329926408509758
+Maize,nearest,suggested_balanced,0.22,0.07821183337575588
+Maize,nearest,suggested_balanced,0.23,0.07410226210170068
+Maize,nearest,suggested_balanced,0.24,0.07013139306950966
+Maize,nearest,suggested_balanced,0.25,0.06622378337691559
+Maize,nearest,suggested_balanced,0.26,0.06252765612408284
+Maize,nearest,suggested_balanced,0.27,0.05906390726079058
+Maize,nearest,suggested_balanced,0.28,0.05557363955201455
+Maize,nearest,suggested_balanced,0.29,0.052624688771246375
+Maize,nearest,suggested_balanced,0.3,0.049927000103778374
+Maize,nearest,suggested_balanced,0.31,0.04748648730953764
+Maize,nearest,suggested_balanced,0.32,0.04515062833839889
+Maize,nearest,suggested_balanced,0.33,0.0429926523661609
+Maize,nearest,suggested_balanced,0.34,0.04081212690123559
+Maize,nearest,suggested_balanced,0.35,0.038767561687190755
+Maize,nearest,suggested_balanced,0.36,0.03692495790964567
+Maize,nearest,suggested_balanced,0.37,0.03508990385379407
+Maize,nearest,suggested_balanced,0.38,0.033468052476846144
+Maize,nearest,suggested_balanced,0.39,0.03172620545603022
+Maize,nearest,suggested_balanced,0.4,0.030085602838787584
+Maize,nearest,suggested_balanced,0.41,0.028516850990877862
+Maize,nearest,suggested_balanced,0.42,0.02713615273275327
+Maize,nearest,suggested_balanced,0.43,0.025885382406069413
+Maize,nearest,suggested_balanced,0.44,0.024547668017142477
+Maize,nearest,suggested_balanced,0.45,0.023445789577109966
+Maize,nearest,suggested_balanced,0.46,0.022225384311084007
+Maize,nearest,suggested_balanced,0.47,0.021098264252240928
+Maize,nearest,suggested_balanced,0.48,0.02004306031320313
+Maize,nearest,suggested_balanced,0.49,0.01903589627502733
+Maize,nearest,suggested_balanced,0.5,0.018080536439321504
+Maize,nearest,suggested_balanced,0.51,0.017107461766182053
+Maize,nearest,suggested_balanced,0.52,0.01623524387121089
+Maize,nearest,suggested_balanced,0.53,0.015402225343888465
+Maize,nearest,suggested_balanced,0.54,0.014559219589045935
+Maize,nearest,suggested_balanced,0.55,0.013819540182498424
+Maize,nearest,suggested_balanced,0.56,0.013048364829276626
+Maize,nearest,suggested_balanced,0.57,0.01230346053968201
+Maize,nearest,suggested_balanced,0.58,0.011559954855560273
+Maize,nearest,suggested_balanced,0.59,0.010899705033289409
+Maize,nearest,suggested_balanced,0.6,0.010297499123296916
+Maize,nearest,suggested_balanced,0.61,0.009706777243768672
+Maize,nearest,suggested_balanced,0.62,0.009193112269455517
+Maize,nearest,suggested_balanced,0.63,0.008727258083690459
+Maize,nearest,suggested_balanced,0.64,0.008215822052877408
+Maize,nearest,suggested_balanced,0.65,0.00779286821862446
+Maize,nearest,suggested_balanced,0.66,0.00734596550304123
+Maize,nearest,suggested_balanced,0.67,0.006928201272954682
+Maize,nearest,suggested_balanced,0.68,0.006497677954370729
+Maize,nearest,suggested_balanced,0.69,0.006111219595646089
+Maize,nearest,suggested_balanced,0.7,0.005693501490299013
+Maize,nearest,suggested_balanced,0.71,0.005313590551970004
+Maize,nearest,suggested_balanced,0.72,0.0049992099008964175
+Maize,nearest,suggested_balanced,0.73,0.004655817836859311
+Maize,nearest,suggested_balanced,0.74,0.0043503128404494
+Maize,nearest,suggested_balanced,0.75,0.004066227230144048
+Maize,nearest,suggested_balanced,0.76,0.0037922813120889742
+Maize,nearest,suggested_balanced,0.77,0.0034994495485771715
+Maize,nearest,suggested_balanced,0.78,0.0031839092538716862
+Maize,nearest,suggested_balanced,0.79,0.0029214277723504933
+Maize,nearest,suggested_balanced,0.8,0.0026499958205389307
+Maize,nearest,suggested_balanced,0.81,0.0023849704650553694
+Maize,nearest,suggested_balanced,0.82,0.002138803909688347
+Maize,nearest,suggested_balanced,0.83,0.0019203946863993737
+Maize,nearest,suggested_balanced,0.84,0.0017020419673690057
+Maize,nearest,suggested_balanced,0.85,0.0015013962474134113
+Maize,nearest,suggested_balanced,0.86,0.0012818250019449584
+Maize,nearest,suggested_balanced,0.87,0.001124054454021417
+Maize,nearest,suggested_balanced,0.88,0.0009398434533293143
+Maize,nearest,suggested_balanced,0.89,0.0007619235924726242
+Maize,nearest,suggested_balanced,0.9,0.0006395511034165136
+Maize,nearest,suggested_balanced,0.91,0.000504488205831044
+Maize,nearest,suggested_balanced,0.92,0.0003821078884133078
+Maize,nearest,suggested_balanced,0.93,0.00026609532172905404
+Maize,nearest,suggested_balanced,0.94,0.0001853442658745763
+Maize,nearest,suggested_balanced,0.95,0.00012352813064919754
+Maize,nearest,suggested_balanced,0.96,8.067377387743768e-05
+Maize,nearest,suggested_balanced,0.97,3.528970183053204e-05
+Maize,nearest,suggested_balanced,0.98,1.5123433738550851e-05
+Maize,nearest,suggested_balanced,0.99,5.045726668151396e-06
+Maize,nearest,suggested_balanced,1.0,0.0
+Maize,nearest,hybrid,0.0,0.998891328762972
+Maize,nearest,hybrid,0.01,0.7633965809382227
+Maize,nearest,hybrid,0.02,0.5962633274133129
+Maize,nearest,hybrid,0.03,0.4912183362821483
+Maize,nearest,hybrid,0.04,0.4190756953807207
+Maize,nearest,hybrid,0.05,0.36238359194970216
+Maize,nearest,hybrid,0.06,0.31808367340840393
+Maize,nearest,hybrid,0.07,0.28303099056799286
+Maize,nearest,hybrid,0.08,0.25399564594417356
+Maize,nearest,hybrid,0.09,0.22865733953293887
+Maize,nearest,hybrid,0.1,0.2070918633590425
+Maize,nearest,hybrid,0.11,0.18962817806883916
+Maize,nearest,hybrid,0.12,0.1734227237049668
+Maize,nearest,hybrid,0.13,0.1582699440784734
+Maize,nearest,hybrid,0.14,0.1451636134990295
+Maize,nearest,hybrid,0.15,0.13435528227967775
+Maize,nearest,hybrid,0.16,0.12412850047239488
+Maize,nearest,hybrid,0.17,0.11460412801258024
+Maize,nearest,hybrid,0.18,0.10696950184327758
+Maize,nearest,hybrid,0.19,0.09964422226394165
+Maize,nearest,hybrid,0.2,0.09313025663403418
+Maize,nearest,hybrid,0.21,0.0871496737228914
+Maize,nearest,hybrid,0.22,0.08132921902998358
+Maize,nearest,hybrid,0.23,0.07623102721852038
+Maize,nearest,hybrid,0.24,0.07171794243615304
+Maize,nearest,hybrid,0.25,0.06740329864835504
+Maize,nearest,hybrid,0.26,0.06349098741130854
+Maize,nearest,hybrid,0.27,0.05995103382560851
+Maize,nearest,hybrid,0.28,0.05630474598847568
+Maize,nearest,hybrid,0.29,0.05312030473580476
+Maize,nearest,hybrid,0.3,0.050322243607450745
+Maize,nearest,hybrid,0.31,0.04768573672397669
+Maize,nearest,hybrid,0.32,0.04524185366864053
+Maize,nearest,hybrid,0.33,0.04287286069667384
+Maize,nearest,hybrid,0.34,0.040501035709308186
+Maize,nearest,hybrid,0.35,0.03853656323303989
+Maize,nearest,hybrid,0.36,0.036536973798425354
+Maize,nearest,hybrid,0.37,0.034622013919912265
+Maize,nearest,hybrid,0.38,0.03280295000642419
+Maize,nearest,hybrid,0.39,0.03128388871167043
+Maize,nearest,hybrid,0.4,0.02968267027283278
+Maize,nearest,hybrid,0.41,0.02808789284907709
+Maize,nearest,hybrid,0.42,0.026828856037170223
+Maize,nearest,hybrid,0.43,0.025410765084125875
+Maize,nearest,hybrid,0.44,0.024077377750634232
+Maize,nearest,hybrid,0.45,0.022680841195752643
+Maize,nearest,hybrid,0.46,0.02164125384444404
+Maize,nearest,hybrid,0.47,0.02054368640582893
+Maize,nearest,hybrid,0.48,0.01944598538118103
+Maize,nearest,hybrid,0.49,0.018498625200776275
+Maize,nearest,hybrid,0.5,0.017549838225464298
+Maize,nearest,hybrid,0.51,0.0167247725534726
+Maize,nearest,hybrid,0.52,0.015870426019014894
+Maize,nearest,hybrid,0.53,0.015056554149510681
+Maize,nearest,hybrid,0.54,0.014275554284463254
+Maize,nearest,hybrid,0.55,0.013483135395984558
+Maize,nearest,hybrid,0.56,0.012832278645023676
+Maize,nearest,hybrid,0.57,0.012125678418961727
+Maize,nearest,hybrid,0.58,0.011492220971578426
+Maize,nearest,hybrid,0.59,0.010938351851310313
+Maize,nearest,hybrid,0.6,0.010354197459676029
+Maize,nearest,hybrid,0.61,0.009628694511418234
+Maize,nearest,hybrid,0.62,0.009094942521256866
+Maize,nearest,hybrid,0.63,0.008553662446348365
+Maize,nearest,hybrid,0.64,0.008080447354196774
+Maize,nearest,hybrid,0.65,0.00755925130656987
+Maize,nearest,hybrid,0.66,0.007118821434607181
+Maize,nearest,hybrid,0.67,0.006692232383059382
+Maize,nearest,hybrid,0.68,0.006302325648904317
+Maize,nearest,hybrid,0.69,0.00593633332763277
+Maize,nearest,hybrid,0.7,0.005576753235198462
+Maize,nearest,hybrid,0.71,0.005261204689154364
+Maize,nearest,hybrid,0.72,0.004954484669379644
+Maize,nearest,hybrid,0.73,0.004579506023094537
+Maize,nearest,hybrid,0.74,0.004289216045078925
+Maize,nearest,hybrid,0.75,0.004016706864362951
+Maize,nearest,hybrid,0.76,0.0037578631102412885
+Maize,nearest,hybrid,0.77,0.0034902560236368396
+Maize,nearest,hybrid,0.78,0.0032326671410125574
+Maize,nearest,hybrid,0.79,0.003032089519351522
+Maize,nearest,hybrid,0.8,0.0027998239615918408
+Maize,nearest,hybrid,0.81,0.0025284041247463085
+Maize,nearest,hybrid,0.82,0.0023011808727357863
+Maize,nearest,hybrid,0.83,0.002090370959679899
+Maize,nearest,hybrid,0.84,0.001883283764361865
+Maize,nearest,hybrid,0.85,0.001701481374010938
+Maize,nearest,hybrid,0.86,0.0015045888771676452
+Maize,nearest,hybrid,0.87,0.0013228689942271776
+Maize,nearest,hybrid,0.88,0.0011688648666254853
+Maize,nearest,hybrid,0.89,0.0010300132560321362
+Maize,nearest,hybrid,0.9,0.0008734509209668007
+Maize,nearest,hybrid,0.91,0.0007118985361389552
+Maize,nearest,hybrid,0.92,0.0006020607551912027
+Maize,nearest,hybrid,0.93,0.0005099367384076015
+Maize,nearest,hybrid,0.94,0.00043165176213166845
+Maize,nearest,hybrid,0.95,0.0003293925419189936
+Maize,nearest,hybrid,0.96,0.00025744512548742104
+Maize,nearest,hybrid,0.97,0.00018051802970142639
+Maize,nearest,hybrid,0.98,8.081799737424955e-05
+Maize,nearest,hybrid,0.99,2.1482575515152647e-05
+Maize,nearest,hybrid,1.0,0.0
+Maize,nearest,random_balanced,0.0,0.9895795225107152
+Maize,nearest,random_balanced,0.01,0.7433155659409086
+Maize,nearest,random_balanced,0.02,0.6058620093980567
+Maize,nearest,random_balanced,0.03,0.5114622923343216
+Maize,nearest,random_balanced,0.04,0.44168556376545587
+Maize,nearest,random_balanced,0.05,0.39319699679152453
+Maize,nearest,random_balanced,0.06,0.34755755997517535
+Maize,nearest,random_balanced,0.07,0.31317977254011564
+Maize,nearest,random_balanced,0.08,0.2822390473561375
+Maize,nearest,random_balanced,0.09,0.2542210823073262
+Maize,nearest,random_balanced,0.1,0.23259215197153416
+Maize,nearest,random_balanced,0.11,0.21375269120835916
+Maize,nearest,random_balanced,0.12,0.1968675637654107
+Maize,nearest,random_balanced,0.13,0.18206838833698225
+Maize,nearest,random_balanced,0.14,0.1660355357082719
+Maize,nearest,random_balanced,0.15,0.15272517640013006
+Maize,nearest,random_balanced,0.16,0.1415630811822447
+Maize,nearest,random_balanced,0.17,0.13149988127168277
+Maize,nearest,random_balanced,0.18,0.12191900255504018
+Maize,nearest,random_balanced,0.19,0.11233199169717689
+Maize,nearest,random_balanced,0.2,0.10521468466743955
+Maize,nearest,random_balanced,0.21,0.09856330763301635
+Maize,nearest,random_balanced,0.22,0.09217396923937538
+Maize,nearest,random_balanced,0.23,0.0865039913103568
+Maize,nearest,random_balanced,0.24,0.08061448415139538
+Maize,nearest,random_balanced,0.25,0.07564480095450332
+Maize,nearest,random_balanced,0.26,0.07108302260331123
+Maize,nearest,random_balanced,0.27,0.06670363248871014
+Maize,nearest,random_balanced,0.28,0.06259274768911571
+Maize,nearest,random_balanced,0.29,0.05884687677211653
+Maize,nearest,random_balanced,0.3,0.05559686436787037
+Maize,nearest,random_balanced,0.31,0.052455185670296944
+Maize,nearest,random_balanced,0.32,0.049274478297516855
+Maize,nearest,random_balanced,0.33,0.04640646097727186
+Maize,nearest,random_balanced,0.34,0.04395625443609419
+Maize,nearest,random_balanced,0.35,0.04151020221270907
+Maize,nearest,random_balanced,0.36,0.039227932749822836
+Maize,nearest,random_balanced,0.37,0.036937966532777144
+Maize,nearest,random_balanced,0.38,0.034834650874648876
+Maize,nearest,random_balanced,0.39,0.0329699362353455
+Maize,nearest,random_balanced,0.4,0.031185870214885503
+Maize,nearest,random_balanced,0.41,0.02947741895699063
+Maize,nearest,random_balanced,0.42,0.02783197089052558
+Maize,nearest,random_balanced,0.43,0.02639114713980617
+Maize,nearest,random_balanced,0.44,0.02499436182917869
+Maize,nearest,random_balanced,0.45,0.023434689503788464
+Maize,nearest,random_balanced,0.46,0.022128880168452936
+Maize,nearest,random_balanced,0.47,0.020995781022353777
+Maize,nearest,random_balanced,0.48,0.019846408523044645
+Maize,nearest,random_balanced,0.49,0.018679383499001334
+Maize,nearest,random_balanced,0.5,0.017677487483355514
+Maize,nearest,random_balanced,0.51,0.016773938645122444
+Maize,nearest,random_balanced,0.52,0.01582760880152967
+Maize,nearest,random_balanced,0.53,0.014994744917909753
+Maize,nearest,random_balanced,0.54,0.014145617121890441
+Maize,nearest,random_balanced,0.55,0.013297661584207976
+Maize,nearest,random_balanced,0.56,0.012537947607276223
+Maize,nearest,random_balanced,0.57,0.01167357088564136
+Maize,nearest,random_balanced,0.58,0.011029911000074999
+Maize,nearest,random_balanced,0.59,0.010347304155171377
+Maize,nearest,random_balanced,0.6,0.009693649171752194
+Maize,nearest,random_balanced,0.61,0.00913100288007418
+Maize,nearest,random_balanced,0.62,0.00853393160359539
+Maize,nearest,random_balanced,0.63,0.007915509534766163
+Maize,nearest,random_balanced,0.64,0.007366632379906757
+Maize,nearest,random_balanced,0.65,0.0068692716766403095
+Maize,nearest,random_balanced,0.66,0.006398473621004097
+Maize,nearest,random_balanced,0.67,0.005932810988703019
+Maize,nearest,random_balanced,0.68,0.005501086990679416
+Maize,nearest,random_balanced,0.69,0.005095891793207241
+Maize,nearest,random_balanced,0.7,0.00476272688491719
+Maize,nearest,random_balanced,0.71,0.004366395281406588
+Maize,nearest,random_balanced,0.72,0.004006759202513699
+Maize,nearest,random_balanced,0.73,0.00364952830550358
+Maize,nearest,random_balanced,0.74,0.0033616936035996137
+Maize,nearest,random_balanced,0.75,0.003038570305866184
+Maize,nearest,random_balanced,0.76,0.0027873637276022434
+Maize,nearest,random_balanced,0.77,0.0025676829708901616
+Maize,nearest,random_balanced,0.78,0.0023000715848563447
+Maize,nearest,random_balanced,0.79,0.002056393809382606
+Maize,nearest,random_balanced,0.8,0.00185815082426799
+Maize,nearest,random_balanced,0.81,0.0016637056039267017
+Maize,nearest,random_balanced,0.82,0.0014742491837446137
+Maize,nearest,random_balanced,0.83,0.0013252633003110192
+Maize,nearest,random_balanced,0.84,0.001158589812828792
+Maize,nearest,random_balanced,0.85,0.0010083198356697354
+Maize,nearest,random_balanced,0.86,0.0008693142485474148
+Maize,nearest,random_balanced,0.87,0.0007555977716344753
+Maize,nearest,random_balanced,0.88,0.0006406645592117455
+Maize,nearest,random_balanced,0.89,0.000547157859920655
+Maize,nearest,random_balanced,0.9,0.00044358262735677556
+Maize,nearest,random_balanced,0.91,0.0003652559832991731
+Maize,nearest,random_balanced,0.92,0.0002906930610813152
+Maize,nearest,random_balanced,0.93,0.0002085381885196247
+Maize,nearest,random_balanced,0.94,0.00013523213192878636
+Maize,nearest,random_balanced,0.95,8.594567002961906e-05
+Maize,nearest,random_balanced,0.96,5.6863832606612874e-05
+Maize,nearest,random_balanced,0.97,2.5257812744761132e-05
+Maize,nearest,random_balanced,0.98,8.842216435267503e-06
+Maize,nearest,random_balanced,0.99,1.2635827338902672e-06
+Maize,nearest,random_balanced,1.0,0.0
+Maize,nearest,suggested,0.0,0.9988971564135252
+Maize,nearest,suggested,0.01,0.9332143664181158
+Maize,nearest,suggested,0.02,0.8727096030356903
+Maize,nearest,suggested,0.03,0.8110612320882049
+Maize,nearest,suggested,0.04,0.7412071844152236
+Maize,nearest,suggested,0.05,0.6761929529308774
+Maize,nearest,suggested,0.06,0.6203065330417689
+Maize,nearest,suggested,0.07,0.5660560206636294
+Maize,nearest,suggested,0.08,0.512698012696799
+Maize,nearest,suggested,0.09,0.4628981478595018
+Maize,nearest,suggested,0.1,0.41605388471769245
+Maize,nearest,suggested,0.11,0.3763203462984934
+Maize,nearest,suggested,0.12,0.33908900705567857
+Maize,nearest,suggested,0.13,0.3035023864265023
+Maize,nearest,suggested,0.14,0.2689854992799099
+Maize,nearest,suggested,0.15,0.2429902742494029
+Maize,nearest,suggested,0.16,0.21851777037714915
+Maize,nearest,suggested,0.17,0.1941289238661411
+Maize,nearest,suggested,0.18,0.17383066351206605
+Maize,nearest,suggested,0.19,0.15462756994166027
+Maize,nearest,suggested,0.2,0.13752685652995233
+Maize,nearest,suggested,0.21,0.12208356661740338
+Maize,nearest,suggested,0.22,0.10978982154182426
+Maize,nearest,suggested,0.23,0.09789103198294724
+Maize,nearest,suggested,0.24,0.08788005492510331
+Maize,nearest,suggested,0.25,0.07923316294034355
+Maize,nearest,suggested,0.26,0.07118851475467214
+Maize,nearest,suggested,0.27,0.0633951844400169
+Maize,nearest,suggested,0.28,0.05668777171063
+Maize,nearest,suggested,0.29,0.05119707560679332
+Maize,nearest,suggested,0.3,0.04624747252822403
+Maize,nearest,suggested,0.31,0.04214856288895663
+Maize,nearest,suggested,0.32,0.038027004089736804
+Maize,nearest,suggested,0.33,0.034805532844563114
+Maize,nearest,suggested,0.34,0.031680616829890984
+Maize,nearest,suggested,0.35,0.029198221100602773
+Maize,nearest,suggested,0.36,0.026566744455480462
+Maize,nearest,suggested,0.37,0.024230888217130375
+Maize,nearest,suggested,0.38,0.02215725750819708
+Maize,nearest,suggested,0.39,0.0204736576624317
+Maize,nearest,suggested,0.4,0.01863231271837673
+Maize,nearest,suggested,0.41,0.017208717172781163
+Maize,nearest,suggested,0.42,0.015767308660031287
+Maize,nearest,suggested,0.43,0.014543288979556812
+Maize,nearest,suggested,0.44,0.013343042865995525
+Maize,nearest,suggested,0.45,0.012376205948970709
+Maize,nearest,suggested,0.46,0.0114334252764694
+Maize,nearest,suggested,0.47,0.010544961952198562
+Maize,nearest,suggested,0.48,0.009681671315156848
+Maize,nearest,suggested,0.49,0.008981071473481705
+Maize,nearest,suggested,0.5,0.008376729858759036
+Maize,nearest,suggested,0.51,0.007741978381112236
+Maize,nearest,suggested,0.52,0.007206909620559365
+Maize,nearest,suggested,0.53,0.006679340865361039
+Maize,nearest,suggested,0.54,0.006201010568469223
+Maize,nearest,suggested,0.55,0.005751712692443234
+Maize,nearest,suggested,0.56,0.005360437249604999
+Maize,nearest,suggested,0.57,0.005003267247999155
+Maize,nearest,suggested,0.58,0.004599513954650636
+Maize,nearest,suggested,0.59,0.004244879656287059
+Maize,nearest,suggested,0.6,0.003944543152424429
+Maize,nearest,suggested,0.61,0.0036605719529773095
+Maize,nearest,suggested,0.62,0.0033879977421688023
+Maize,nearest,suggested,0.63,0.003127979761870181
+Maize,nearest,suggested,0.64,0.002881933692102101
+Maize,nearest,suggested,0.65,0.002644635099943504
+Maize,nearest,suggested,0.66,0.002442690365942357
+Maize,nearest,suggested,0.67,0.0022597356226352616
+Maize,nearest,suggested,0.68,0.0020666988022196575
+Maize,nearest,suggested,0.69,0.0018862441546068087
+Maize,nearest,suggested,0.7,0.001704550005994454
+Maize,nearest,suggested,0.71,0.0015556260662579202
+Maize,nearest,suggested,0.72,0.0014356961938710722
+Maize,nearest,suggested,0.73,0.0012905427682852189
+Maize,nearest,suggested,0.74,0.0011668863585554412
+Maize,nearest,suggested,0.75,0.0010621421044553214
+Maize,nearest,suggested,0.76,0.0009687811028159521
+Maize,nearest,suggested,0.77,0.0008968865274374682
+Maize,nearest,suggested,0.78,0.0008249275254335053
+Maize,nearest,suggested,0.79,0.0007441630866713567
+Maize,nearest,suggested,0.8,0.000662174537187199
+Maize,nearest,suggested,0.81,0.0005814197405662469
+Maize,nearest,suggested,0.82,0.0005284176797415441
+Maize,nearest,suggested,0.83,0.00047546401841380703
+Maize,nearest,suggested,0.84,0.00042248823511981115
+Maize,nearest,suggested,0.85,0.0003531293059787499
+Maize,nearest,suggested,0.86,0.0003152478619053989
+Maize,nearest,suggested,0.87,0.0002786481607457425
+Maize,nearest,suggested,0.88,0.00024330351848977916
+Maize,nearest,suggested,0.89,0.00021683024676111273
+Maize,nearest,suggested,0.9,0.00018529349824958352
+Maize,nearest,suggested,0.91,0.00016762659004598834
+Maize,nearest,suggested,0.92,0.00014111499568536523
+Maize,nearest,suggested,0.93,0.00012600330171230745
+Maize,nearest,suggested,0.94,0.00010708575534168485
+Maize,nearest,suggested,0.95,9.067381004612685e-05
+Maize,nearest,suggested,0.96,7.807171845330974e-05
+Maize,nearest,suggested,0.97,5.914847593935235e-05
+Maize,nearest,suggested,0.98,3.6457009014445596e-05
+Maize,nearest,suggested,0.99,2.0117941675890094e-05
+Maize,nearest,suggested,1.0,0.0
+Maize,nearest,random,0.0,0.9988520210799247
+Maize,nearest,random,0.01,0.952415497328788
+Maize,nearest,random,0.02,0.9138782739345254
+Maize,nearest,random,0.03,0.8795473095217821
+Maize,nearest,random,0.04,0.8434557960714834
+Maize,nearest,random,0.05,0.8065908371680715
+Maize,nearest,random,0.06,0.7662972535531154
+Maize,nearest,random,0.07,0.7307354870870182
+Maize,nearest,random,0.08,0.6888167730945978
+Maize,nearest,random,0.09,0.6496763549854571
+Maize,nearest,random,0.1,0.6086256144379297
+Maize,nearest,random,0.11,0.5682903392708019
+Maize,nearest,random,0.12,0.5292544653638505
+Maize,nearest,random,0.13,0.48909470656715803
+Maize,nearest,random,0.14,0.4522329007513288
+Maize,nearest,random,0.15,0.4146552000992043
+Maize,nearest,random,0.16,0.37977567784525645
+Maize,nearest,random,0.17,0.348027346033555
+Maize,nearest,random,0.18,0.31578615352460554
+Maize,nearest,random,0.19,0.2870785733621587
+Maize,nearest,random,0.2,0.25995732113214753
+Maize,nearest,random,0.21,0.23817506178206493
+Maize,nearest,random,0.22,0.21842426957248462
+Maize,nearest,random,0.23,0.1999812270117416
+Maize,nearest,random,0.24,0.1830906580074253
+Maize,nearest,random,0.25,0.16689316625615813
+Maize,nearest,random,0.26,0.15369207752987213
+Maize,nearest,random,0.27,0.14100927439505317
+Maize,nearest,random,0.28,0.12954228149674663
+Maize,nearest,random,0.29,0.11798426294182063
+Maize,nearest,random,0.3,0.10727857698976491
+Maize,nearest,random,0.31,0.09823573793480184
+Maize,nearest,random,0.32,0.09027559550280018
+Maize,nearest,random,0.33,0.08244437343087552
+Maize,nearest,random,0.34,0.07531775868930139
+Maize,nearest,random,0.35,0.06911327196050643
+Maize,nearest,random,0.36,0.0632814485809915
+Maize,nearest,random,0.37,0.0585576596373365
+Maize,nearest,random,0.38,0.05357036502329193
+Maize,nearest,random,0.39,0.04903640672147824
+Maize,nearest,random,0.4,0.04493757606811555
+Maize,nearest,random,0.41,0.0411971065775355
+Maize,nearest,random,0.42,0.03772541517377644
+Maize,nearest,random,0.43,0.03476120585233489
+Maize,nearest,random,0.44,0.03210484948648884
+Maize,nearest,random,0.45,0.02951031005461524
+Maize,nearest,random,0.46,0.02714402949628858
+Maize,nearest,random,0.47,0.024789359034720126
+Maize,nearest,random,0.48,0.02269963236789896
+Maize,nearest,random,0.49,0.020730896212442396
+Maize,nearest,random,0.5,0.018863325011928056
+Maize,nearest,random,0.51,0.017293699927845685
+Maize,nearest,random,0.52,0.01583383796830251
+Maize,nearest,random,0.53,0.014469822861173376
+Maize,nearest,random,0.54,0.01316229737669905
+Maize,nearest,random,0.55,0.01198379585256848
+Maize,nearest,random,0.56,0.010987111981996978
+Maize,nearest,random,0.57,0.009951065023564354
+Maize,nearest,random,0.58,0.00906396044801383
+Maize,nearest,random,0.59,0.008257706058925951
+Maize,nearest,random,0.6,0.007463948801659903
+Maize,nearest,random,0.61,0.006762424799798594
+Maize,nearest,random,0.62,0.006228609910819971
+Maize,nearest,random,0.63,0.00548037543764579
+Maize,nearest,random,0.64,0.004990749144476725
+Maize,nearest,random,0.65,0.00448986063712864
+Maize,nearest,random,0.66,0.0040671602729698275
+Maize,nearest,random,0.67,0.003610331433887781
+Maize,nearest,random,0.68,0.003248133315970514
+Maize,nearest,random,0.69,0.0029440457979155177
+Maize,nearest,random,0.7,0.002587041432896231
+Maize,nearest,random,0.71,0.0023170399489856885
+Maize,nearest,random,0.72,0.002063420662008264
+Maize,nearest,random,0.73,0.0018212289162249373
+Maize,nearest,random,0.74,0.0015953322316417662
+Maize,nearest,random,0.75,0.001416203368544533
+Maize,nearest,random,0.76,0.0012370770622055494
+Maize,nearest,random,0.77,0.001079421020480087
+Maize,nearest,random,0.78,0.0009532155817043586
+Maize,nearest,random,0.79,0.0008169937892281709
+Maize,nearest,random,0.8,0.0007148394940305058
+Maize,nearest,random,0.81,0.000592485391910591
+Maize,nearest,random,0.82,0.0005118186036005001
+Maize,nearest,random,0.83,0.0004424773537562432
+Maize,nearest,random,0.84,0.00037565137684025807
+Maize,nearest,random,0.85,0.0002885874934863697
+Maize,nearest,random,0.86,0.00024071615610721242
+Maize,nearest,random,0.87,0.0001940542163443304
+Maize,nearest,random,0.88,0.00015498798338287045
+Maize,nearest,random,0.89,0.00012096128758321001
+Maize,nearest,random,0.9,9.072827090550462e-05
+Maize,nearest,random,0.91,6.552421457772795e-05
+Maize,nearest,random,0.92,4.031647614588518e-05
+Maize,nearest,random,0.93,3.148810572828342e-05
+Maize,nearest,random,0.94,2.1411356739831078e-05
+Maize,nearest,random,0.95,1.1332257588203554e-05
+Maize,nearest,random,0.96,1.2540749025902187e-06
+Maize,nearest,random,0.97,0.0
+Maize,nearest,random,0.98,0.0
+Maize,nearest,random,0.99,0.0
+Maize,nearest,random,1.0,0.0
+Maize,prototype,suggested_balanced,0.0,0.9926966846830586
+Maize,prototype,suggested_balanced,0.01,0.5698843464746498
+Maize,prototype,suggested_balanced,0.02,0.42890177467050594
+Maize,prototype,suggested_balanced,0.03,0.3409534603019331
+Maize,prototype,suggested_balanced,0.04,0.2797665139069331
+Maize,prototype,suggested_balanced,0.05,0.23602386452661697
+Maize,prototype,suggested_balanced,0.06,0.20490476262837953
+Maize,prototype,suggested_balanced,0.07,0.17987453645310103
+Maize,prototype,suggested_balanced,0.08,0.16111579774385132
+Maize,prototype,suggested_balanced,0.09,0.14404806477001708
+Maize,prototype,suggested_balanced,0.1,0.13060844778001757
+Maize,prototype,suggested_balanced,0.11,0.11921246143030317
+Maize,prototype,suggested_balanced,0.12,0.10870071386690994
+Maize,prototype,suggested_balanced,0.13,0.10016408097101204
+Maize,prototype,suggested_balanced,0.14,0.09219771122061149
+Maize,prototype,suggested_balanced,0.15,0.08538982571262144
+Maize,prototype,suggested_balanced,0.16,0.07952513294538685
+Maize,prototype,suggested_balanced,0.17,0.07406705021180959
+Maize,prototype,suggested_balanced,0.18,0.06876412635639972
+Maize,prototype,suggested_balanced,0.19,0.06431963512716077
+Maize,prototype,suggested_balanced,0.2,0.060074642484680085
+Maize,prototype,suggested_balanced,0.21,0.0562967261936238
+Maize,prototype,suggested_balanced,0.22,0.05286954096143548
+Maize,prototype,suggested_balanced,0.23,0.049907842146946546
+Maize,prototype,suggested_balanced,0.24,0.04703068106649955
+Maize,prototype,suggested_balanced,0.25,0.044520679826029586
+Maize,prototype,suggested_balanced,0.26,0.04202363111474405
+Maize,prototype,suggested_balanced,0.27,0.03974352788536084
+Maize,prototype,suggested_balanced,0.28,0.03756564977490484
+Maize,prototype,suggested_balanced,0.29,0.03541428596514151
+Maize,prototype,suggested_balanced,0.3,0.03342958326114254
+Maize,prototype,suggested_balanced,0.31,0.0317815491724337
+Maize,prototype,suggested_balanced,0.32,0.030105844119080793
+Maize,prototype,suggested_balanced,0.33,0.028548742909007885
+Maize,prototype,suggested_balanced,0.34,0.027090128806721014
+Maize,prototype,suggested_balanced,0.35,0.025682897654209835
+Maize,prototype,suggested_balanced,0.36,0.024417258582203782
+Maize,prototype,suggested_balanced,0.37,0.02311885180880968
+Maize,prototype,suggested_balanced,0.38,0.02203622619857326
+Maize,prototype,suggested_balanced,0.39,0.020821107627942537
+Maize,prototype,suggested_balanced,0.4,0.01967399079454668
+Maize,prototype,suggested_balanced,0.41,0.01866590349132824
+Maize,prototype,suggested_balanced,0.42,0.01781659097835686
+Maize,prototype,suggested_balanced,0.43,0.01703935372215548
+Maize,prototype,suggested_balanced,0.44,0.016269502496473298
+Maize,prototype,suggested_balanced,0.45,0.015557694447642656
+Maize,prototype,suggested_balanced,0.46,0.014818163464162648
+Maize,prototype,suggested_balanced,0.47,0.014089971119603306
+Maize,prototype,suggested_balanced,0.48,0.013470166506305947
+Maize,prototype,suggested_balanced,0.49,0.012846791618234765
+Maize,prototype,suggested_balanced,0.5,0.012323045112711317
+Maize,prototype,suggested_balanced,0.51,0.011664362726107491
+Maize,prototype,suggested_balanced,0.52,0.011135671573133554
+Maize,prototype,suggested_balanced,0.53,0.01060563982891427
+Maize,prototype,suggested_balanced,0.54,0.010134848463864476
+Maize,prototype,suggested_balanced,0.55,0.00966778225724485
+Maize,prototype,suggested_balanced,0.56,0.009195788360569557
+Maize,prototype,suggested_balanced,0.57,0.008789533550636497
+Maize,prototype,suggested_balanced,0.58,0.008364353477361086
+Maize,prototype,suggested_balanced,0.59,0.007927846276216455
+Maize,prototype,suggested_balanced,0.6,0.007540484753683296
+Maize,prototype,suggested_balanced,0.61,0.007212390054744056
+Maize,prototype,suggested_balanced,0.62,0.006812327003725693
+Maize,prototype,suggested_balanced,0.63,0.006484293536832553
+Maize,prototype,suggested_balanced,0.64,0.006139681227218197
+Maize,prototype,suggested_balanced,0.65,0.0058834817951345375
+Maize,prototype,suggested_balanced,0.66,0.005602019291556237
+Maize,prototype,suggested_balanced,0.67,0.005328105306015574
+Maize,prototype,suggested_balanced,0.68,0.004984967247043892
+Maize,prototype,suggested_balanced,0.69,0.004703490182189518
+Maize,prototype,suggested_balanced,0.7,0.004446018227950765
+Maize,prototype,suggested_balanced,0.71,0.004183519032829763
+Maize,prototype,suggested_balanced,0.72,0.003924809366600224
+Maize,prototype,suggested_balanced,0.73,0.0036988879125348095
+Maize,prototype,suggested_balanced,0.74,0.0034856209284350737
+Maize,prototype,suggested_balanced,0.75,0.003261001112333961
+Maize,prototype,suggested_balanced,0.76,0.003033812722978091
+Maize,prototype,suggested_balanced,0.77,0.0028583398301762486
+Maize,prototype,suggested_balanced,0.78,0.0026437371852635616
+Maize,prototype,suggested_balanced,0.79,0.0024518725718820633
+Maize,prototype,suggested_balanced,0.8,0.0022638522563526164
+Maize,prototype,suggested_balanced,0.81,0.0020947323885484037
+Maize,prototype,suggested_balanced,0.82,0.0019141917678573428
+Maize,prototype,suggested_balanced,0.83,0.001748829563160359
+Maize,prototype,suggested_balanced,0.84,0.001591106045972679
+Maize,prototype,suggested_balanced,0.85,0.0014522851126712588
+Maize,prototype,suggested_balanced,0.86,0.0013108483641465218
+Maize,prototype,suggested_balanced,0.87,0.0011555733924176748
+Maize,prototype,suggested_balanced,0.88,0.001000405514946956
+Maize,prototype,suggested_balanced,0.89,0.0008552776187726874
+Maize,prototype,suggested_balanced,0.9,0.0007278183142487293
+Maize,prototype,suggested_balanced,0.91,0.0006053824859824086
+Maize,prototype,suggested_balanced,0.92,0.0004905083213044836
+Maize,prototype,suggested_balanced,0.93,0.00038455136752835184
+Maize,prototype,suggested_balanced,0.94,0.000279839781090474
+Maize,prototype,suggested_balanced,0.95,0.00018650138119657989
+Maize,prototype,suggested_balanced,0.96,0.00012343410918314035
+Maize,prototype,suggested_balanced,0.97,7.430422262999503e-05
+Maize,prototype,suggested_balanced,0.98,2.8960773399089312e-05
+Maize,prototype,suggested_balanced,0.99,2.5176229960788277e-06
+Maize,prototype,suggested_balanced,1.0,0.0
+Maize,prototype,hybrid,0.0,0.999337372613596
+Maize,prototype,hybrid,0.01,0.8487774909638284
+Maize,prototype,hybrid,0.02,0.70588434531815
+Maize,prototype,hybrid,0.03,0.5934114977148153
+Maize,prototype,hybrid,0.04,0.5077768026197842
+Maize,prototype,hybrid,0.05,0.43140207012323295
+Maize,prototype,hybrid,0.06,0.3690754404182388
+Maize,prototype,hybrid,0.07,0.31806092917741047
+Maize,prototype,hybrid,0.08,0.277251263125486
+Maize,prototype,hybrid,0.09,0.240655947994176
+Maize,prototype,hybrid,0.1,0.2136838603665977
+Maize,prototype,hybrid,0.11,0.1911519085224217
+Maize,prototype,hybrid,0.12,0.16978211410973099
+Maize,prototype,hybrid,0.13,0.15271706924880124
+Maize,prototype,hybrid,0.14,0.13480445113843775
+Maize,prototype,hybrid,0.15,0.12228518989622428
+Maize,prototype,hybrid,0.16,0.11116380111172308
+Maize,prototype,hybrid,0.17,0.10168210069825512
+Maize,prototype,hybrid,0.18,0.09300621313437019
+Maize,prototype,hybrid,0.19,0.08490171483966513
+Maize,prototype,hybrid,0.2,0.07730913480445256
+Maize,prototype,hybrid,0.21,0.0710700921043419
+Maize,prototype,hybrid,0.22,0.06525731619828301
+Maize,prototype,hybrid,0.23,0.0604585044212117
+Maize,prototype,hybrid,0.24,0.056189608142616754
+Maize,prototype,hybrid,0.25,0.05197733700691798
+Maize,prototype,hybrid,0.26,0.04830134728820157
+Maize,prototype,hybrid,0.27,0.044604018882504315
+Maize,prototype,hybrid,0.28,0.04124598664466228
+Maize,prototype,hybrid,0.29,0.03834756265396644
+Maize,prototype,hybrid,0.3,0.03554839113678465
+Maize,prototype,hybrid,0.31,0.03313073567243052
+Maize,prototype,hybrid,0.32,0.030701695513208893
+Maize,prototype,hybrid,0.33,0.028580514317548933
+Maize,prototype,hybrid,0.34,0.026628267977349518
+Maize,prototype,hybrid,0.35,0.024844043665698257
+Maize,prototype,hybrid,0.36,0.023123861056466355
+Maize,prototype,hybrid,0.37,0.021445535762016577
+Maize,prototype,hybrid,0.38,0.02003359305490049
+Maize,prototype,hybrid,0.39,0.018674269119759335
+Maize,prototype,hybrid,0.4,0.017373102388274164
+Maize,prototype,hybrid,0.41,0.016356046917022415
+Maize,prototype,hybrid,0.42,0.015330458948209058
+Maize,prototype,hybrid,0.43,0.014372667846276665
+Maize,prototype,hybrid,0.44,0.013436361555010379
+Maize,prototype,hybrid,0.45,0.012571984645676881
+Maize,prototype,hybrid,0.46,0.011728941873103471
+Maize,prototype,hybrid,0.47,0.010780141560342793
+Maize,prototype,hybrid,0.48,0.010106134075005935
+Maize,prototype,hybrid,0.49,0.009400787846730818
+Maize,prototype,hybrid,0.5,0.008813946956501839
+Maize,prototype,hybrid,0.51,0.008291557822488915
+Maize,prototype,hybrid,0.52,0.0076821181875254
+Maize,prototype,hybrid,0.53,0.0071532988401017406
+Maize,prototype,hybrid,0.54,0.006669449431791266
+Maize,prototype,hybrid,0.55,0.006228075922187881
+Maize,prototype,hybrid,0.56,0.005815400421372741
+Maize,prototype,hybrid,0.57,0.005402673622249776
+Maize,prototype,hybrid,0.58,0.00502800265250225
+Maize,prototype,hybrid,0.59,0.0046721680262662435
+Maize,prototype,hybrid,0.6,0.004359078054524401
+Maize,prototype,hybrid,0.61,0.004053648006324795
+Maize,prototype,hybrid,0.62,0.0037645882562415967
+Maize,prototype,hybrid,0.63,0.0035374336139503137
+Maize,prototype,hybrid,0.64,0.003285125293967295
+Maize,prototype,hybrid,0.65,0.0030529302217114918
+Maize,prototype,hybrid,0.66,0.0028356990555620243
+Maize,prototype,hybrid,0.67,0.002627514882191595
+Maize,prototype,hybrid,0.68,0.0024408060440371804
+Maize,prototype,hybrid,0.69,0.002259131462881925
+Maize,prototype,hybrid,0.7,0.002102585170146165
+Maize,prototype,hybrid,0.71,0.0019587223343938698
+Maize,prototype,hybrid,0.72,0.0018262411464984307
+Maize,prototype,hybrid,0.73,0.001705053683210167
+Maize,prototype,hybrid,0.74,0.0015940062049231152
+Maize,prototype,hybrid,0.75,0.001490558952823684
+Maize,prototype,hybrid,0.76,0.0013719594655310363
+Maize,prototype,hybrid,0.77,0.0012533763192580372
+Maize,prototype,hybrid,0.78,0.0011789315168568848
+Maize,prototype,hybrid,0.79,0.0010805250080591078
+Maize,prototype,hybrid,0.8,0.0009834191915336632
+Maize,prototype,hybrid,0.81,0.0009089652872731335
+Maize,prototype,hybrid,0.82,0.0008484397275217992
+Maize,prototype,hybrid,0.83,0.0007765765474423425
+Maize,prototype,hybrid,0.84,0.0007273452744399611
+Maize,prototype,hybrid,0.85,0.0006844601893496449
+Maize,prototype,hybrid,0.86,0.0006478777961083093
+Maize,prototype,hybrid,0.87,0.0006024789182558221
+Maize,prototype,hybrid,0.88,0.0005684208577017014
+Maize,prototype,hybrid,0.89,0.0005217665807794036
+Maize,prototype,hybrid,0.9,0.0004663173765351303
+Maize,prototype,hybrid,0.91,0.0004171555441115915
+Maize,prototype,hybrid,0.92,0.00037429497274266144
+Maize,prototype,hybrid,0.93,0.0003453104090621606
+Maize,prototype,hybrid,0.94,0.000315065591901198
+Maize,prototype,hybrid,0.95,0.00027095482449268626
+Maize,prototype,hybrid,0.96,0.0002268430998239035
+Maize,prototype,hybrid,0.97,0.00017769376145071458
+Maize,prototype,hybrid,0.98,0.0001260239441865929
+Maize,prototype,hybrid,0.99,6.0491493022341025e-05
+Maize,prototype,hybrid,1.0,0.0
+Maize,prototype,random_balanced,0.0,0.9997447983551285
+Maize,prototype,random_balanced,0.01,0.9317839621652403
+Maize,prototype,random_balanced,0.02,0.8671816483488575
+Maize,prototype,random_balanced,0.03,0.7912889994380548
+Maize,prototype,random_balanced,0.04,0.7221791946740832
+Maize,prototype,random_balanced,0.05,0.650408060615028
+Maize,prototype,random_balanced,0.06,0.5859699838537867
+Maize,prototype,random_balanced,0.07,0.5243904396770992
+Maize,prototype,random_balanced,0.08,0.4746150689494143
+Maize,prototype,random_balanced,0.09,0.427366039669518
+Maize,prototype,random_balanced,0.1,0.3899624618249584
+Maize,prototype,random_balanced,0.11,0.3548817814303019
+Maize,prototype,random_balanced,0.12,0.31976446136861325
+Maize,prototype,random_balanced,0.13,0.2903974918307275
+Maize,prototype,random_balanced,0.14,0.26250137424333747
+Maize,prototype,random_balanced,0.15,0.23864940901092913
+Maize,prototype,random_balanced,0.16,0.21793778911393735
+Maize,prototype,random_balanced,0.17,0.1992202448261743
+Maize,prototype,random_balanced,0.18,0.1829189083468965
+Maize,prototype,random_balanced,0.19,0.16827204476257995
+Maize,prototype,random_balanced,0.2,0.15486098104109214
+Maize,prototype,random_balanced,0.21,0.14297160927291497
+Maize,prototype,random_balanced,0.22,0.13139150930518884
+Maize,prototype,random_balanced,0.23,0.12098869398323282
+Maize,prototype,random_balanced,0.24,0.1110475531983307
+Maize,prototype,random_balanced,0.25,0.10380405036752427
+Maize,prototype,random_balanced,0.26,0.09566273978458828
+Maize,prototype,random_balanced,0.27,0.08902216716508694
+Maize,prototype,random_balanced,0.28,0.08256483330523323
+Maize,prototype,random_balanced,0.29,0.07730438138880058
+Maize,prototype,random_balanced,0.3,0.07168685016651766
+Maize,prototype,random_balanced,0.31,0.06662336817081171
+Maize,prototype,random_balanced,0.32,0.06216724117307326
+Maize,prototype,random_balanced,0.33,0.05805821639194397
+Maize,prototype,random_balanced,0.34,0.053992217206777826
+Maize,prototype,random_balanced,0.35,0.04998396723410048
+Maize,prototype,random_balanced,0.36,0.046512382989467804
+Maize,prototype,random_balanced,0.37,0.04359751794390765
+Maize,prototype,random_balanced,0.38,0.04062710689452076
+Maize,prototype,random_balanced,0.39,0.03784849898684861
+Maize,prototype,random_balanced,0.4,0.035165839452957814
+Maize,prototype,random_balanced,0.41,0.03259276883735185
+Maize,prototype,random_balanced,0.42,0.03017850586335491
+Maize,prototype,random_balanced,0.43,0.027908477668159848
+Maize,prototype,random_balanced,0.44,0.02579875032349921
+Maize,prototype,random_balanced,0.45,0.02385286719963542
+Maize,prototype,random_balanced,0.46,0.022053418730105245
+Maize,prototype,random_balanced,0.47,0.02045597233192431
+Maize,prototype,random_balanced,0.48,0.018917808237439715
+Maize,prototype,random_balanced,0.49,0.017503378542689463
+Maize,prototype,random_balanced,0.5,0.016061066018285164
+Maize,prototype,random_balanced,0.51,0.014772701252433018
+Maize,prototype,random_balanced,0.52,0.013673570680441949
+Maize,prototype,random_balanced,0.53,0.012608660238177749
+Maize,prototype,random_balanced,0.54,0.011686195718134229
+Maize,prototype,random_balanced,0.55,0.0108217494723164
+Maize,prototype,random_balanced,0.56,0.009944808660875881
+Maize,prototype,random_balanced,0.57,0.00913102798070864
+Maize,prototype,random_balanced,0.58,0.008411781843897459
+Maize,prototype,random_balanced,0.59,0.007717975049349346
+Maize,prototype,random_balanced,0.6,0.00708329986903844
+Maize,prototype,random_balanced,0.61,0.006432329728681019
+Maize,prototype,random_balanced,0.62,0.005879751383063847
+Maize,prototype,random_balanced,0.63,0.0054084738500599005
+Maize,prototype,random_balanced,0.64,0.004953772883224294
+Maize,prototype,random_balanced,0.65,0.00449824288855194
+Maize,prototype,random_balanced,0.66,0.004098273940863928
+Maize,prototype,random_balanced,0.67,0.003765276766944603
+Maize,prototype,random_balanced,0.68,0.0033994119819459674
+Maize,prototype,random_balanced,0.69,0.0030625919415525615
+Maize,prototype,random_balanced,0.7,0.0027811974361338088
+Maize,prototype,random_balanced,0.71,0.0024999946379643534
+Maize,prototype,random_balanced,0.72,0.002222491600769372
+Maize,prototype,random_balanced,0.73,0.0019487878056858587
+Maize,prototype,random_balanced,0.74,0.001743164890261828
+Maize,prototype,random_balanced,0.75,0.0015123155240513997
+Maize,prototype,random_balanced,0.76,0.0013142983378009454
+Maize,prototype,random_balanced,0.77,0.0011630162804548982
+Maize,prototype,random_balanced,0.78,0.0009813155525996153
+Maize,prototype,random_balanced,0.79,0.0008489065898901194
+Maize,prototype,random_balanced,0.8,0.0007303290015748809
+Maize,prototype,random_balanced,0.81,0.0006193210990633746
+Maize,prototype,random_balanced,0.82,0.0005108467997279043
+Maize,prototype,random_balanced,0.83,0.0004187881434704055
+Maize,prototype,random_balanced,0.84,0.00034186015359760624
+Maize,prototype,random_balanced,0.85,0.00025482762686035443
+Maize,prototype,random_balanced,0.86,0.00020561395536011773
+Maize,prototype,random_balanced,0.87,0.0001501482974267665
+Maize,prototype,random_balanced,0.88,0.00011231181365878307
+Maize,prototype,random_balanced,0.89,6.689754297972694e-05
+Maize,prototype,random_balanced,0.9,5.426201764757721e-05
+Maize,prototype,random_balanced,0.91,2.901348801964687e-05
+Maize,prototype,random_balanced,0.92,2.0187448800834673e-05
+Maize,prototype,random_balanced,0.93,1.2632154105629567e-05
+Maize,prototype,random_balanced,0.94,7.576765579164757e-06
+Maize,prototype,random_balanced,0.95,6.317478335793325e-06
+Maize,prototype,random_balanced,0.96,2.5214495665837333e-06
+Maize,prototype,random_balanced,0.97,1.2640624170723314e-06
+Maize,prototype,random_balanced,0.98,0.0
+Maize,prototype,random_balanced,0.99,0.0
+Maize,prototype,random_balanced,1.0,0.0
+Maize,prototype,suggested,0.0,0.9986714680633934
+Maize,prototype,suggested,0.01,0.836650454063336
+Maize,prototype,suggested,0.02,0.7196830643366773
+Maize,prototype,suggested,0.03,0.62907992217472
+Maize,prototype,suggested,0.04,0.5515981310175067
+Maize,prototype,suggested,0.05,0.48012820928622724
+Maize,prototype,suggested,0.06,0.42272798865894545
+Maize,prototype,suggested,0.07,0.37065220280961797
+Maize,prototype,suggested,0.08,0.32188378659168004
+Maize,prototype,suggested,0.09,0.27881359840914743
+Maize,prototype,suggested,0.1,0.24267871900303029
+Maize,prototype,suggested,0.11,0.20881840493661563
+Maize,prototype,suggested,0.12,0.18329014326778426
+Maize,prototype,suggested,0.13,0.1610110792455568
+Maize,prototype,suggested,0.14,0.14123826902268666
+Maize,prototype,suggested,0.15,0.12421115860370135
+Maize,prototype,suggested,0.16,0.10979330026431589
+Maize,prototype,suggested,0.17,0.09765696953584002
+Maize,prototype,suggested,0.18,0.08651159000483066
+Maize,prototype,suggested,0.19,0.07742847759634763
+Maize,prototype,suggested,0.2,0.07008276170021976
+Maize,prototype,suggested,0.21,0.06349922941594341
+Maize,prototype,suggested,0.22,0.057295101579214025
+Maize,prototype,suggested,0.23,0.05117068121714885
+Maize,prototype,suggested,0.24,0.04586245358615204
+Maize,prototype,suggested,0.25,0.041509830872587514
+Maize,prototype,suggested,0.26,0.03748182863962812
+Maize,prototype,suggested,0.27,0.0342028873737501
+Maize,prototype,suggested,0.28,0.030988154899843412
+Maize,prototype,suggested,0.29,0.028312177395294458
+Maize,prototype,suggested,0.3,0.025848290496586657
+Maize,prototype,suggested,0.31,0.023640459060307206
+Maize,prototype,suggested,0.32,0.021616816305985775
+Maize,prototype,suggested,0.33,0.019721796197249453
+Maize,prototype,suggested,0.34,0.01802236155722059
+Maize,prototype,suggested,0.35,0.016586450147171083
+Maize,prototype,suggested,0.36,0.015363857792465407
+Maize,prototype,suggested,0.37,0.014163880635270187
+Maize,prototype,suggested,0.38,0.01299948698492237
+Maize,prototype,suggested,0.39,0.012041848191366555
+Maize,prototype,suggested,0.4,0.01111833944694729
+Maize,prototype,suggested,0.41,0.010264194523694203
+Maize,prototype,suggested,0.42,0.009480647041701151
+Maize,prototype,suggested,0.43,0.008742520476385685
+Maize,prototype,suggested,0.44,0.008120583680658489
+Maize,prototype,suggested,0.45,0.007499702095769223
+Maize,prototype,suggested,0.46,0.006945672505183853
+Maize,prototype,suggested,0.47,0.006440903764067807
+Maize,prototype,suggested,0.48,0.005941340612006241
+Maize,prototype,suggested,0.49,0.005487215529308753
+Maize,prototype,suggested,0.5,0.005075899013223584
+Maize,prototype,suggested,0.51,0.004667172465733227
+Maize,prototype,suggested,0.52,0.004353014758974205
+Maize,prototype,suggested,0.53,0.004072921945153962
+Maize,prototype,suggested,0.54,0.0038357563462353417
+Maize,prototype,suggested,0.55,0.0035593974411792795
+Maize,prototype,suggested,0.56,0.0033083421786574974
+Maize,prototype,suggested,0.57,0.003059809142837322
+Maize,prototype,suggested,0.58,0.0028540942697461436
+Maize,prototype,suggested,0.59,0.0026874707853153934
+Maize,prototype,suggested,0.6,0.0025146228811614435
+Maize,prototype,suggested,0.61,0.0023658179964313186
+Maize,prototype,suggested,0.62,0.0022042814842391234
+Maize,prototype,suggested,0.63,0.0020477239512575185
+Maize,prototype,suggested,0.64,0.0019303894175937142
+Maize,prototype,suggested,0.65,0.0017815148370237122
+Maize,prototype,suggested,0.66,0.001652726765086876
+Maize,prototype,suggested,0.67,0.001529047576781073
+Maize,prototype,suggested,0.68,0.0014230170955040755
+Maize,prototype,suggested,0.69,0.001333399486192488
+Maize,prototype,suggested,0.7,0.0012488274010209466
+Maize,prototype,suggested,0.71,0.0011693738444927826
+Maize,prototype,suggested,0.72,0.0011100285455132308
+Maize,prototype,suggested,0.73,0.001016634327147714
+Maize,prototype,suggested,0.74,0.0009371378186350254
+Maize,prototype,suggested,0.75,0.0008614042336838601
+Maize,prototype,suggested,0.76,0.0007931903873018564
+Maize,prototype,suggested,0.77,0.0007395551511570383
+Maize,prototype,suggested,0.78,0.0006820587180798032
+Maize,prototype,suggested,0.79,0.0006277967887652336
+Maize,prototype,suggested,0.8,0.0005747537078252263
+Maize,prototype,suggested,0.81,0.0005305595409639263
+Maize,prototype,suggested,0.82,0.0004851022399463556
+Maize,prototype,suggested,0.83,0.0004510038753472445
+Maize,prototype,suggested,0.84,0.00040555851909040985
+Maize,prototype,suggested,0.85,0.0003588376454678466
+Maize,prototype,suggested,0.86,0.00032090551048447047
+Maize,prototype,suggested,0.87,0.00027923657294604
+Maize,prototype,suggested,0.88,0.00024260905737127914
+Maize,prototype,suggested,0.89,0.00020346729646369965
+Maize,prototype,suggested,0.9,0.00017187122241113517
+Maize,prototype,suggested,0.91,0.0001465979555661523
+Maize,prototype,suggested,0.92,0.00010870639512472469
+Maize,prototype,suggested,0.93,8.850563335638384e-05
+Maize,prototype,suggested,0.94,6.953449475155526e-05
+Maize,prototype,suggested,0.95,4.930649562806533e-05
+Maize,prototype,suggested,0.96,2.6568987614439266e-05
+Maize,prototype,suggested,0.97,1.1394850268686696e-05
+Maize,prototype,suggested,0.98,5.06778144648834e-06
+Maize,prototype,suggested,0.99,0.0
+Maize,prototype,suggested,1.0,0.0
+Maize,prototype,random,0.0,0.9998333918404033
+Maize,prototype,random,0.01,0.9602901375105126
+Maize,prototype,random,0.02,0.9251454182623505
+Maize,prototype,random,0.03,0.8866917536340879
+Maize,prototype,random,0.04,0.8479725724680511
+Maize,prototype,random,0.05,0.8059173904180943
+Maize,prototype,random,0.06,0.7644053923222909
+Maize,prototype,random,0.07,0.7273849286416236
+Maize,prototype,random,0.08,0.6872402240332949
+Maize,prototype,random,0.09,0.6489955201575777
+Maize,prototype,random,0.1,0.6145078123845715
+Maize,prototype,random,0.11,0.5770837584649542
+Maize,prototype,random,0.12,0.5445502427211701
+Maize,prototype,random,0.13,0.5138955334233671
+Maize,prototype,random,0.14,0.4843895676943737
+Maize,prototype,random,0.15,0.4568658193047419
+Maize,prototype,random,0.16,0.42886230241394807
+Maize,prototype,random,0.17,0.39840883793179116
+Maize,prototype,random,0.18,0.37102860332857057
+Maize,prototype,random,0.19,0.34497142486524357
+Maize,prototype,random,0.2,0.3207049521435017
+Maize,prototype,random,0.21,0.2962768508792505
+Maize,prototype,random,0.22,0.27528363472850914
+Maize,prototype,random,0.23,0.2541591077102422
+Maize,prototype,random,0.24,0.23588180715724438
+Maize,prototype,random,0.25,0.21797217848456285
+Maize,prototype,random,0.26,0.20187513561058024
+Maize,prototype,random,0.27,0.1862754567997169
+Maize,prototype,random,0.28,0.17245090947547004
+Maize,prototype,random,0.29,0.158559563288845
+Maize,prototype,random,0.3,0.14585772819938725
+Maize,prototype,random,0.31,0.1331212353100314
+Maize,prototype,random,0.32,0.12324563732256533
+Maize,prototype,random,0.33,0.11308836156804303
+Maize,prototype,random,0.34,0.10429540319595709
+Maize,prototype,random,0.35,0.0956741306984864
+Maize,prototype,random,0.36,0.08804465140301432
+Maize,prototype,random,0.37,0.08139821555693416
+Maize,prototype,random,0.38,0.07468319383167699
+Maize,prototype,random,0.39,0.068110268982702
+Maize,prototype,random,0.4,0.06288558108550757
+Maize,prototype,random,0.41,0.058084577656827396
+Maize,prototype,random,0.42,0.0535629819341894
+Maize,prototype,random,0.43,0.04938950406686826
+Maize,prototype,random,0.44,0.04553513595723335
+Maize,prototype,random,0.45,0.041976705007954807
+Maize,prototype,random,0.46,0.038987636226266886
+Maize,prototype,random,0.47,0.0359986007990889
+Maize,prototype,random,0.48,0.032942378788817006
+Maize,prototype,random,0.49,0.030551295910408394
+Maize,prototype,random,0.5,0.028145069562913294
+Maize,prototype,random,0.51,0.025867980708239036
+Maize,prototype,random,0.52,0.023792550337716323
+Maize,prototype,random,0.53,0.02207958802917065
+Maize,prototype,random,0.54,0.020101529396584383
+Maize,prototype,random,0.55,0.01845312201616378
+Maize,prototype,random,0.56,0.01701772653146527
+Maize,prototype,random,0.57,0.01556212591632622
+Maize,prototype,random,0.58,0.014289864389421036
+Maize,prototype,random,0.59,0.013144919144574496
+Maize,prototype,random,0.6,0.012118736888169668
+Maize,prototype,random,0.61,0.011119190692122971
+Maize,prototype,random,0.62,0.010060097393219336
+Maize,prototype,random,0.63,0.009248494701131427
+Maize,prototype,random,0.64,0.008474737343498462
+Maize,prototype,random,0.65,0.007818397211766692
+Maize,prototype,random,0.66,0.0071126748591902045
+Maize,prototype,random,0.67,0.006453868587203648
+Maize,prototype,random,0.68,0.005908557991530228
+Maize,prototype,random,0.69,0.005403654626521925
+Maize,prototype,random,0.7,0.00488111367282229
+Maize,prototype,random,0.71,0.004397691028496853
+Maize,prototype,random,0.72,0.0039585099493901765
+Maize,prototype,random,0.73,0.0035987674576261064
+Maize,prototype,random,0.74,0.003231622732203343
+Maize,prototype,random,0.75,0.002912349961534444
+Maize,prototype,random,0.76,0.002593039694928856
+Maize,prototype,random,0.77,0.002305334679694404
+Maize,prototype,random,0.78,0.0020466452098713006
+Maize,prototype,random,0.79,0.0018207384769963753
+Maize,prototype,random,0.8,0.0016049589336153414
+Maize,prototype,random,0.81,0.001409403176220514
+Maize,prototype,random,0.82,0.0012062819922741275
+Maize,prototype,random,0.83,0.0010472570272916926
+Maize,prototype,random,0.84,0.00092736442399588
+Maize,prototype,random,0.85,0.0007873148142504283
+Maize,prototype,random,0.86,0.0006737684743046701
+Maize,prototype,random,0.87,0.0005576859357472319
+Maize,prototype,random,0.88,0.0004731270109670227
+Maize,prototype,random,0.89,0.00041003326099520176
+Maize,prototype,random,0.9,0.00033182149996602295
+Maize,prototype,random,0.91,0.00025106104101235704
+Maize,prototype,random,0.92,0.00018673097771693126
+Maize,prototype,random,0.93,0.00014762626246189736
+Maize,prototype,random,0.94,0.00010474797674331349
+Maize,prototype,random,0.95,7.44701961863381e-05
+Maize,prototype,random,0.96,5.050699780606571e-05
+Maize,prototype,random,0.97,3.788168123064484e-05
+Maize,prototype,random,0.98,1.641463167556534e-05
+Maize,prototype,random,0.99,5.0505067411554805e-06
+Maize,prototype,random,1.0,0.0
+Common wheat,nearest,suggested_balanced,0.0,0.991739223998611
+Common wheat,nearest,suggested_balanced,0.01,0.680450852981808
+Common wheat,nearest,suggested_balanced,0.02,0.5757759479184388
+Common wheat,nearest,suggested_balanced,0.03,0.5143993191628179
+Common wheat,nearest,suggested_balanced,0.04,0.4678066719767549
+Common wheat,nearest,suggested_balanced,0.05,0.43261370311064595
+Common wheat,nearest,suggested_balanced,0.06,0.4038294234611235
+Common wheat,nearest,suggested_balanced,0.07,0.38030793300564547
+Common wheat,nearest,suggested_balanced,0.08,0.3590189483084628
+Common wheat,nearest,suggested_balanced,0.09,0.3402991166897307
+Common wheat,nearest,suggested_balanced,0.1,0.3251214496759466
+Common wheat,nearest,suggested_balanced,0.11,0.30893201862045194
+Common wheat,nearest,suggested_balanced,0.12,0.29713252424490055
+Common wheat,nearest,suggested_balanced,0.13,0.2857056617590803
+Common wheat,nearest,suggested_balanced,0.14,0.2741740179262673
+Common wheat,nearest,suggested_balanced,0.15,0.26362765806232913
+Common wheat,nearest,suggested_balanced,0.16,0.25486818791747723
+Common wheat,nearest,suggested_balanced,0.17,0.2461926436194587
+Common wheat,nearest,suggested_balanced,0.18,0.23805808888850488
+Common wheat,nearest,suggested_balanced,0.19,0.23065865929336904
+Common wheat,nearest,suggested_balanced,0.2,0.2232473185312213
+Common wheat,nearest,suggested_balanced,0.21,0.216589837555499
+Common wheat,nearest,suggested_balanced,0.22,0.21021840673495162
+Common wheat,nearest,suggested_balanced,0.23,0.20425048625187714
+Common wheat,nearest,suggested_balanced,0.24,0.19837829485026282
+Common wheat,nearest,suggested_balanced,0.25,0.19334504754708493
+Common wheat,nearest,suggested_balanced,0.26,0.1876961880532989
+Common wheat,nearest,suggested_balanced,0.27,0.18260560421651795
+Common wheat,nearest,suggested_balanced,0.28,0.17768945214929632
+Common wheat,nearest,suggested_balanced,0.29,0.17265431185546742
+Common wheat,nearest,suggested_balanced,0.3,0.16780863676959967
+Common wheat,nearest,suggested_balanced,0.31,0.16300208529462445
+Common wheat,nearest,suggested_balanced,0.32,0.15846701312926081
+Common wheat,nearest,suggested_balanced,0.33,0.15420524525388557
+Common wheat,nearest,suggested_balanced,0.34,0.15007321719445788
+Common wheat,nearest,suggested_balanced,0.35,0.14648639206924008
+Common wheat,nearest,suggested_balanced,0.36,0.14279719315789796
+Common wheat,nearest,suggested_balanced,0.37,0.1391490456683463
+Common wheat,nearest,suggested_balanced,0.38,0.13550322735208975
+Common wheat,nearest,suggested_balanced,0.39,0.13184178708736682
+Common wheat,nearest,suggested_balanced,0.4,0.12853335351523432
+Common wheat,nearest,suggested_balanced,0.41,0.12523634803018735
+Common wheat,nearest,suggested_balanced,0.42,0.12221964639725102
+Common wheat,nearest,suggested_balanced,0.43,0.11912948323641215
+Common wheat,nearest,suggested_balanced,0.44,0.11604402719482909
+Common wheat,nearest,suggested_balanced,0.45,0.1127807648717094
+Common wheat,nearest,suggested_balanced,0.46,0.1097291427286705
+Common wheat,nearest,suggested_balanced,0.47,0.10663725069345498
+Common wheat,nearest,suggested_balanced,0.48,0.10365292671543802
+Common wheat,nearest,suggested_balanced,0.49,0.10082138906169136
+Common wheat,nearest,suggested_balanced,0.5,0.09804791894764131
+Common wheat,nearest,suggested_balanced,0.51,0.09547964257866315
+Common wheat,nearest,suggested_balanced,0.52,0.0927779770901247
+Common wheat,nearest,suggested_balanced,0.53,0.09019627915292283
+Common wheat,nearest,suggested_balanced,0.54,0.08756935416660208
+Common wheat,nearest,suggested_balanced,0.55,0.08499074012076413
+Common wheat,nearest,suggested_balanced,0.56,0.08255296165513948
+Common wheat,nearest,suggested_balanced,0.57,0.07995336537889963
+Common wheat,nearest,suggested_balanced,0.58,0.07762752597351852
+Common wheat,nearest,suggested_balanced,0.59,0.07520207282904035
+Common wheat,nearest,suggested_balanced,0.6,0.07279304137684595
+Common wheat,nearest,suggested_balanced,0.61,0.07033077877241178
+Common wheat,nearest,suggested_balanced,0.62,0.06815626616197024
+Common wheat,nearest,suggested_balanced,0.63,0.06601682238571649
+Common wheat,nearest,suggested_balanced,0.64,0.0637315738148091
+Common wheat,nearest,suggested_balanced,0.65,0.06162009297630444
+Common wheat,nearest,suggested_balanced,0.66,0.05938354678425972
+Common wheat,nearest,suggested_balanced,0.67,0.05715869322489342
+Common wheat,nearest,suggested_balanced,0.68,0.054901749744064476
+Common wheat,nearest,suggested_balanced,0.69,0.05319014746679529
+Common wheat,nearest,suggested_balanced,0.7,0.051215241437804426
+Common wheat,nearest,suggested_balanced,0.71,0.04920078428860719
+Common wheat,nearest,suggested_balanced,0.72,0.04698402999414774
+Common wheat,nearest,suggested_balanced,0.73,0.04494249890998747
+Common wheat,nearest,suggested_balanced,0.74,0.04306082544134804
+Common wheat,nearest,suggested_balanced,0.75,0.041055538883171594
+Common wheat,nearest,suggested_balanced,0.76,0.03940836266434544
+Common wheat,nearest,suggested_balanced,0.77,0.037503952719215916
+Common wheat,nearest,suggested_balanced,0.78,0.035637255901021736
+Common wheat,nearest,suggested_balanced,0.79,0.03385268962015642
+Common wheat,nearest,suggested_balanced,0.8,0.032157545358092454
+Common wheat,nearest,suggested_balanced,0.81,0.030560689482618253
+Common wheat,nearest,suggested_balanced,0.82,0.028738057776769077
+Common wheat,nearest,suggested_balanced,0.83,0.027029074391446972
+Common wheat,nearest,suggested_balanced,0.84,0.025303746807707972
+Common wheat,nearest,suggested_balanced,0.85,0.02360092445657891
+Common wheat,nearest,suggested_balanced,0.86,0.022019344359242243
+Common wheat,nearest,suggested_balanced,0.87,0.020458024383364082
+Common wheat,nearest,suggested_balanced,0.88,0.018813550281092883
+Common wheat,nearest,suggested_balanced,0.89,0.017290935962506193
+Common wheat,nearest,suggested_balanced,0.9,0.015776257062496635
+Common wheat,nearest,suggested_balanced,0.91,0.014189669279987438
+Common wheat,nearest,suggested_balanced,0.92,0.012528610747944535
+Common wheat,nearest,suggested_balanced,0.93,0.010991123151114723
+Common wheat,nearest,suggested_balanced,0.94,0.00943119080438859
+Common wheat,nearest,suggested_balanced,0.95,0.008027394815205868
+Common wheat,nearest,suggested_balanced,0.96,0.006333685667951672
+Common wheat,nearest,suggested_balanced,0.97,0.004752080602691722
+Common wheat,nearest,suggested_balanced,0.98,0.003110336910111089
+Common wheat,nearest,suggested_balanced,0.99,0.001616484874818691
+Common wheat,nearest,suggested_balanced,1.0,0.0
+Common wheat,nearest,hybrid,0.0,0.9907575875797731
+Common wheat,nearest,hybrid,0.01,0.7935043616711163
+Common wheat,nearest,hybrid,0.02,0.686353809671041
+Common wheat,nearest,hybrid,0.03,0.6272053030260725
+Common wheat,nearest,hybrid,0.04,0.5687554974939606
+Common wheat,nearest,hybrid,0.05,0.5275560602901819
+Common wheat,nearest,hybrid,0.06,0.4871543823047725
+Common wheat,nearest,hybrid,0.07,0.4557675838707934
+Common wheat,nearest,hybrid,0.08,0.42683162110646744
+Common wheat,nearest,hybrid,0.09,0.4018823618353793
+Common wheat,nearest,hybrid,0.1,0.38171075125005094
+Common wheat,nearest,hybrid,0.11,0.3633507130828736
+Common wheat,nearest,hybrid,0.12,0.3472030503790995
+Common wheat,nearest,hybrid,0.13,0.3328793024619201
+Common wheat,nearest,hybrid,0.14,0.31920805508705297
+Common wheat,nearest,hybrid,0.15,0.3046865797554812
+Common wheat,nearest,hybrid,0.16,0.2929303563709381
+Common wheat,nearest,hybrid,0.17,0.28116475557149734
+Common wheat,nearest,hybrid,0.18,0.27134760532205604
+Common wheat,nearest,hybrid,0.19,0.2613418799091486
+Common wheat,nearest,hybrid,0.2,0.2514700564729796
+Common wheat,nearest,hybrid,0.21,0.24337862793087464
+Common wheat,nearest,hybrid,0.22,0.23567624125569253
+Common wheat,nearest,hybrid,0.23,0.22867598072901985
+Common wheat,nearest,hybrid,0.24,0.2206880972353309
+Common wheat,nearest,hybrid,0.25,0.21394281661959558
+Common wheat,nearest,hybrid,0.26,0.20682697076139478
+Common wheat,nearest,hybrid,0.27,0.2005660913908034
+Common wheat,nearest,hybrid,0.28,0.1943679638219924
+Common wheat,nearest,hybrid,0.29,0.18839670169453704
+Common wheat,nearest,hybrid,0.3,0.18277235676402204
+Common wheat,nearest,hybrid,0.31,0.177536730393706
+Common wheat,nearest,hybrid,0.32,0.17243716289489064
+Common wheat,nearest,hybrid,0.33,0.1671012409276459
+Common wheat,nearest,hybrid,0.34,0.16183277110345784
+Common wheat,nearest,hybrid,0.35,0.15759389121295653
+Common wheat,nearest,hybrid,0.36,0.15314941232262502
+Common wheat,nearest,hybrid,0.37,0.14903025271706882
+Common wheat,nearest,hybrid,0.38,0.1446954757713257
+Common wheat,nearest,hybrid,0.39,0.14068196926530463
+Common wheat,nearest,hybrid,0.4,0.13610610550562005
+Common wheat,nearest,hybrid,0.41,0.13205572804837146
+Common wheat,nearest,hybrid,0.42,0.12826054721786484
+Common wheat,nearest,hybrid,0.43,0.12431538934623543
+Common wheat,nearest,hybrid,0.44,0.12075093921256319
+Common wheat,nearest,hybrid,0.45,0.11698874455336028
+Common wheat,nearest,hybrid,0.46,0.11352781361838793
+Common wheat,nearest,hybrid,0.47,0.1101349668140036
+Common wheat,nearest,hybrid,0.48,0.10697815763127072
+Common wheat,nearest,hybrid,0.49,0.10386909274901701
+Common wheat,nearest,hybrid,0.5,0.10040858467953861
+Common wheat,nearest,hybrid,0.51,0.09761836570273341
+Common wheat,nearest,hybrid,0.52,0.09468845456076658
+Common wheat,nearest,hybrid,0.53,0.09171030988261408
+Common wheat,nearest,hybrid,0.54,0.08882012127411892
+Common wheat,nearest,hybrid,0.55,0.08593754179989843
+Common wheat,nearest,hybrid,0.56,0.08344783334377437
+Common wheat,nearest,hybrid,0.57,0.08097938741727329
+Common wheat,nearest,hybrid,0.58,0.07843062695607494
+Common wheat,nearest,hybrid,0.59,0.07576698068083032
+Common wheat,nearest,hybrid,0.6,0.07342843035463864
+Common wheat,nearest,hybrid,0.61,0.0711203642665661
+Common wheat,nearest,hybrid,0.62,0.06901388958041976
+Common wheat,nearest,hybrid,0.63,0.0660965768154832
+Common wheat,nearest,hybrid,0.64,0.06371516995742232
+Common wheat,nearest,hybrid,0.65,0.06143346863984911
+Common wheat,nearest,hybrid,0.66,0.059121694165950034
+Common wheat,nearest,hybrid,0.67,0.05699132580320598
+Common wheat,nearest,hybrid,0.68,0.05482300207146129
+Common wheat,nearest,hybrid,0.69,0.052631881757572496
+Common wheat,nearest,hybrid,0.7,0.050474925992534336
+Common wheat,nearest,hybrid,0.71,0.04854488254735245
+Common wheat,nearest,hybrid,0.72,0.04647764276766342
+Common wheat,nearest,hybrid,0.73,0.044327466210840605
+Common wheat,nearest,hybrid,0.74,0.04243829117962994
+Common wheat,nearest,hybrid,0.75,0.04033430500987356
+Common wheat,nearest,hybrid,0.76,0.038461263352323805
+Common wheat,nearest,hybrid,0.77,0.0364863018556949
+Common wheat,nearest,hybrid,0.78,0.03458654308438358
+Common wheat,nearest,hybrid,0.79,0.032770294436721525
+Common wheat,nearest,hybrid,0.8,0.03082533325680814
+Common wheat,nearest,hybrid,0.81,0.02898881405917597
+Common wheat,nearest,hybrid,0.82,0.02723676199690439
+Common wheat,nearest,hybrid,0.83,0.025691290635504238
+Common wheat,nearest,hybrid,0.84,0.024200463301774278
+Common wheat,nearest,hybrid,0.85,0.022535761580676716
+Common wheat,nearest,hybrid,0.86,0.020971699590546233
+Common wheat,nearest,hybrid,0.87,0.019299361276850058
+Common wheat,nearest,hybrid,0.88,0.01782883560213533
+Common wheat,nearest,hybrid,0.89,0.016289958740011157
+Common wheat,nearest,hybrid,0.9,0.014835567298460028
+Common wheat,nearest,hybrid,0.91,0.013309428322421213
+Common wheat,nearest,hybrid,0.92,0.011862804722697518
+Common wheat,nearest,hybrid,0.93,0.010450224304434763
+Common wheat,nearest,hybrid,0.94,0.009105670575145663
+Common wheat,nearest,hybrid,0.95,0.007588012032075042
+Common wheat,nearest,hybrid,0.96,0.006060512997422718
+Common wheat,nearest,hybrid,0.97,0.004654051609690235
+Common wheat,nearest,hybrid,0.98,0.0031278233193051674
+Common wheat,nearest,hybrid,0.99,0.0016102153288627408
+Common wheat,nearest,hybrid,1.0,0.0
+Common wheat,nearest,random_balanced,0.0,0.9898513551837553
+Common wheat,nearest,random_balanced,0.01,0.803547207123385
+Common wheat,nearest,random_balanced,0.02,0.7038371709878399
+Common wheat,nearest,random_balanced,0.03,0.6270710631128904
+Common wheat,nearest,random_balanced,0.04,0.5762874653557538
+Common wheat,nearest,random_balanced,0.05,0.5360640931658973
+Common wheat,nearest,random_balanced,0.06,0.5026880077655362
+Common wheat,nearest,random_balanced,0.07,0.47152832102122766
+Common wheat,nearest,random_balanced,0.08,0.4450613438675821
+Common wheat,nearest,random_balanced,0.09,0.42064835556812363
+Common wheat,nearest,random_balanced,0.1,0.40008460187041195
+Common wheat,nearest,random_balanced,0.11,0.3797862537950917
+Common wheat,nearest,random_balanced,0.12,0.36290777426667753
+Common wheat,nearest,random_balanced,0.13,0.3462381225423862
+Common wheat,nearest,random_balanced,0.14,0.3327205189444008
+Common wheat,nearest,random_balanced,0.15,0.31799959076177287
+Common wheat,nearest,random_balanced,0.16,0.3045788231477312
+Common wheat,nearest,random_balanced,0.17,0.2924451849139079
+Common wheat,nearest,random_balanced,0.18,0.2815204421629487
+Common wheat,nearest,random_balanced,0.19,0.27112369191937935
+Common wheat,nearest,random_balanced,0.2,0.26117678845728143
+Common wheat,nearest,random_balanced,0.21,0.2516593679280906
+Common wheat,nearest,random_balanced,0.22,0.24315501454962096
+Common wheat,nearest,random_balanced,0.23,0.2346886712260806
+Common wheat,nearest,random_balanced,0.24,0.226953602018663
+Common wheat,nearest,random_balanced,0.25,0.2195418608730222
+Common wheat,nearest,random_balanced,0.26,0.21262007470197886
+Common wheat,nearest,random_balanced,0.27,0.20547343348732316
+Common wheat,nearest,random_balanced,0.28,0.19915830776697818
+Common wheat,nearest,random_balanced,0.29,0.1925668186583679
+Common wheat,nearest,random_balanced,0.3,0.18603381948420283
+Common wheat,nearest,random_balanced,0.31,0.18026544881381773
+Common wheat,nearest,random_balanced,0.32,0.17480153408597165
+Common wheat,nearest,random_balanced,0.33,0.16932284215675042
+Common wheat,nearest,random_balanced,0.34,0.16388453026392213
+Common wheat,nearest,random_balanced,0.35,0.1587818525686419
+Common wheat,nearest,random_balanced,0.36,0.15372330203322004
+Common wheat,nearest,random_balanced,0.37,0.14930216024793264
+Common wheat,nearest,random_balanced,0.38,0.1448169555309523
+Common wheat,nearest,random_balanced,0.39,0.14044152984913483
+Common wheat,nearest,random_balanced,0.4,0.13584835492699043
+Common wheat,nearest,random_balanced,0.41,0.13174535244337315
+Common wheat,nearest,random_balanced,0.42,0.12762295867658613
+Common wheat,nearest,random_balanced,0.43,0.12378401765171002
+Common wheat,nearest,random_balanced,0.44,0.1198402713250516
+Common wheat,nearest,random_balanced,0.45,0.11587598258446419
+Common wheat,nearest,random_balanced,0.46,0.11197644711210286
+Common wheat,nearest,random_balanced,0.47,0.10864298517280724
+Common wheat,nearest,random_balanced,0.48,0.10496496566087599
+Common wheat,nearest,random_balanced,0.49,0.10153709006088218
+Common wheat,nearest,random_balanced,0.5,0.09824635583654373
+Common wheat,nearest,random_balanced,0.51,0.09506913940013118
+Common wheat,nearest,random_balanced,0.52,0.09204451326692642
+Common wheat,nearest,random_balanced,0.53,0.0892782449351831
+Common wheat,nearest,random_balanced,0.54,0.08615799517133049
+Common wheat,nearest,random_balanced,0.55,0.08316468165656044
+Common wheat,nearest,random_balanced,0.56,0.08010729951602547
+Common wheat,nearest,random_balanced,0.57,0.07742421308289116
+Common wheat,nearest,random_balanced,0.58,0.07510730175705438
+Common wheat,nearest,random_balanced,0.59,0.07247608595741373
+Common wheat,nearest,random_balanced,0.6,0.07004519441370449
+Common wheat,nearest,random_balanced,0.61,0.06766258169519024
+Common wheat,nearest,random_balanced,0.62,0.06550191871803257
+Common wheat,nearest,random_balanced,0.63,0.06308142106875925
+Common wheat,nearest,random_balanced,0.64,0.060876736198513415
+Common wheat,nearest,random_balanced,0.65,0.058530369975937635
+Common wheat,nearest,random_balanced,0.66,0.05620812876982939
+Common wheat,nearest,random_balanced,0.67,0.05388329277168635
+Common wheat,nearest,random_balanced,0.68,0.051489072243632195
+Common wheat,nearest,random_balanced,0.69,0.0494571167944875
+Common wheat,nearest,random_balanced,0.7,0.04739981848006536
+Common wheat,nearest,random_balanced,0.71,0.045432013742591426
+Common wheat,nearest,random_balanced,0.72,0.04335469411786371
+Common wheat,nearest,random_balanced,0.73,0.041526582956879166
+Common wheat,nearest,random_balanced,0.74,0.03950841204083433
+Common wheat,nearest,random_balanced,0.75,0.03765770969194904
+Common wheat,nearest,random_balanced,0.76,0.03573140158874888
+Common wheat,nearest,random_balanced,0.77,0.03403989203139823
+Common wheat,nearest,random_balanced,0.78,0.03227391560541526
+Common wheat,nearest,random_balanced,0.79,0.030613822366879595
+Common wheat,nearest,random_balanced,0.8,0.02873044152306259
+Common wheat,nearest,random_balanced,0.81,0.026869769538937605
+Common wheat,nearest,random_balanced,0.82,0.025253810110489217
+Common wheat,nearest,random_balanced,0.83,0.023558361406116224
+Common wheat,nearest,random_balanced,0.84,0.0218615702123508
+Common wheat,nearest,random_balanced,0.85,0.020265969481802815
+Common wheat,nearest,random_balanced,0.86,0.018849242592678506
+Common wheat,nearest,random_balanced,0.87,0.01733573245549147
+Common wheat,nearest,random_balanced,0.88,0.015737210139965097
+Common wheat,nearest,random_balanced,0.89,0.014353322967604942
+Common wheat,nearest,random_balanced,0.9,0.012925366877455713
+Common wheat,nearest,random_balanced,0.91,0.011406464857639964
+Common wheat,nearest,random_balanced,0.92,0.01003152326715595
+Common wheat,nearest,random_balanced,0.93,0.00862132567400764
+Common wheat,nearest,random_balanced,0.94,0.007325730744212944
+Common wheat,nearest,random_balanced,0.95,0.006005140688016719
+Common wheat,nearest,random_balanced,0.96,0.004706085047666342
+Common wheat,nearest,random_balanced,0.97,0.003543438474928551
+Common wheat,nearest,random_balanced,0.98,0.0022332586003309673
+Common wheat,nearest,random_balanced,0.99,0.0010831629866091541
+Common wheat,nearest,random_balanced,1.0,0.0
+Common wheat,nearest,suggested,0.0,0.9955434953190896
+Common wheat,nearest,suggested,0.01,0.9403379592911947
+Common wheat,nearest,suggested,0.02,0.8949751702026493
+Common wheat,nearest,suggested,0.03,0.8522194389509937
+Common wheat,nearest,suggested,0.04,0.816893311506113
+Common wheat,nearest,suggested,0.05,0.7789634139382069
+Common wheat,nearest,suggested,0.06,0.7459940461840215
+Common wheat,nearest,suggested,0.07,0.7148912881801772
+Common wheat,nearest,suggested,0.08,0.6823869729100747
+Common wheat,nearest,suggested,0.09,0.654408787653435
+Common wheat,nearest,suggested,0.1,0.624949538945526
+Common wheat,nearest,suggested,0.11,0.5978497753611203
+Common wheat,nearest,suggested,0.12,0.5698306613000466
+Common wheat,nearest,suggested,0.13,0.545427720242175
+Common wheat,nearest,suggested,0.14,0.5205818130409434
+Common wheat,nearest,suggested,0.15,0.49658346821045707
+Common wheat,nearest,suggested,0.16,0.47449710986919147
+Common wheat,nearest,suggested,0.17,0.4532937833641909
+Common wheat,nearest,suggested,0.18,0.4325302479580071
+Common wheat,nearest,suggested,0.19,0.4128147446813014
+Common wheat,nearest,suggested,0.2,0.3927580000153129
+Common wheat,nearest,suggested,0.21,0.3724273612502864
+Common wheat,nearest,suggested,0.22,0.3556625097482816
+Common wheat,nearest,suggested,0.23,0.33921380384206107
+Common wheat,nearest,suggested,0.24,0.32263679364191167
+Common wheat,nearest,suggested,0.25,0.3081276201429197
+Common wheat,nearest,suggested,0.26,0.2928209770777558
+Common wheat,nearest,suggested,0.27,0.2791883403238966
+Common wheat,nearest,suggested,0.28,0.26447630363971075
+Common wheat,nearest,suggested,0.29,0.25175710886208025
+Common wheat,nearest,suggested,0.3,0.24051324867965795
+Common wheat,nearest,suggested,0.31,0.2287941503509966
+Common wheat,nearest,suggested,0.32,0.21765606000678028
+Common wheat,nearest,suggested,0.33,0.2069464375112483
+Common wheat,nearest,suggested,0.34,0.19697766470269107
+Common wheat,nearest,suggested,0.35,0.18753422169322986
+Common wheat,nearest,suggested,0.36,0.1786014186163647
+Common wheat,nearest,suggested,0.37,0.17069757672037333
+Common wheat,nearest,suggested,0.38,0.1626173654289265
+Common wheat,nearest,suggested,0.39,0.15485839793334455
+Common wheat,nearest,suggested,0.4,0.14747036978028494
+Common wheat,nearest,suggested,0.41,0.14071714319891726
+Common wheat,nearest,suggested,0.42,0.13376209425586838
+Common wheat,nearest,suggested,0.43,0.12772051363402748
+Common wheat,nearest,suggested,0.44,0.12194421873468975
+Common wheat,nearest,suggested,0.45,0.1159978749906545
+Common wheat,nearest,suggested,0.46,0.11080638033140999
+Common wheat,nearest,suggested,0.47,0.10553329897966712
+Common wheat,nearest,suggested,0.48,0.10082139050519401
+Common wheat,nearest,suggested,0.49,0.09646939195604387
+Common wheat,nearest,suggested,0.5,0.09239793600602675
+Common wheat,nearest,suggested,0.51,0.08825505005349121
+Common wheat,nearest,suggested,0.52,0.08399005772563362
+Common wheat,nearest,suggested,0.53,0.07994962849843879
+Common wheat,nearest,suggested,0.54,0.0764888766527978
+Common wheat,nearest,suggested,0.55,0.07296508923548639
+Common wheat,nearest,suggested,0.56,0.0695498910693757
+Common wheat,nearest,suggested,0.57,0.06643981874274074
+Common wheat,nearest,suggested,0.58,0.06363719884836794
+Common wheat,nearest,suggested,0.59,0.0606619297381904
+Common wheat,nearest,suggested,0.6,0.05785311075295063
+Common wheat,nearest,suggested,0.61,0.05531088425684316
+Common wheat,nearest,suggested,0.62,0.05267865570591124
+Common wheat,nearest,suggested,0.63,0.05045759642550762
+Common wheat,nearest,suggested,0.64,0.04824104686836326
+Common wheat,nearest,suggested,0.65,0.046163348612606514
+Common wheat,nearest,suggested,0.66,0.044029244672739054
+Common wheat,nearest,suggested,0.67,0.041961987678079016
+Common wheat,nearest,suggested,0.68,0.03983429761546431
+Common wheat,nearest,suggested,0.69,0.038000642967141784
+Common wheat,nearest,suggested,0.7,0.03618090037225852
+Common wheat,nearest,suggested,0.71,0.03423867549670945
+Common wheat,nearest,suggested,0.72,0.03244006303670233
+Common wheat,nearest,suggested,0.73,0.03078035094152476
+Common wheat,nearest,suggested,0.74,0.0292154528328179
+Common wheat,nearest,suggested,0.75,0.02764635103830393
+Common wheat,nearest,suggested,0.76,0.026083796722880637
+Common wheat,nearest,suggested,0.77,0.024686563552751006
+Common wheat,nearest,suggested,0.78,0.023235008038300253
+Common wheat,nearest,suggested,0.79,0.021864144467921065
+Common wheat,nearest,suggested,0.8,0.02063554505176135
+Common wheat,nearest,suggested,0.81,0.01931874380878995
+Common wheat,nearest,suggested,0.82,0.017990619561091714
+Common wheat,nearest,suggested,0.83,0.016692911498858987
+Common wheat,nearest,suggested,0.84,0.015456952284222836
+Common wheat,nearest,suggested,0.85,0.014239913044509223
+Common wheat,nearest,suggested,0.86,0.013103611923175329
+Common wheat,nearest,suggested,0.87,0.012012507138260964
+Common wheat,nearest,suggested,0.88,0.01090635478905988
+Common wheat,nearest,suggested,0.89,0.009911190293753203
+Common wheat,nearest,suggested,0.9,0.008815309823267947
+Common wheat,nearest,suggested,0.91,0.007801193941577189
+Common wheat,nearest,suggested,0.92,0.006779718016545311
+Common wheat,nearest,suggested,0.93,0.005928632082002228
+Common wheat,nearest,suggested,0.94,0.005015513887732248
+Common wheat,nearest,suggested,0.95,0.004078580043239466
+Common wheat,nearest,suggested,0.96,0.0032652493820023443
+Common wheat,nearest,suggested,0.97,0.0023686785547455402
+Common wheat,nearest,suggested,0.98,0.0015741128160348117
+Common wheat,nearest,suggested,0.99,0.0007797018434468894
+Common wheat,nearest,suggested,1.0,0.0
+Common wheat,nearest,random,0.0,0.9951959430948966
+Common wheat,nearest,random,0.01,0.9440782456237462
+Common wheat,nearest,random,0.02,0.9083172152257769
+Common wheat,nearest,random,0.03,0.870154691729695
+Common wheat,nearest,random,0.04,0.8326242568884852
+Common wheat,nearest,random,0.05,0.7961463427864511
+Common wheat,nearest,random,0.06,0.7603222563919252
+Common wheat,nearest,random,0.07,0.7254517568868462
+Common wheat,nearest,random,0.08,0.6919087848797479
+Common wheat,nearest,random,0.09,0.6613140611140156
+Common wheat,nearest,random,0.1,0.6334137228091437
+Common wheat,nearest,random,0.11,0.607701492409444
+Common wheat,nearest,random,0.12,0.5829399702317686
+Common wheat,nearest,random,0.13,0.5577953718206801
+Common wheat,nearest,random,0.14,0.5347190612966534
+Common wheat,nearest,random,0.15,0.5124290166550576
+Common wheat,nearest,random,0.16,0.4905052021557686
+Common wheat,nearest,random,0.17,0.47031196383090523
+Common wheat,nearest,random,0.18,0.45095338517563976
+Common wheat,nearest,random,0.19,0.4323159064801395
+Common wheat,nearest,random,0.2,0.41382021834958704
+Common wheat,nearest,random,0.21,0.3947730277542313
+Common wheat,nearest,random,0.22,0.3766135772381171
+Common wheat,nearest,random,0.23,0.3602603502260525
+Common wheat,nearest,random,0.24,0.3449396443606477
+Common wheat,nearest,random,0.25,0.3293119939962035
+Common wheat,nearest,random,0.26,0.3146991319719816
+Common wheat,nearest,random,0.27,0.30140997295721184
+Common wheat,nearest,random,0.28,0.2884681576173881
+Common wheat,nearest,random,0.29,0.27590675827965405
+Common wheat,nearest,random,0.3,0.264528922879699
+Common wheat,nearest,random,0.31,0.2530310303982384
+Common wheat,nearest,random,0.32,0.24176557642505692
+Common wheat,nearest,random,0.33,0.23193226829979197
+Common wheat,nearest,random,0.34,0.22270804897475027
+Common wheat,nearest,random,0.35,0.21340674301246798
+Common wheat,nearest,random,0.36,0.2043115320687683
+Common wheat,nearest,random,0.37,0.19525341163186682
+Common wheat,nearest,random,0.38,0.1870832574585085
+Common wheat,nearest,random,0.39,0.1790107302538586
+Common wheat,nearest,random,0.4,0.17171817195270056
+Common wheat,nearest,random,0.41,0.16439155459161492
+Common wheat,nearest,random,0.42,0.1576087400543692
+Common wheat,nearest,random,0.43,0.15059994391730858
+Common wheat,nearest,random,0.44,0.14333483903696098
+Common wheat,nearest,random,0.45,0.1370690896608801
+Common wheat,nearest,random,0.46,0.1314492754373714
+Common wheat,nearest,random,0.47,0.1258780221140312
+Common wheat,nearest,random,0.48,0.1205184381011698
+Common wheat,nearest,random,0.49,0.11557536503240862
+Common wheat,nearest,random,0.5,0.11028883234152265
+Common wheat,nearest,random,0.51,0.10596957754500258
+Common wheat,nearest,random,0.52,0.10137331402659344
+Common wheat,nearest,random,0.53,0.09692580474145107
+Common wheat,nearest,random,0.54,0.09299508378327581
+Common wheat,nearest,random,0.55,0.08910217953179767
+Common wheat,nearest,random,0.56,0.0849875468848047
+Common wheat,nearest,random,0.57,0.08117034476161
+Common wheat,nearest,random,0.58,0.07769642778623254
+Common wheat,nearest,random,0.59,0.07434975129321175
+Common wheat,nearest,random,0.6,0.07109277108078532
+Common wheat,nearest,random,0.61,0.06782532739020164
+Common wheat,nearest,random,0.62,0.06487885051438647
+Common wheat,nearest,random,0.63,0.06188051504405545
+Common wheat,nearest,random,0.64,0.05908022174697947
+Common wheat,nearest,random,0.65,0.05620960000142039
+Common wheat,nearest,random,0.66,0.05342805555633956
+Common wheat,nearest,random,0.67,0.0506563652368609
+Common wheat,nearest,random,0.68,0.048298644694899306
+Common wheat,nearest,random,0.69,0.04615434917962513
+Common wheat,nearest,random,0.7,0.043796982962509
+Common wheat,nearest,random,0.71,0.04174719574294272
+Common wheat,nearest,random,0.72,0.0394323265849306
+Common wheat,nearest,random,0.73,0.037382157499784574
+Common wheat,nearest,random,0.74,0.035415735526845196
+Common wheat,nearest,random,0.75,0.03341376511962002
+Common wheat,nearest,random,0.76,0.03159591707381382
+Common wheat,nearest,random,0.77,0.029894115422817058
+Common wheat,nearest,random,0.78,0.027956540130047447
+Common wheat,nearest,random,0.79,0.02629914928021282
+Common wheat,nearest,random,0.8,0.024604012129093356
+Common wheat,nearest,random,0.81,0.0229794705212768
+Common wheat,nearest,random,0.82,0.021412851281173872
+Common wheat,nearest,random,0.83,0.019799655826807094
+Common wheat,nearest,random,0.84,0.01837794058001785
+Common wheat,nearest,random,0.85,0.01685187841728919
+Common wheat,nearest,random,0.86,0.015425568646946552
+Common wheat,nearest,random,0.87,0.014141594511067113
+Common wheat,nearest,random,0.88,0.012901829809386145
+Common wheat,nearest,random,0.89,0.011718830999183583
+Common wheat,nearest,random,0.9,0.01059381920371194
+Common wheat,nearest,random,0.91,0.009472692132162064
+Common wheat,nearest,random,0.92,0.008349018894898252
+Common wheat,nearest,random,0.93,0.007165215465978925
+Common wheat,nearest,random,0.94,0.006114765241617581
+Common wheat,nearest,random,0.95,0.0050809782922515145
+Common wheat,nearest,random,0.96,0.003924813472977129
+Common wheat,nearest,random,0.97,0.002946552582898332
+Common wheat,nearest,random,0.98,0.00200323538493552
+Common wheat,nearest,random,0.99,0.0009479706625028506
+Common wheat,nearest,random,1.0,0.0
+Common wheat,prototype,suggested_balanced,0.0,0.9725032849535227
+Common wheat,prototype,suggested_balanced,0.01,0.6012910932831381
+Common wheat,prototype,suggested_balanced,0.02,0.4982354572249511
+Common wheat,prototype,suggested_balanced,0.03,0.43129228493964644
+Common wheat,prototype,suggested_balanced,0.04,0.39167363057529825
+Common wheat,prototype,suggested_balanced,0.05,0.3603734909661436
+Common wheat,prototype,suggested_balanced,0.06,0.3364650606129064
+Common wheat,prototype,suggested_balanced,0.07,0.3158605722659498
+Common wheat,prototype,suggested_balanced,0.08,0.29894013007725306
+Common wheat,prototype,suggested_balanced,0.09,0.2839490451745169
+Common wheat,prototype,suggested_balanced,0.1,0.27106999064396786
+Common wheat,prototype,suggested_balanced,0.11,0.2596323386520938
+Common wheat,prototype,suggested_balanced,0.12,0.24908806314371928
+Common wheat,prototype,suggested_balanced,0.13,0.24005607260325934
+Common wheat,prototype,suggested_balanced,0.14,0.2317187112165573
+Common wheat,prototype,suggested_balanced,0.15,0.22342894829401103
+Common wheat,prototype,suggested_balanced,0.16,0.21522868538673712
+Common wheat,prototype,suggested_balanced,0.17,0.20852011956332678
+Common wheat,prototype,suggested_balanced,0.18,0.20243147814147755
+Common wheat,prototype,suggested_balanced,0.19,0.19635729385485456
+Common wheat,prototype,suggested_balanced,0.2,0.19013164217784662
+Common wheat,prototype,suggested_balanced,0.21,0.18421111143525903
+Common wheat,prototype,suggested_balanced,0.22,0.17902091452795132
+Common wheat,prototype,suggested_balanced,0.23,0.17404407089576013
+Common wheat,prototype,suggested_balanced,0.24,0.16914129138639766
+Common wheat,prototype,suggested_balanced,0.25,0.1647278055365142
+Common wheat,prototype,suggested_balanced,0.26,0.16039145535670518
+Common wheat,prototype,suggested_balanced,0.27,0.15591653951837858
+Common wheat,prototype,suggested_balanced,0.28,0.15198654701050174
+Common wheat,prototype,suggested_balanced,0.29,0.14799718780195203
+Common wheat,prototype,suggested_balanced,0.3,0.14417564542388428
+Common wheat,prototype,suggested_balanced,0.31,0.1405518911101339
+Common wheat,prototype,suggested_balanced,0.32,0.13673262974208433
+Common wheat,prototype,suggested_balanced,0.33,0.13312410452493573
+Common wheat,prototype,suggested_balanced,0.34,0.1294196791037816
+Common wheat,prototype,suggested_balanced,0.35,0.12598910245233452
+Common wheat,prototype,suggested_balanced,0.36,0.12253087614593317
+Common wheat,prototype,suggested_balanced,0.37,0.11920750971785399
+Common wheat,prototype,suggested_balanced,0.38,0.11619334819282057
+Common wheat,prototype,suggested_balanced,0.39,0.11329993334788055
+Common wheat,prototype,suggested_balanced,0.4,0.11055202281336463
+Common wheat,prototype,suggested_balanced,0.41,0.1076496746548103
+Common wheat,prototype,suggested_balanced,0.42,0.10471741944004731
+Common wheat,prototype,suggested_balanced,0.43,0.10181043418107705
+Common wheat,prototype,suggested_balanced,0.44,0.09909377828131138
+Common wheat,prototype,suggested_balanced,0.45,0.09609861078569615
+Common wheat,prototype,suggested_balanced,0.46,0.09380580168120456
+Common wheat,prototype,suggested_balanced,0.47,0.09107105767135526
+Common wheat,prototype,suggested_balanced,0.48,0.08877842585976303
+Common wheat,prototype,suggested_balanced,0.49,0.08632791461197342
+Common wheat,prototype,suggested_balanced,0.5,0.08397213288120398
+Common wheat,prototype,suggested_balanced,0.51,0.0814507396950912
+Common wheat,prototype,suggested_balanced,0.52,0.07905307628287239
+Common wheat,prototype,suggested_balanced,0.53,0.07676911353780891
+Common wheat,prototype,suggested_balanced,0.54,0.07441827121976563
+Common wheat,prototype,suggested_balanced,0.55,0.07215451498736314
+Common wheat,prototype,suggested_balanced,0.56,0.07004623448253121
+Common wheat,prototype,suggested_balanced,0.57,0.0680148652676611
+Common wheat,prototype,suggested_balanced,0.58,0.06591369978386108
+Common wheat,prototype,suggested_balanced,0.59,0.06369404258022926
+Common wheat,prototype,suggested_balanced,0.6,0.061472630413797726
+Common wheat,prototype,suggested_balanced,0.61,0.05946717748956121
+Common wheat,prototype,suggested_balanced,0.62,0.05748771536659859
+Common wheat,prototype,suggested_balanced,0.63,0.055349288938537744
+Common wheat,prototype,suggested_balanced,0.64,0.05324306443871685
+Common wheat,prototype,suggested_balanced,0.65,0.05131607279629691
+Common wheat,prototype,suggested_balanced,0.66,0.04944054925751162
+Common wheat,prototype,suggested_balanced,0.67,0.04759649774000774
+Common wheat,prototype,suggested_balanced,0.68,0.0457019335608605
+Common wheat,prototype,suggested_balanced,0.69,0.04391175549727299
+Common wheat,prototype,suggested_balanced,0.7,0.042138729918235196
+Common wheat,prototype,suggested_balanced,0.71,0.040262146865546966
+Common wheat,prototype,suggested_balanced,0.72,0.03855429213921857
+Common wheat,prototype,suggested_balanced,0.73,0.03680486819430351
+Common wheat,prototype,suggested_balanced,0.74,0.03508447506112289
+Common wheat,prototype,suggested_balanced,0.75,0.03345123530756067
+Common wheat,prototype,suggested_balanced,0.76,0.03197940369799335
+Common wheat,prototype,suggested_balanced,0.77,0.030217370298922575
+Common wheat,prototype,suggested_balanced,0.78,0.028715334041122698
+Common wheat,prototype,suggested_balanced,0.79,0.027189244737645057
+Common wheat,prototype,suggested_balanced,0.8,0.025639339633425018
+Common wheat,prototype,suggested_balanced,0.81,0.02420291426790644
+Common wheat,prototype,suggested_balanced,0.82,0.022734833938461763
+Common wheat,prototype,suggested_balanced,0.83,0.0213526190970188
+Common wheat,prototype,suggested_balanced,0.84,0.019839519180596787
+Common wheat,prototype,suggested_balanced,0.85,0.01859212697637347
+Common wheat,prototype,suggested_balanced,0.86,0.017044840984200116
+Common wheat,prototype,suggested_balanced,0.87,0.015588447896190627
+Common wheat,prototype,suggested_balanced,0.88,0.014236647771053379
+Common wheat,prototype,suggested_balanced,0.89,0.012987010554995737
+Common wheat,prototype,suggested_balanced,0.9,0.01166181067012817
+Common wheat,prototype,suggested_balanced,0.91,0.010403322567941187
+Common wheat,prototype,suggested_balanced,0.92,0.009128441046050706
+Common wheat,prototype,suggested_balanced,0.93,0.007848414535938097
+Common wheat,prototype,suggested_balanced,0.94,0.006757559873662
+Common wheat,prototype,suggested_balanced,0.95,0.005519342292840901
+Common wheat,prototype,suggested_balanced,0.96,0.004398340400793788
+Common wheat,prototype,suggested_balanced,0.97,0.0033061386861978903
+Common wheat,prototype,suggested_balanced,0.98,0.0022418250726498057
+Common wheat,prototype,suggested_balanced,0.99,0.00130729044184974
+Common wheat,prototype,suggested_balanced,1.0,0.0
+Common wheat,prototype,hybrid,0.0,0.998599239673877
+Common wheat,prototype,hybrid,0.01,0.8152351961095612
+Common wheat,prototype,hybrid,0.02,0.7134109771725957
+Common wheat,prototype,hybrid,0.03,0.6232262601551997
+Common wheat,prototype,hybrid,0.04,0.5604347110079713
+Common wheat,prototype,hybrid,0.05,0.5116631845941169
+Common wheat,prototype,hybrid,0.06,0.47093292659766417
+Common wheat,prototype,hybrid,0.07,0.4380101748684237
+Common wheat,prototype,hybrid,0.08,0.4094720831249179
+Common wheat,prototype,hybrid,0.09,0.38535286837636173
+Common wheat,prototype,hybrid,0.1,0.3657132193000482
+Common wheat,prototype,hybrid,0.11,0.34786511266764275
+Common wheat,prototype,hybrid,0.12,0.33212535961653245
+Common wheat,prototype,hybrid,0.13,0.31838874897211145
+Common wheat,prototype,hybrid,0.14,0.305474821207232
+Common wheat,prototype,hybrid,0.15,0.2918461872913273
+Common wheat,prototype,hybrid,0.16,0.2803847036500152
+Common wheat,prototype,hybrid,0.17,0.269983064910573
+Common wheat,prototype,hybrid,0.18,0.2608915430415766
+Common wheat,prototype,hybrid,0.19,0.2517683057224749
+Common wheat,prototype,hybrid,0.2,0.24302415209773798
+Common wheat,prototype,hybrid,0.21,0.23556386032484034
+Common wheat,prototype,hybrid,0.22,0.22799370309339728
+Common wheat,prototype,hybrid,0.23,0.22104006926496933
+Common wheat,prototype,hybrid,0.24,0.21405755420075434
+Common wheat,prototype,hybrid,0.25,0.2070261780907815
+Common wheat,prototype,hybrid,0.26,0.20062052153848375
+Common wheat,prototype,hybrid,0.27,0.19418069131239268
+Common wheat,prototype,hybrid,0.28,0.18881032174268086
+Common wheat,prototype,hybrid,0.29,0.18308315850968526
+Common wheat,prototype,hybrid,0.3,0.17790591253707078
+Common wheat,prototype,hybrid,0.31,0.17257000355234087
+Common wheat,prototype,hybrid,0.32,0.1676459080557312
+Common wheat,prototype,hybrid,0.33,0.16273211120705977
+Common wheat,prototype,hybrid,0.34,0.15791018032262705
+Common wheat,prototype,hybrid,0.35,0.1532704340190888
+Common wheat,prototype,hybrid,0.36,0.1486773585591401
+Common wheat,prototype,hybrid,0.37,0.14419509637030037
+Common wheat,prototype,hybrid,0.38,0.14006384240097103
+Common wheat,prototype,hybrid,0.39,0.13630688488831166
+Common wheat,prototype,hybrid,0.4,0.13225878005896063
+Common wheat,prototype,hybrid,0.41,0.128710858272981
+Common wheat,prototype,hybrid,0.42,0.12487064704378448
+Common wheat,prototype,hybrid,0.43,0.12144793717354863
+Common wheat,prototype,hybrid,0.44,0.11814630939831428
+Common wheat,prototype,hybrid,0.45,0.11433639503390503
+Common wheat,prototype,hybrid,0.46,0.11100835439081003
+Common wheat,prototype,hybrid,0.47,0.10793371311398314
+Common wheat,prototype,hybrid,0.48,0.10471010812920512
+Common wheat,prototype,hybrid,0.49,0.1016097987920422
+Common wheat,prototype,hybrid,0.5,0.09860741799447237
+Common wheat,prototype,hybrid,0.51,0.09586220302242365
+Common wheat,prototype,hybrid,0.52,0.09299946604712095
+Common wheat,prototype,hybrid,0.53,0.09015699476420258
+Common wheat,prototype,hybrid,0.54,0.08729149706008155
+Common wheat,prototype,hybrid,0.55,0.08438589546828967
+Common wheat,prototype,hybrid,0.56,0.08131511732634533
+Common wheat,prototype,hybrid,0.57,0.07878015338145794
+Common wheat,prototype,hybrid,0.58,0.07598786584199957
+Common wheat,prototype,hybrid,0.59,0.07359198920719257
+Common wheat,prototype,hybrid,0.6,0.0709473814260062
+Common wheat,prototype,hybrid,0.61,0.06838099840150624
+Common wheat,prototype,hybrid,0.62,0.0658914985755451
+Common wheat,prototype,hybrid,0.63,0.06376928149133598
+Common wheat,prototype,hybrid,0.64,0.06156221893111602
+Common wheat,prototype,hybrid,0.65,0.05946762815472395
+Common wheat,prototype,hybrid,0.66,0.05733876146428141
+Common wheat,prototype,hybrid,0.67,0.05513517403038537
+Common wheat,prototype,hybrid,0.68,0.05298432411631275
+Common wheat,prototype,hybrid,0.69,0.05084092837359408
+Common wheat,prototype,hybrid,0.7,0.048909912736652794
+Common wheat,prototype,hybrid,0.71,0.04702204081806716
+Common wheat,prototype,hybrid,0.72,0.04508987626075653
+Common wheat,prototype,hybrid,0.73,0.04310624500737603
+Common wheat,prototype,hybrid,0.74,0.041165505026826144
+Common wheat,prototype,hybrid,0.75,0.03926614498222614
+Common wheat,prototype,hybrid,0.76,0.0374084982552636
+Common wheat,prototype,hybrid,0.77,0.03538456805748147
+Common wheat,prototype,hybrid,0.78,0.033658069245741884
+Common wheat,prototype,hybrid,0.79,0.0318646894798843
+Common wheat,prototype,hybrid,0.8,0.029988133647185777
+Common wheat,prototype,hybrid,0.81,0.02830218578777499
+Common wheat,prototype,hybrid,0.82,0.026612365778826197
+Common wheat,prototype,hybrid,0.83,0.0246879330016333
+Common wheat,prototype,hybrid,0.84,0.022821513622105383
+Common wheat,prototype,hybrid,0.85,0.021137802164610697
+Common wheat,prototype,hybrid,0.86,0.019630655206107184
+Common wheat,prototype,hybrid,0.87,0.018188065016697674
+Common wheat,prototype,hybrid,0.88,0.016565980706596983
+Common wheat,prototype,hybrid,0.89,0.015159865684460372
+Common wheat,prototype,hybrid,0.9,0.013640230701784328
+Common wheat,prototype,hybrid,0.91,0.012121426884567632
+Common wheat,prototype,hybrid,0.92,0.010661765779420906
+Common wheat,prototype,hybrid,0.93,0.009277744675233457
+Common wheat,prototype,hybrid,0.94,0.007975662698281538
+Common wheat,prototype,hybrid,0.95,0.006440181505871778
+Common wheat,prototype,hybrid,0.96,0.00503718635395578
+Common wheat,prototype,hybrid,0.97,0.003823412055191544
+Common wheat,prototype,hybrid,0.98,0.0026637512468214997
+Common wheat,prototype,hybrid,0.99,0.001405995002918048
+Common wheat,prototype,hybrid,1.0,0.0
+Common wheat,prototype,random_balanced,0.0,0.9979172831643397
+Common wheat,prototype,random_balanced,0.01,0.825315434243031
+Common wheat,prototype,random_balanced,0.02,0.7163902710300758
+Common wheat,prototype,random_balanced,0.03,0.6455872833953267
+Common wheat,prototype,random_balanced,0.04,0.5917187045196886
+Common wheat,prototype,random_balanced,0.05,0.5442742809819081
+Common wheat,prototype,random_balanced,0.06,0.5065335715770116
+Common wheat,prototype,random_balanced,0.07,0.47351458300136506
+Common wheat,prototype,random_balanced,0.08,0.44596452231100603
+Common wheat,prototype,random_balanced,0.09,0.4217877673598591
+Common wheat,prototype,random_balanced,0.1,0.3985463206365414
+Common wheat,prototype,random_balanced,0.11,0.3773788887510413
+Common wheat,prototype,random_balanced,0.12,0.3592049987549766
+Common wheat,prototype,random_balanced,0.13,0.34179210034743945
+Common wheat,prototype,random_balanced,0.14,0.3264094395775349
+Common wheat,prototype,random_balanced,0.15,0.31162188108323774
+Common wheat,prototype,random_balanced,0.16,0.2991710509660219
+Common wheat,prototype,random_balanced,0.17,0.28693817321072856
+Common wheat,prototype,random_balanced,0.18,0.27650738979651657
+Common wheat,prototype,random_balanced,0.19,0.26694546816020065
+Common wheat,prototype,random_balanced,0.2,0.25712154306951085
+Common wheat,prototype,random_balanced,0.21,0.24837389478988725
+Common wheat,prototype,random_balanced,0.22,0.2393997890996934
+Common wheat,prototype,random_balanced,0.23,0.23082133141686767
+Common wheat,prototype,random_balanced,0.24,0.223331539145753
+Common wheat,prototype,random_balanced,0.25,0.21601573884691938
+Common wheat,prototype,random_balanced,0.26,0.20930802495515466
+Common wheat,prototype,random_balanced,0.27,0.20247233090431205
+Common wheat,prototype,random_balanced,0.28,0.19567634452825478
+Common wheat,prototype,random_balanced,0.29,0.1892979170140413
+Common wheat,prototype,random_balanced,0.3,0.18333994925920535
+Common wheat,prototype,random_balanced,0.31,0.17713114128469198
+Common wheat,prototype,random_balanced,0.32,0.17183530828269922
+Common wheat,prototype,random_balanced,0.33,0.16671581078336872
+Common wheat,prototype,random_balanced,0.34,0.16185098813250953
+Common wheat,prototype,random_balanced,0.35,0.15696795507157346
+Common wheat,prototype,random_balanced,0.36,0.15194450822956995
+Common wheat,prototype,random_balanced,0.37,0.14717671048842673
+Common wheat,prototype,random_balanced,0.38,0.1425229370020067
+Common wheat,prototype,random_balanced,0.39,0.138568410327502
+Common wheat,prototype,random_balanced,0.4,0.13417570032032344
+Common wheat,prototype,random_balanced,0.41,0.1302346548376252
+Common wheat,prototype,random_balanced,0.42,0.12623030549727987
+Common wheat,prototype,random_balanced,0.43,0.12218774364555918
+Common wheat,prototype,random_balanced,0.44,0.11837114624659216
+Common wheat,prototype,random_balanced,0.45,0.1144600870335456
+Common wheat,prototype,random_balanced,0.46,0.11106001500780271
+Common wheat,prototype,random_balanced,0.47,0.10768566197204277
+Common wheat,prototype,random_balanced,0.48,0.10416362203559792
+Common wheat,prototype,random_balanced,0.49,0.10050794692172549
+Common wheat,prototype,random_balanced,0.5,0.09711595288744312
+Common wheat,prototype,random_balanced,0.51,0.09427235033263459
+Common wheat,prototype,random_balanced,0.52,0.09110595368402374
+Common wheat,prototype,random_balanced,0.53,0.08789059540145694
+Common wheat,prototype,random_balanced,0.54,0.08517457520584037
+Common wheat,prototype,random_balanced,0.55,0.08229915905969021
+Common wheat,prototype,random_balanced,0.56,0.07941405245428712
+Common wheat,prototype,random_balanced,0.57,0.07667752101642811
+Common wheat,prototype,random_balanced,0.58,0.07414050782816006
+Common wheat,prototype,random_balanced,0.59,0.07126825991429275
+Common wheat,prototype,random_balanced,0.6,0.06862758455885631
+Common wheat,prototype,random_balanced,0.61,0.06619275457076756
+Common wheat,prototype,random_balanced,0.62,0.06372364261267127
+Common wheat,prototype,random_balanced,0.63,0.06137833930788017
+Common wheat,prototype,random_balanced,0.64,0.05900778277546803
+Common wheat,prototype,random_balanced,0.65,0.056508828833776836
+Common wheat,prototype,random_balanced,0.66,0.054482431560710975
+Common wheat,prototype,random_balanced,0.67,0.05245492254547812
+Common wheat,prototype,random_balanced,0.68,0.05000769550710871
+Common wheat,prototype,random_balanced,0.69,0.047855463804803766
+Common wheat,prototype,random_balanced,0.7,0.045845796329759714
+Common wheat,prototype,random_balanced,0.71,0.04381580793714546
+Common wheat,prototype,random_balanced,0.72,0.041764347559320236
+Common wheat,prototype,random_balanced,0.73,0.04007209247106591
+Common wheat,prototype,random_balanced,0.74,0.038091227991695065
+Common wheat,prototype,random_balanced,0.75,0.03601493273815681
+Common wheat,prototype,random_balanced,0.76,0.03433298983843436
+Common wheat,prototype,random_balanced,0.77,0.03264079773579387
+Common wheat,prototype,random_balanced,0.78,0.030834052508281973
+Common wheat,prototype,random_balanced,0.79,0.029154505203790815
+Common wheat,prototype,random_balanced,0.8,0.027446033530282854
+Common wheat,prototype,random_balanced,0.81,0.025632585166666666
+Common wheat,prototype,random_balanced,0.82,0.024024506531166723
+Common wheat,prototype,random_balanced,0.83,0.022385020675865897
+Common wheat,prototype,random_balanced,0.84,0.020723122420777007
+Common wheat,prototype,random_balanced,0.85,0.019174586777947367
+Common wheat,prototype,random_balanced,0.86,0.01753153375076577
+Common wheat,prototype,random_balanced,0.87,0.016023060130290978
+Common wheat,prototype,random_balanced,0.88,0.014713790380558867
+Common wheat,prototype,random_balanced,0.89,0.013397036980513088
+Common wheat,prototype,random_balanced,0.9,0.012148281540176331
+Common wheat,prototype,random_balanced,0.91,0.010654824433383392
+Common wheat,prototype,random_balanced,0.92,0.00942129057863128
+Common wheat,prototype,random_balanced,0.93,0.00786260071475442
+Common wheat,prototype,random_balanced,0.94,0.006641607100827618
+Common wheat,prototype,random_balanced,0.95,0.005393109610822622
+Common wheat,prototype,random_balanced,0.96,0.004216527439250828
+Common wheat,prototype,random_balanced,0.97,0.0029604400809148945
+Common wheat,prototype,random_balanced,0.98,0.0019468231821995197
+Common wheat,prototype,random_balanced,0.99,0.0009284715991895176
+Common wheat,prototype,random_balanced,1.0,0.0
+Common wheat,prototype,suggested,0.0,0.9990603222628408
+Common wheat,prototype,suggested,0.01,0.9313695308460173
+Common wheat,prototype,suggested,0.02,0.8525506890494448
+Common wheat,prototype,suggested,0.03,0.7828376908010743
+Common wheat,prototype,suggested,0.04,0.7329643178028897
+Common wheat,prototype,suggested,0.05,0.6869569471706447
+Common wheat,prototype,suggested,0.06,0.6459698750981145
+Common wheat,prototype,suggested,0.07,0.6104747353520323
+Common wheat,prototype,suggested,0.08,0.5772727997366103
+Common wheat,prototype,suggested,0.09,0.5465935038268384
+Common wheat,prototype,suggested,0.1,0.519806807403024
+Common wheat,prototype,suggested,0.11,0.49587516311809543
+Common wheat,prototype,suggested,0.12,0.4732018439615544
+Common wheat,prototype,suggested,0.13,0.4494917885721659
+Common wheat,prototype,suggested,0.14,0.42767480186113915
+Common wheat,prototype,suggested,0.15,0.4084041278780446
+Common wheat,prototype,suggested,0.16,0.39013652685346945
+Common wheat,prototype,suggested,0.17,0.3709201224044232
+Common wheat,prototype,suggested,0.18,0.35322095378606044
+Common wheat,prototype,suggested,0.19,0.3365313275103068
+Common wheat,prototype,suggested,0.2,0.32057268640748915
+Common wheat,prototype,suggested,0.21,0.3056976509516432
+Common wheat,prototype,suggested,0.22,0.29201271764720427
+Common wheat,prototype,suggested,0.23,0.2789296561510529
+Common wheat,prototype,suggested,0.24,0.26594130817665884
+Common wheat,prototype,suggested,0.25,0.2544767361021465
+Common wheat,prototype,suggested,0.26,0.24212269424396027
+Common wheat,prototype,suggested,0.27,0.23190359992948195
+Common wheat,prototype,suggested,0.28,0.22139441220645106
+Common wheat,prototype,suggested,0.29,0.2130533478884566
+Common wheat,prototype,suggested,0.3,0.20327735368231337
+Common wheat,prototype,suggested,0.31,0.19471547622549412
+Common wheat,prototype,suggested,0.32,0.18587041760625672
+Common wheat,prototype,suggested,0.33,0.1778334405865616
+Common wheat,prototype,suggested,0.34,0.17015473615909937
+Common wheat,prototype,suggested,0.35,0.1633914768465614
+Common wheat,prototype,suggested,0.36,0.15641178412736007
+Common wheat,prototype,suggested,0.37,0.1496087543269402
+Common wheat,prototype,suggested,0.38,0.14377375725684305
+Common wheat,prototype,suggested,0.39,0.13835242836298367
+Common wheat,prototype,suggested,0.4,0.13304529619709538
+Common wheat,prototype,suggested,0.41,0.12747982038605377
+Common wheat,prototype,suggested,0.42,0.12277997518255046
+Common wheat,prototype,suggested,0.43,0.1175203307926328
+Common wheat,prototype,suggested,0.44,0.11337781608565067
+Common wheat,prototype,suggested,0.45,0.10864754615252348
+Common wheat,prototype,suggested,0.46,0.10449645850215394
+Common wheat,prototype,suggested,0.47,0.10023912592766893
+Common wheat,prototype,suggested,0.48,0.09641335712429877
+Common wheat,prototype,suggested,0.49,0.09253626363811807
+Common wheat,prototype,suggested,0.5,0.08844308137145884
+Common wheat,prototype,suggested,0.51,0.0848367591281235
+Common wheat,prototype,suggested,0.52,0.0811649623868913
+Common wheat,prototype,suggested,0.53,0.07810113517909056
+Common wheat,prototype,suggested,0.54,0.07512437059376464
+Common wheat,prototype,suggested,0.55,0.07204677871699894
+Common wheat,prototype,suggested,0.56,0.0691434590399701
+Common wheat,prototype,suggested,0.57,0.06647346879142957
+Common wheat,prototype,suggested,0.58,0.06393805574210043
+Common wheat,prototype,suggested,0.59,0.06135998647801544
+Common wheat,prototype,suggested,0.6,0.059002416693222925
+Common wheat,prototype,suggested,0.61,0.05647194132090061
+Common wheat,prototype,suggested,0.62,0.05404280787054905
+Common wheat,prototype,suggested,0.63,0.051743338094347835
+Common wheat,prototype,suggested,0.64,0.04969719013685925
+Common wheat,prototype,suggested,0.65,0.04777617735791728
+Common wheat,prototype,suggested,0.66,0.04574043596653232
+Common wheat,prototype,suggested,0.67,0.0438561173171339
+Common wheat,prototype,suggested,0.68,0.04201152371983446
+Common wheat,prototype,suggested,0.69,0.03999150954091513
+Common wheat,prototype,suggested,0.7,0.03805006029210656
+Common wheat,prototype,suggested,0.71,0.03617827539374663
+Common wheat,prototype,suggested,0.72,0.03443767388786567
+Common wheat,prototype,suggested,0.73,0.03298600973654153
+Common wheat,prototype,suggested,0.74,0.03154043063940837
+Common wheat,prototype,suggested,0.75,0.030039455478871102
+Common wheat,prototype,suggested,0.76,0.02838479848505049
+Common wheat,prototype,suggested,0.77,0.02684840946065481
+Common wheat,prototype,suggested,0.78,0.025413058993013382
+Common wheat,prototype,suggested,0.79,0.023798923028812237
+Common wheat,prototype,suggested,0.8,0.022352238720915185
+Common wheat,prototype,suggested,0.81,0.020898992600149824
+Common wheat,prototype,suggested,0.82,0.01953212650137981
+Common wheat,prototype,suggested,0.83,0.01811821085039711
+Common wheat,prototype,suggested,0.84,0.016767391338728954
+Common wheat,prototype,suggested,0.85,0.01550474233001653
+Common wheat,prototype,suggested,0.86,0.014445156282675065
+Common wheat,prototype,suggested,0.87,0.013296029139214016
+Common wheat,prototype,suggested,0.88,0.012162323133858677
+Common wheat,prototype,suggested,0.89,0.01093502400447477
+Common wheat,prototype,suggested,0.9,0.009817612021819744
+Common wheat,prototype,suggested,0.91,0.008547474846510972
+Common wheat,prototype,suggested,0.92,0.007598861386351241
+Common wheat,prototype,suggested,0.93,0.006461134609263897
+Common wheat,prototype,suggested,0.94,0.005511595092025368
+Common wheat,prototype,suggested,0.95,0.004421990395176767
+Common wheat,prototype,suggested,0.96,0.003397884997874079
+Common wheat,prototype,suggested,0.97,0.0023637520909886023
+Common wheat,prototype,suggested,0.98,0.001461753766902163
+Common wheat,prototype,suggested,0.99,0.0006250710965998163
+Common wheat,prototype,suggested,1.0,0.0
+Common wheat,prototype,random,0.0,0.999875264134609
+Common wheat,prototype,random,0.01,0.9284230032702406
+Common wheat,prototype,random,0.02,0.876444748958669
+Common wheat,prototype,random,0.03,0.8273224280690348
+Common wheat,prototype,random,0.04,0.7809681012126901
+Common wheat,prototype,random,0.05,0.7371192429413744
+Common wheat,prototype,random,0.06,0.6981530790843399
+Common wheat,prototype,random,0.07,0.6600777782393901
+Common wheat,prototype,random,0.08,0.6271538662270193
+Common wheat,prototype,random,0.09,0.5973214395897453
+Common wheat,prototype,random,0.1,0.566795206785588
+Common wheat,prototype,random,0.11,0.5359808004993758
+Common wheat,prototype,random,0.12,0.5104860369231495
+Common wheat,prototype,random,0.13,0.48672916935050725
+Common wheat,prototype,random,0.14,0.4638461438666386
+Common wheat,prototype,random,0.15,0.4434899074596762
+Common wheat,prototype,random,0.16,0.42429436184332636
+Common wheat,prototype,random,0.17,0.40614748369367637
+Common wheat,prototype,random,0.18,0.38869512698765846
+Common wheat,prototype,random,0.19,0.37142028626362344
+Common wheat,prototype,random,0.2,0.35797352955653494
+Common wheat,prototype,random,0.21,0.3442419996542515
+Common wheat,prototype,random,0.22,0.331271113348655
+Common wheat,prototype,random,0.23,0.3185242983537919
+Common wheat,prototype,random,0.24,0.30535349526781064
+Common wheat,prototype,random,0.25,0.2940346732284185
+Common wheat,prototype,random,0.26,0.2844391669703997
+Common wheat,prototype,random,0.27,0.2750052501126721
+Common wheat,prototype,random,0.28,0.2648983278772472
+Common wheat,prototype,random,0.29,0.2550116423494694
+Common wheat,prototype,random,0.3,0.24663237333254784
+Common wheat,prototype,random,0.31,0.23788922957825054
+Common wheat,prototype,random,0.32,0.22973273257972926
+Common wheat,prototype,random,0.33,0.2214880953126379
+Common wheat,prototype,random,0.34,0.21351271776430208
+Common wheat,prototype,random,0.35,0.20531219975412196
+Common wheat,prototype,random,0.36,0.1979620392799306
+Common wheat,prototype,random,0.37,0.1913885184858416
+Common wheat,prototype,random,0.38,0.1840267961356774
+Common wheat,prototype,random,0.39,0.17773682888597986
+Common wheat,prototype,random,0.4,0.17186476739057163
+Common wheat,prototype,random,0.41,0.16575203162230556
+Common wheat,prototype,random,0.42,0.16074412685763262
+Common wheat,prototype,random,0.43,0.15551122554607832
+Common wheat,prototype,random,0.44,0.1502130296468337
+Common wheat,prototype,random,0.45,0.14486791271364186
+Common wheat,prototype,random,0.46,0.14016897001642242
+Common wheat,prototype,random,0.47,0.13535685937782305
+Common wheat,prototype,random,0.48,0.1309107894580832
+Common wheat,prototype,random,0.49,0.12694816643617124
+Common wheat,prototype,random,0.5,0.12266501588906153
+Common wheat,prototype,random,0.51,0.11898288018470216
+Common wheat,prototype,random,0.52,0.11502110927153675
+Common wheat,prototype,random,0.53,0.11104279081688628
+Common wheat,prototype,random,0.54,0.10688578876406418
+Common wheat,prototype,random,0.55,0.10328366485746276
+Common wheat,prototype,random,0.56,0.0997169401884388
+Common wheat,prototype,random,0.57,0.09675040448515804
+Common wheat,prototype,random,0.58,0.09368538255472025
+Common wheat,prototype,random,0.59,0.08999720065359296
+Common wheat,prototype,random,0.6,0.08697009137717826
+Common wheat,prototype,random,0.61,0.08367547101217965
+Common wheat,prototype,random,0.62,0.08056643115999473
+Common wheat,prototype,random,0.63,0.0777200213350544
+Common wheat,prototype,random,0.64,0.07487178723542731
+Common wheat,prototype,random,0.65,0.07205899941181138
+Common wheat,prototype,random,0.66,0.0692020741234004
+Common wheat,prototype,random,0.67,0.0665485669758965
+Common wheat,prototype,random,0.68,0.06391105998694813
+Common wheat,prototype,random,0.69,0.06122940705479252
+Common wheat,prototype,random,0.7,0.05843069434405257
+Common wheat,prototype,random,0.71,0.05617299209624438
+Common wheat,prototype,random,0.72,0.053636471746229764
+Common wheat,prototype,random,0.73,0.05108482153246707
+Common wheat,prototype,random,0.74,0.0486236710325767
+Common wheat,prototype,random,0.75,0.04652363593745146
+Common wheat,prototype,random,0.76,0.04431499347714707
+Common wheat,prototype,random,0.77,0.04199685534825992
+Common wheat,prototype,random,0.78,0.03963411025237107
+Common wheat,prototype,random,0.79,0.03726273928859625
+Common wheat,prototype,random,0.8,0.03523873039280023
+Common wheat,prototype,random,0.81,0.033097307440906554
+Common wheat,prototype,random,0.82,0.030976957369183378
+Common wheat,prototype,random,0.83,0.02897679087992919
+Common wheat,prototype,random,0.84,0.02686887454722109
+Common wheat,prototype,random,0.85,0.025065184678382924
+Common wheat,prototype,random,0.86,0.023019237212565824
+Common wheat,prototype,random,0.87,0.02103904138884105
+Common wheat,prototype,random,0.88,0.01902491457493949
+Common wheat,prototype,random,0.89,0.017351210636776693
+Common wheat,prototype,random,0.9,0.015434137947845983
+Common wheat,prototype,random,0.91,0.013574051304427459
+Common wheat,prototype,random,0.92,0.011930646938069667
+Common wheat,prototype,random,0.93,0.010277250677391492
+Common wheat,prototype,random,0.94,0.00853034991470858
+Common wheat,prototype,random,0.95,0.006933728876622802
+Common wheat,prototype,random,0.96,0.005619496603092133
+Common wheat,prototype,random,0.97,0.0041121105529658974
+Common wheat,prototype,random,0.98,0.002770908369800096
+Common wheat,prototype,random,0.99,0.0014672787602709736
+Common wheat,prototype,random,1.0,0.0
+Sugar beet,nearest,suggested_balanced,0.0,0.9953907047853273
+Sugar beet,nearest,suggested_balanced,0.01,0.6792052457418098
+Sugar beet,nearest,suggested_balanced,0.02,0.5783768647722849
+Sugar beet,nearest,suggested_balanced,0.03,0.524190981621647
+Sugar beet,nearest,suggested_balanced,0.04,0.48580802140610313
+Sugar beet,nearest,suggested_balanced,0.05,0.45594798374041334
+Sugar beet,nearest,suggested_balanced,0.06,0.4303060416452501
+Sugar beet,nearest,suggested_balanced,0.07,0.40875240983660854
+Sugar beet,nearest,suggested_balanced,0.08,0.38983651293980415
+Sugar beet,nearest,suggested_balanced,0.09,0.37288961207515936
+Sugar beet,nearest,suggested_balanced,0.1,0.35698868216658997
+Sugar beet,nearest,suggested_balanced,0.11,0.34313393899761346
+Sugar beet,nearest,suggested_balanced,0.12,0.32962486572913907
+Sugar beet,nearest,suggested_balanced,0.13,0.31704985672062963
+Sugar beet,nearest,suggested_balanced,0.14,0.3054248489838183
+Sugar beet,nearest,suggested_balanced,0.15,0.29430913486428456
+Sugar beet,nearest,suggested_balanced,0.16,0.28466453873917197
+Sugar beet,nearest,suggested_balanced,0.17,0.27477688675020007
+Sugar beet,nearest,suggested_balanced,0.18,0.26567782113762384
+Sugar beet,nearest,suggested_balanced,0.19,0.2572856078031872
+Sugar beet,nearest,suggested_balanced,0.2,0.24867566928786264
+Sugar beet,nearest,suggested_balanced,0.21,0.24104892067692596
+Sugar beet,nearest,suggested_balanced,0.22,0.2331509479063152
+Sugar beet,nearest,suggested_balanced,0.23,0.22567587037170567
+Sugar beet,nearest,suggested_balanced,0.24,0.21835018390203154
+Sugar beet,nearest,suggested_balanced,0.25,0.2114321811258144
+Sugar beet,nearest,suggested_balanced,0.26,0.20491743192574985
+Sugar beet,nearest,suggested_balanced,0.27,0.19885113296210233
+Sugar beet,nearest,suggested_balanced,0.28,0.1929660203632227
+Sugar beet,nearest,suggested_balanced,0.29,0.18733463500937575
+Sugar beet,nearest,suggested_balanced,0.3,0.18199638871479296
+Sugar beet,nearest,suggested_balanced,0.31,0.17674506210347873
+Sugar beet,nearest,suggested_balanced,0.32,0.17146202973345193
+Sugar beet,nearest,suggested_balanced,0.33,0.16618079585108442
+Sugar beet,nearest,suggested_balanced,0.34,0.16155634822766363
+Sugar beet,nearest,suggested_balanced,0.35,0.15713241212663653
+Sugar beet,nearest,suggested_balanced,0.36,0.1526949183420956
+Sugar beet,nearest,suggested_balanced,0.37,0.14809091012819442
+Sugar beet,nearest,suggested_balanced,0.38,0.14387269348659149
+Sugar beet,nearest,suggested_balanced,0.39,0.1397330205933508
+Sugar beet,nearest,suggested_balanced,0.4,0.13547944074964746
+Sugar beet,nearest,suggested_balanced,0.41,0.13159699451036744
+Sugar beet,nearest,suggested_balanced,0.42,0.1278476423660193
+Sugar beet,nearest,suggested_balanced,0.43,0.12399060140501061
+Sugar beet,nearest,suggested_balanced,0.44,0.12028394323848199
+Sugar beet,nearest,suggested_balanced,0.45,0.11674445946799339
+Sugar beet,nearest,suggested_balanced,0.46,0.11322824897017625
+Sugar beet,nearest,suggested_balanced,0.47,0.1097779712893725
+Sugar beet,nearest,suggested_balanced,0.48,0.10625928783948332
+Sugar beet,nearest,suggested_balanced,0.49,0.10273663575681435
+Sugar beet,nearest,suggested_balanced,0.5,0.09957916859081828
+Sugar beet,nearest,suggested_balanced,0.51,0.09644674144403564
+Sugar beet,nearest,suggested_balanced,0.52,0.09337837313547448
+Sugar beet,nearest,suggested_balanced,0.53,0.0903514656762694
+Sugar beet,nearest,suggested_balanced,0.54,0.08757208601486477
+Sugar beet,nearest,suggested_balanced,0.55,0.08483632851615541
+Sugar beet,nearest,suggested_balanced,0.56,0.08194858636906066
+Sugar beet,nearest,suggested_balanced,0.57,0.07917703209266247
+Sugar beet,nearest,suggested_balanced,0.58,0.07663039157725815
+Sugar beet,nearest,suggested_balanced,0.59,0.07368725662947839
+Sugar beet,nearest,suggested_balanced,0.6,0.07097509829404691
+Sugar beet,nearest,suggested_balanced,0.61,0.06847808260461667
+Sugar beet,nearest,suggested_balanced,0.62,0.06592112005805639
+Sugar beet,nearest,suggested_balanced,0.63,0.0634374519125408
+Sugar beet,nearest,suggested_balanced,0.64,0.061002477250684195
+Sugar beet,nearest,suggested_balanced,0.65,0.05868568729753654
+Sugar beet,nearest,suggested_balanced,0.66,0.056360741055554775
+Sugar beet,nearest,suggested_balanced,0.67,0.05398386143696299
+Sugar beet,nearest,suggested_balanced,0.68,0.051886089879109365
+Sugar beet,nearest,suggested_balanced,0.69,0.04976453067526254
+Sugar beet,nearest,suggested_balanced,0.7,0.047700935852644566
+Sugar beet,nearest,suggested_balanced,0.71,0.04558594095344459
+Sugar beet,nearest,suggested_balanced,0.72,0.04354675791807039
+Sugar beet,nearest,suggested_balanced,0.73,0.04150033995146141
+Sugar beet,nearest,suggested_balanced,0.74,0.039435990225292206
+Sugar beet,nearest,suggested_balanced,0.75,0.03732703632640477
+Sugar beet,nearest,suggested_balanced,0.76,0.03530027073347586
+Sugar beet,nearest,suggested_balanced,0.77,0.03322474644591189
+Sugar beet,nearest,suggested_balanced,0.78,0.031200716719461674
+Sugar beet,nearest,suggested_balanced,0.79,0.02930031658506338
+Sugar beet,nearest,suggested_balanced,0.8,0.027428907351452758
+Sugar beet,nearest,suggested_balanced,0.81,0.025630846116724393
+Sugar beet,nearest,suggested_balanced,0.82,0.023771146741941585
+Sugar beet,nearest,suggested_balanced,0.83,0.022154334674048703
+Sugar beet,nearest,suggested_balanced,0.84,0.020453507363590306
+Sugar beet,nearest,suggested_balanced,0.85,0.01880030862475468
+Sugar beet,nearest,suggested_balanced,0.86,0.01714405796275842
+Sugar beet,nearest,suggested_balanced,0.87,0.015402445375169438
+Sugar beet,nearest,suggested_balanced,0.88,0.013929253181336754
+Sugar beet,nearest,suggested_balanced,0.89,0.012390190371221466
+Sugar beet,nearest,suggested_balanced,0.9,0.01093225270169973
+Sugar beet,nearest,suggested_balanced,0.91,0.009517876028905192
+Sugar beet,nearest,suggested_balanced,0.92,0.008063082428513613
+Sugar beet,nearest,suggested_balanced,0.93,0.0067429208942224594
+Sugar beet,nearest,suggested_balanced,0.94,0.005446504722785517
+Sugar beet,nearest,suggested_balanced,0.95,0.004277555058525451
+Sugar beet,nearest,suggested_balanced,0.96,0.003133255417501868
+Sugar beet,nearest,suggested_balanced,0.97,0.0021701917593240916
+Sugar beet,nearest,suggested_balanced,0.98,0.0012333848613479415
+Sugar beet,nearest,suggested_balanced,0.99,0.00045153005967335513
+Sugar beet,nearest,suggested_balanced,1.0,1.1444178937836114e-12
+Sugar beet,nearest,hybrid,0.0,0.995684181447131
+Sugar beet,nearest,hybrid,0.01,0.8387018353359801
+Sugar beet,nearest,hybrid,0.02,0.7164142454074236
+Sugar beet,nearest,hybrid,0.03,0.6264638103681055
+Sugar beet,nearest,hybrid,0.04,0.5573763843225812
+Sugar beet,nearest,hybrid,0.05,0.5066218108761069
+Sugar beet,nearest,hybrid,0.06,0.46485336097833213
+Sugar beet,nearest,hybrid,0.07,0.42804537634619877
+Sugar beet,nearest,hybrid,0.08,0.39857466442017986
+Sugar beet,nearest,hybrid,0.09,0.3764104369432555
+Sugar beet,nearest,hybrid,0.1,0.35590168850554427
+Sugar beet,nearest,hybrid,0.11,0.33662437568906045
+Sugar beet,nearest,hybrid,0.12,0.3193358091376528
+Sugar beet,nearest,hybrid,0.13,0.3050043128188292
+Sugar beet,nearest,hybrid,0.14,0.2903741013699105
+Sugar beet,nearest,hybrid,0.15,0.2771728860343535
+Sugar beet,nearest,hybrid,0.16,0.26521946295890264
+Sugar beet,nearest,hybrid,0.17,0.2535977962938528
+Sugar beet,nearest,hybrid,0.18,0.24326346642697116
+Sugar beet,nearest,hybrid,0.19,0.23313938756422292
+Sugar beet,nearest,hybrid,0.2,0.22405179129841513
+Sugar beet,nearest,hybrid,0.21,0.21491635149576926
+Sugar beet,nearest,hybrid,0.22,0.2067519973518892
+Sugar beet,nearest,hybrid,0.23,0.198756468999002
+Sugar beet,nearest,hybrid,0.24,0.19101170717344007
+Sugar beet,nearest,hybrid,0.25,0.1842082822737053
+Sugar beet,nearest,hybrid,0.26,0.17781416178298792
+Sugar beet,nearest,hybrid,0.27,0.17129171716227043
+Sugar beet,nearest,hybrid,0.28,0.1657157573500807
+Sugar beet,nearest,hybrid,0.29,0.159746610236702
+Sugar beet,nearest,hybrid,0.3,0.15415966792468638
+Sugar beet,nearest,hybrid,0.31,0.14854577317139384
+Sugar beet,nearest,hybrid,0.32,0.14376650530425117
+Sugar beet,nearest,hybrid,0.33,0.13885452433319245
+Sugar beet,nearest,hybrid,0.34,0.13401885573794303
+Sugar beet,nearest,hybrid,0.35,0.12954531163851846
+Sugar beet,nearest,hybrid,0.36,0.125375154952854
+Sugar beet,nearest,hybrid,0.37,0.12114481926936804
+Sugar beet,nearest,hybrid,0.38,0.1169066904303121
+Sugar beet,nearest,hybrid,0.39,0.11309649164084223
+Sugar beet,nearest,hybrid,0.4,0.10876858847850679
+Sugar beet,nearest,hybrid,0.41,0.10541672099277466
+Sugar beet,nearest,hybrid,0.42,0.10171413922193184
+Sugar beet,nearest,hybrid,0.43,0.09832117024177722
+Sugar beet,nearest,hybrid,0.44,0.09514629688269205
+Sugar beet,nearest,hybrid,0.45,0.09203057414681837
+Sugar beet,nearest,hybrid,0.46,0.08872980047410561
+Sugar beet,nearest,hybrid,0.47,0.08569822141869798
+Sugar beet,nearest,hybrid,0.48,0.08273489468853223
+Sugar beet,nearest,hybrid,0.49,0.08001317259778207
+Sugar beet,nearest,hybrid,0.5,0.07715595377963924
+Sugar beet,nearest,hybrid,0.51,0.07464575279692232
+Sugar beet,nearest,hybrid,0.52,0.07196476329963641
+Sugar beet,nearest,hybrid,0.53,0.06959243128402526
+Sugar beet,nearest,hybrid,0.54,0.06706131363455337
+Sugar beet,nearest,hybrid,0.55,0.06460292001064616
+Sugar beet,nearest,hybrid,0.56,0.06230419697713707
+Sugar beet,nearest,hybrid,0.57,0.059942504126518026
+Sugar beet,nearest,hybrid,0.58,0.05780012717099525
+Sugar beet,nearest,hybrid,0.59,0.05578107531935428
+Sugar beet,nearest,hybrid,0.6,0.0537005871454187
+Sugar beet,nearest,hybrid,0.61,0.051763090929944244
+Sugar beet,nearest,hybrid,0.62,0.049877258273538394
+Sugar beet,nearest,hybrid,0.63,0.04793189882000559
+Sugar beet,nearest,hybrid,0.64,0.0459143458344754
+Sugar beet,nearest,hybrid,0.65,0.044182810627514946
+Sugar beet,nearest,hybrid,0.66,0.04238166470345062
+Sugar beet,nearest,hybrid,0.67,0.04062041081909051
+Sugar beet,nearest,hybrid,0.68,0.03890345445432719
+Sugar beet,nearest,hybrid,0.69,0.03715537817447179
+Sugar beet,nearest,hybrid,0.7,0.035492924698565576
+Sugar beet,nearest,hybrid,0.71,0.03383809550596861
+Sugar beet,nearest,hybrid,0.72,0.032088897549716
+Sugar beet,nearest,hybrid,0.73,0.030526120629253084
+Sugar beet,nearest,hybrid,0.74,0.02899656497185421
+Sugar beet,nearest,hybrid,0.75,0.02743913389666852
+Sugar beet,nearest,hybrid,0.76,0.025842345597928862
+Sugar beet,nearest,hybrid,0.77,0.024375510598076078
+Sugar beet,nearest,hybrid,0.78,0.022994180964755584
+Sugar beet,nearest,hybrid,0.79,0.02175216830986826
+Sugar beet,nearest,hybrid,0.8,0.020435019186308523
+Sugar beet,nearest,hybrid,0.81,0.019091929090989224
+Sugar beet,nearest,hybrid,0.82,0.017758854497347598
+Sugar beet,nearest,hybrid,0.83,0.016472588329677573
+Sugar beet,nearest,hybrid,0.84,0.015087642309236204
+Sugar beet,nearest,hybrid,0.85,0.013890211270253028
+Sugar beet,nearest,hybrid,0.86,0.012782280079986386
+Sugar beet,nearest,hybrid,0.87,0.0115574367588831
+Sugar beet,nearest,hybrid,0.88,0.010530726217414021
+Sugar beet,nearest,hybrid,0.89,0.00941363629520664
+Sugar beet,nearest,hybrid,0.9,0.0083777934813134
+Sugar beet,nearest,hybrid,0.91,0.007333979313175476
+Sugar beet,nearest,hybrid,0.92,0.006362458606821719
+Sugar beet,nearest,hybrid,0.93,0.005409109913051879
+Sugar beet,nearest,hybrid,0.94,0.004521303375977226
+Sugar beet,nearest,hybrid,0.95,0.0035535903483084885
+Sugar beet,nearest,hybrid,0.96,0.002572874179187834
+Sugar beet,nearest,hybrid,0.97,0.0017539241184031384
+Sugar beet,nearest,hybrid,0.98,0.0009257059954828062
+Sugar beet,nearest,hybrid,0.99,0.00027595474104369355
+Sugar beet,nearest,hybrid,1.0,1.3707923685046808e-12
+Sugar beet,nearest,random_balanced,0.0,0.9979912738851674
+Sugar beet,nearest,random_balanced,0.01,0.8589564355159187
+Sugar beet,nearest,random_balanced,0.02,0.739447505294449
+Sugar beet,nearest,random_balanced,0.03,0.6468267480343053
+Sugar beet,nearest,random_balanced,0.04,0.5693306585448635
+Sugar beet,nearest,random_balanced,0.05,0.5093450160061622
+Sugar beet,nearest,random_balanced,0.06,0.4617916644122364
+Sugar beet,nearest,random_balanced,0.07,0.4199834619743742
+Sugar beet,nearest,random_balanced,0.08,0.3889306681826834
+Sugar beet,nearest,random_balanced,0.09,0.3608758472650369
+Sugar beet,nearest,random_balanced,0.1,0.3370477039788443
+Sugar beet,nearest,random_balanced,0.11,0.3150805802272948
+Sugar beet,nearest,random_balanced,0.12,0.2958696071322314
+Sugar beet,nearest,random_balanced,0.13,0.2797655254876491
+Sugar beet,nearest,random_balanced,0.14,0.2649618394940768
+Sugar beet,nearest,random_balanced,0.15,0.2501896504823746
+Sugar beet,nearest,random_balanced,0.16,0.23735617748137328
+Sugar beet,nearest,random_balanced,0.17,0.22572871331114297
+Sugar beet,nearest,random_balanced,0.18,0.21536976722911882
+Sugar beet,nearest,random_balanced,0.19,0.20553430678877738
+Sugar beet,nearest,random_balanced,0.2,0.19651507428795212
+Sugar beet,nearest,random_balanced,0.21,0.18800735416660574
+Sugar beet,nearest,random_balanced,0.22,0.17955271483815427
+Sugar beet,nearest,random_balanced,0.23,0.17212164194467472
+Sugar beet,nearest,random_balanced,0.24,0.16513704620895178
+Sugar beet,nearest,random_balanced,0.25,0.15825095823456348
+Sugar beet,nearest,random_balanced,0.26,0.15222184982523257
+Sugar beet,nearest,random_balanced,0.27,0.1458525120992411
+Sugar beet,nearest,random_balanced,0.28,0.13947189114004543
+Sugar beet,nearest,random_balanced,0.29,0.13381187906852376
+Sugar beet,nearest,random_balanced,0.3,0.12852223845081445
+Sugar beet,nearest,random_balanced,0.31,0.12339477757107276
+Sugar beet,nearest,random_balanced,0.32,0.11838644803572862
+Sugar beet,nearest,random_balanced,0.33,0.1138695069484662
+Sugar beet,nearest,random_balanced,0.34,0.1092636588532786
+Sugar beet,nearest,random_balanced,0.35,0.10491308797450027
+Sugar beet,nearest,random_balanced,0.36,0.10102795587827562
+Sugar beet,nearest,random_balanced,0.37,0.09713680243504963
+Sugar beet,nearest,random_balanced,0.38,0.09338386848324787
+Sugar beet,nearest,random_balanced,0.39,0.0894341151978637
+Sugar beet,nearest,random_balanced,0.4,0.08601879851213956
+Sugar beet,nearest,random_balanced,0.41,0.08263126412311772
+Sugar beet,nearest,random_balanced,0.42,0.07948681602898577
+Sugar beet,nearest,random_balanced,0.43,0.07646256469418689
+Sugar beet,nearest,random_balanced,0.44,0.07365392927656789
+Sugar beet,nearest,random_balanced,0.45,0.07065795215276457
+Sugar beet,nearest,random_balanced,0.46,0.06802747846901969
+Sugar beet,nearest,random_balanced,0.47,0.06538531480402776
+Sugar beet,nearest,random_balanced,0.48,0.06289722422861455
+Sugar beet,nearest,random_balanced,0.49,0.060237730713243454
+Sugar beet,nearest,random_balanced,0.5,0.05797755081514544
+Sugar beet,nearest,random_balanced,0.51,0.055618946422762994
+Sugar beet,nearest,random_balanced,0.52,0.0533720677572217
+Sugar beet,nearest,random_balanced,0.53,0.051304780612034806
+Sugar beet,nearest,random_balanced,0.54,0.04929148966618768
+Sugar beet,nearest,random_balanced,0.55,0.04731672644365281
+Sugar beet,nearest,random_balanced,0.56,0.04539795616872677
+Sugar beet,nearest,random_balanced,0.57,0.04354885789311225
+Sugar beet,nearest,random_balanced,0.58,0.04170483585446838
+Sugar beet,nearest,random_balanced,0.59,0.0399146785451131
+Sugar beet,nearest,random_balanced,0.6,0.03829646340750148
+Sugar beet,nearest,random_balanced,0.61,0.03663493290497766
+Sugar beet,nearest,random_balanced,0.62,0.03509179230702408
+Sugar beet,nearest,random_balanced,0.63,0.03361941861542883
+Sugar beet,nearest,random_balanced,0.64,0.03222319768020554
+Sugar beet,nearest,random_balanced,0.65,0.03083772352584302
+Sugar beet,nearest,random_balanced,0.66,0.029446778088413783
+Sugar beet,nearest,random_balanced,0.67,0.028021434974532577
+Sugar beet,nearest,random_balanced,0.68,0.02674213649490409
+Sugar beet,nearest,random_balanced,0.69,0.02549704565854538
+Sugar beet,nearest,random_balanced,0.7,0.024212388315066335
+Sugar beet,nearest,random_balanced,0.71,0.023174685668614803
+Sugar beet,nearest,random_balanced,0.72,0.021995145431617624
+Sugar beet,nearest,random_balanced,0.73,0.02087055335940291
+Sugar beet,nearest,random_balanced,0.74,0.019755314346227237
+Sugar beet,nearest,random_balanced,0.75,0.01860825202226779
+Sugar beet,nearest,random_balanced,0.76,0.017596585572851597
+Sugar beet,nearest,random_balanced,0.77,0.016575824586448906
+Sugar beet,nearest,random_balanced,0.78,0.015486639374156841
+Sugar beet,nearest,random_balanced,0.79,0.014579880890362107
+Sugar beet,nearest,random_balanced,0.8,0.01368661600985932
+Sugar beet,nearest,random_balanced,0.81,0.012738066766386225
+Sugar beet,nearest,random_balanced,0.82,0.011870682396346144
+Sugar beet,nearest,random_balanced,0.83,0.011125882840027468
+Sugar beet,nearest,random_balanced,0.84,0.010246900458771968
+Sugar beet,nearest,random_balanced,0.85,0.009474380925400316
+Sugar beet,nearest,random_balanced,0.86,0.008687149431504504
+Sugar beet,nearest,random_balanced,0.87,0.007937860300544997
+Sugar beet,nearest,random_balanced,0.88,0.0071860302185310365
+Sugar beet,nearest,random_balanced,0.89,0.00650690610666993
+Sugar beet,nearest,random_balanced,0.9,0.0057763191893557275
+Sugar beet,nearest,random_balanced,0.91,0.005050776872152607
+Sugar beet,nearest,random_balanced,0.92,0.0043672220592883
+Sugar beet,nearest,random_balanced,0.93,0.003774424722731262
+Sugar beet,nearest,random_balanced,0.94,0.0031525679765082026
+Sugar beet,nearest,random_balanced,0.95,0.002564911144562254
+Sugar beet,nearest,random_balanced,0.96,0.0019892335992010013
+Sugar beet,nearest,random_balanced,0.97,0.0014161838942742255
+Sugar beet,nearest,random_balanced,0.98,0.0008810810935155899
+Sugar beet,nearest,random_balanced,0.99,0.000380188951863647
+Sugar beet,nearest,random_balanced,1.0,1.5354384430565915e-12
+Sugar beet,nearest,suggested,0.0,0.9972622355939293
+Sugar beet,nearest,suggested,0.01,0.8816853293424499
+Sugar beet,nearest,suggested,0.02,0.7920821796487947
+Sugar beet,nearest,suggested,0.03,0.7104175989130215
+Sugar beet,nearest,suggested,0.04,0.6407954725728856
+Sugar beet,nearest,suggested,0.05,0.5752050039077972
+Sugar beet,nearest,suggested,0.06,0.5199843937156153
+Sugar beet,nearest,suggested,0.07,0.47574765121718665
+Sugar beet,nearest,suggested,0.08,0.43259694423637407
+Sugar beet,nearest,suggested,0.09,0.3954273109645162
+Sugar beet,nearest,suggested,0.1,0.3615098508480345
+Sugar beet,nearest,suggested,0.11,0.3311495922512947
+Sugar beet,nearest,suggested,0.12,0.30445754933817015
+Sugar beet,nearest,suggested,0.13,0.28002486145153704
+Sugar beet,nearest,suggested,0.14,0.25826205359616516
+Sugar beet,nearest,suggested,0.15,0.23991777788701285
+Sugar beet,nearest,suggested,0.16,0.22280068175535117
+Sugar beet,nearest,suggested,0.17,0.2080151868450113
+Sugar beet,nearest,suggested,0.18,0.19460654497245855
+Sugar beet,nearest,suggested,0.19,0.1823897051537844
+Sugar beet,nearest,suggested,0.2,0.17190997273167807
+Sugar beet,nearest,suggested,0.21,0.1621521641177608
+Sugar beet,nearest,suggested,0.22,0.15274199083810236
+Sugar beet,nearest,suggested,0.23,0.14471760862036942
+Sugar beet,nearest,suggested,0.24,0.1369618043423183
+Sugar beet,nearest,suggested,0.25,0.1309536897378185
+Sugar beet,nearest,suggested,0.26,0.12477794614799453
+Sugar beet,nearest,suggested,0.27,0.1188384191937254
+Sugar beet,nearest,suggested,0.28,0.11323698097700641
+Sugar beet,nearest,suggested,0.29,0.10759104389706964
+Sugar beet,nearest,suggested,0.3,0.1026330796635595
+Sugar beet,nearest,suggested,0.31,0.09783654049836976
+Sugar beet,nearest,suggested,0.32,0.09349855235964544
+Sugar beet,nearest,suggested,0.33,0.08927330119361743
+Sugar beet,nearest,suggested,0.34,0.08561255752181784
+Sugar beet,nearest,suggested,0.35,0.08202473785069098
+Sugar beet,nearest,suggested,0.36,0.07848934579347011
+Sugar beet,nearest,suggested,0.37,0.07531827476135544
+Sugar beet,nearest,suggested,0.38,0.07234100388165732
+Sugar beet,nearest,suggested,0.39,0.06955039168983312
+Sugar beet,nearest,suggested,0.4,0.0668200679083597
+Sugar beet,nearest,suggested,0.41,0.0641881461538727
+Sugar beet,nearest,suggested,0.42,0.061757245551279705
+Sugar beet,nearest,suggested,0.43,0.05950391012144296
+Sugar beet,nearest,suggested,0.44,0.05721632487633366
+Sugar beet,nearest,suggested,0.45,0.05502730251073662
+Sugar beet,nearest,suggested,0.46,0.05277868284072751
+Sugar beet,nearest,suggested,0.47,0.05080224687613277
+Sugar beet,nearest,suggested,0.48,0.0488937761804108
+Sugar beet,nearest,suggested,0.49,0.047049790509624434
+Sugar beet,nearest,suggested,0.5,0.04515715231757822
+Sugar beet,nearest,suggested,0.51,0.0433486459084651
+Sugar beet,nearest,suggested,0.52,0.0415594525375218
+Sugar beet,nearest,suggested,0.53,0.03987583689746954
+Sugar beet,nearest,suggested,0.54,0.038340647638830605
+Sugar beet,nearest,suggested,0.55,0.03681057078819128
+Sugar beet,nearest,suggested,0.56,0.03527526085672439
+Sugar beet,nearest,suggested,0.57,0.03385289643894607
+Sugar beet,nearest,suggested,0.58,0.03254464895918174
+Sugar beet,nearest,suggested,0.59,0.031197103461296782
+Sugar beet,nearest,suggested,0.6,0.02994394407635892
+Sugar beet,nearest,suggested,0.61,0.02886695820504992
+Sugar beet,nearest,suggested,0.62,0.027663932464632612
+Sugar beet,nearest,suggested,0.63,0.026431828530601484
+Sugar beet,nearest,suggested,0.64,0.025294673474043572
+Sugar beet,nearest,suggested,0.65,0.02428725824974931
+Sugar beet,nearest,suggested,0.66,0.023264265997425038
+Sugar beet,nearest,suggested,0.67,0.02228446730671485
+Sugar beet,nearest,suggested,0.68,0.02136884573653619
+Sugar beet,nearest,suggested,0.69,0.020426047814713244
+Sugar beet,nearest,suggested,0.7,0.01947529658722469
+Sugar beet,nearest,suggested,0.71,0.018525580018322607
+Sugar beet,nearest,suggested,0.72,0.017671546876293426
+Sugar beet,nearest,suggested,0.73,0.016793164038237607
+Sugar beet,nearest,suggested,0.74,0.015968154291869707
+Sugar beet,nearest,suggested,0.75,0.015137685703597081
+Sugar beet,nearest,suggested,0.76,0.014250943322608567
+Sugar beet,nearest,suggested,0.77,0.013490605601790384
+Sugar beet,nearest,suggested,0.78,0.012711344131593916
+Sugar beet,nearest,suggested,0.79,0.011945469101587336
+Sugar beet,nearest,suggested,0.8,0.011179562414820099
+Sugar beet,nearest,suggested,0.81,0.010439920224882604
+Sugar beet,nearest,suggested,0.82,0.00974242806884329
+Sugar beet,nearest,suggested,0.83,0.009043702477825155
+Sugar beet,nearest,suggested,0.84,0.008368476904940136
+Sugar beet,nearest,suggested,0.85,0.007683964152206291
+Sugar beet,nearest,suggested,0.86,0.007032445150860878
+Sugar beet,nearest,suggested,0.87,0.006292652930501963
+Sugar beet,nearest,suggested,0.88,0.005631925637613944
+Sugar beet,nearest,suggested,0.89,0.004972395413462505
+Sugar beet,nearest,suggested,0.9,0.004332617040360365
+Sugar beet,nearest,suggested,0.91,0.0038176565120411343
+Sugar beet,nearest,suggested,0.92,0.003210618624789885
+Sugar beet,nearest,suggested,0.93,0.002782196496324607
+Sugar beet,nearest,suggested,0.94,0.0022881827107836816
+Sugar beet,nearest,suggested,0.95,0.0018441539035635168
+Sugar beet,nearest,suggested,0.96,0.0014106638722066744
+Sugar beet,nearest,suggested,0.97,0.0009823822855682396
+Sugar beet,nearest,suggested,0.98,0.0006342900975671029
+Sugar beet,nearest,suggested,0.99,0.00035187383153789664
+Sugar beet,nearest,suggested,1.0,1.6118217871508023e-12
+Sugar beet,nearest,random,0.0,0.9992127856597011
+Sugar beet,nearest,random,0.01,0.9201584369806128
+Sugar beet,nearest,random,0.02,0.8492877963080572
+Sugar beet,nearest,random,0.03,0.7814335833569317
+Sugar beet,nearest,random,0.04,0.7141546928529632
+Sugar beet,nearest,random,0.05,0.6546462483923448
+Sugar beet,nearest,random,0.06,0.5996683622393868
+Sugar beet,nearest,random,0.07,0.5473191015227504
+Sugar beet,nearest,random,0.08,0.5027197993060305
+Sugar beet,nearest,random,0.09,0.46266009447873724
+Sugar beet,nearest,random,0.1,0.4264042601434799
+Sugar beet,nearest,random,0.11,0.39399686890458796
+Sugar beet,nearest,random,0.12,0.36389649366817367
+Sugar beet,nearest,random,0.13,0.33650072074108717
+Sugar beet,nearest,random,0.14,0.3143147221880189
+Sugar beet,nearest,random,0.15,0.29482925772792645
+Sugar beet,nearest,random,0.16,0.27466000056663487
+Sugar beet,nearest,random,0.17,0.2566302864181983
+Sugar beet,nearest,random,0.18,0.24029375185803992
+Sugar beet,nearest,random,0.19,0.22523184169853394
+Sugar beet,nearest,random,0.2,0.21253910398072628
+Sugar beet,nearest,random,0.21,0.20004909717458053
+Sugar beet,nearest,random,0.22,0.1890194669781492
+Sugar beet,nearest,random,0.23,0.17821393834683208
+Sugar beet,nearest,random,0.24,0.1682358256752069
+Sugar beet,nearest,random,0.25,0.15929052542738065
+Sugar beet,nearest,random,0.26,0.15131889535682075
+Sugar beet,nearest,random,0.27,0.1434387251852326
+Sugar beet,nearest,random,0.28,0.13579235787158542
+Sugar beet,nearest,random,0.29,0.12888709624696637
+Sugar beet,nearest,random,0.3,0.1225463864252544
+Sugar beet,nearest,random,0.31,0.11635460105388684
+Sugar beet,nearest,random,0.32,0.11054175394262267
+Sugar beet,nearest,random,0.33,0.10515668290177915
+Sugar beet,nearest,random,0.34,0.10011074427721067
+Sugar beet,nearest,random,0.35,0.0952272420363921
+Sugar beet,nearest,random,0.36,0.09107406463393786
+Sugar beet,nearest,random,0.37,0.08669549781173713
+Sugar beet,nearest,random,0.38,0.08288678353591727
+Sugar beet,nearest,random,0.39,0.07911882896251288
+Sugar beet,nearest,random,0.4,0.07542478894355548
+Sugar beet,nearest,random,0.41,0.0719194368786713
+Sugar beet,nearest,random,0.42,0.06874384533527633
+Sugar beet,nearest,random,0.43,0.06543795774200134
+Sugar beet,nearest,random,0.44,0.06232367080820489
+Sugar beet,nearest,random,0.45,0.05942479511855682
+Sugar beet,nearest,random,0.46,0.05663613208441609
+Sugar beet,nearest,random,0.47,0.05402351705795505
+Sugar beet,nearest,random,0.48,0.05137429102486346
+Sugar beet,nearest,random,0.49,0.04908858230597335
+Sugar beet,nearest,random,0.5,0.04682798330509674
+Sugar beet,nearest,random,0.51,0.044766646289222334
+Sugar beet,nearest,random,0.52,0.04273432736436744
+Sugar beet,nearest,random,0.53,0.040718954331573985
+Sugar beet,nearest,random,0.54,0.03877606984911197
+Sugar beet,nearest,random,0.55,0.036998119863906664
+Sugar beet,nearest,random,0.56,0.035343915402696546
+Sugar beet,nearest,random,0.57,0.03363184354439219
+Sugar beet,nearest,random,0.58,0.032020780447138075
+Sugar beet,nearest,random,0.59,0.03040833884577898
+Sugar beet,nearest,random,0.6,0.02901123505612957
+Sugar beet,nearest,random,0.61,0.027692939085135926
+Sugar beet,nearest,random,0.62,0.02623851402778765
+Sugar beet,nearest,random,0.63,0.02495558914312379
+Sugar beet,nearest,random,0.64,0.023653041928965446
+Sugar beet,nearest,random,0.65,0.022502897166258085
+Sugar beet,nearest,random,0.66,0.021354138389240496
+Sugar beet,nearest,random,0.67,0.02013192948439202
+Sugar beet,nearest,random,0.68,0.019006516747899105
+Sugar beet,nearest,random,0.69,0.01795238646708819
+Sugar beet,nearest,random,0.7,0.01692556559894154
+Sugar beet,nearest,random,0.71,0.01601580469308128
+Sugar beet,nearest,random,0.72,0.015246249032632941
+Sugar beet,nearest,random,0.73,0.014409834448596004
+Sugar beet,nearest,random,0.74,0.013585131935443973
+Sugar beet,nearest,random,0.75,0.01280779522825215
+Sugar beet,nearest,random,0.76,0.01198964263502511
+Sugar beet,nearest,random,0.77,0.011192530207949525
+Sugar beet,nearest,random,0.78,0.010386001651692012
+Sugar beet,nearest,random,0.79,0.009699236046747384
+Sugar beet,nearest,random,0.8,0.009034651011520123
+Sugar beet,nearest,random,0.81,0.00839371925952792
+Sugar beet,nearest,random,0.82,0.007767175757020128
+Sugar beet,nearest,random,0.83,0.007190874640416567
+Sugar beet,nearest,random,0.84,0.00660494442511339
+Sugar beet,nearest,random,0.85,0.006030946942876092
+Sugar beet,nearest,random,0.86,0.005540896470695111
+Sugar beet,nearest,random,0.87,0.004977566768422426
+Sugar beet,nearest,random,0.88,0.004546825671287835
+Sugar beet,nearest,random,0.89,0.004122512484924679
+Sugar beet,nearest,random,0.9,0.0036694890237451983
+Sugar beet,nearest,random,0.91,0.003222748895486127
+Sugar beet,nearest,random,0.92,0.002839100517430415
+Sugar beet,nearest,random,0.93,0.002489609349417221
+Sugar beet,nearest,random,0.94,0.0021045133828078155
+Sugar beet,nearest,random,0.95,0.0017498113914617974
+Sugar beet,nearest,random,0.96,0.0013728325352616588
+Sugar beet,nearest,random,0.97,0.0010219170604572891
+Sugar beet,nearest,random,0.98,0.0006463510544947315
+Sugar beet,nearest,random,0.99,0.0003205008802876774
+Sugar beet,nearest,random,1.0,1.6704415628510105e-12
+Sugar beet,prototype,suggested_balanced,0.0,0.993809696266645
+Sugar beet,prototype,suggested_balanced,0.01,0.7804258764515785
+Sugar beet,prototype,suggested_balanced,0.02,0.6762973980850878
+Sugar beet,prototype,suggested_balanced,0.03,0.5968658138595629
+Sugar beet,prototype,suggested_balanced,0.04,0.5363138786217404
+Sugar beet,prototype,suggested_balanced,0.05,0.49195641543885565
+Sugar beet,prototype,suggested_balanced,0.06,0.4561386382480831
+Sugar beet,prototype,suggested_balanced,0.07,0.4244538413421722
+Sugar beet,prototype,suggested_balanced,0.08,0.39631427558290555
+Sugar beet,prototype,suggested_balanced,0.09,0.372108906383246
+Sugar beet,prototype,suggested_balanced,0.1,0.35116220015761224
+Sugar beet,prototype,suggested_balanced,0.11,0.3318291762230423
+Sugar beet,prototype,suggested_balanced,0.12,0.3138926075223477
+Sugar beet,prototype,suggested_balanced,0.13,0.29847088791884413
+Sugar beet,prototype,suggested_balanced,0.14,0.28492709917259107
+Sugar beet,prototype,suggested_balanced,0.15,0.2710158001880322
+Sugar beet,prototype,suggested_balanced,0.16,0.2586549822283533
+Sugar beet,prototype,suggested_balanced,0.17,0.24760743863645407
+Sugar beet,prototype,suggested_balanced,0.18,0.23700534800943662
+Sugar beet,prototype,suggested_balanced,0.19,0.22637080873800997
+Sugar beet,prototype,suggested_balanced,0.2,0.2172941306430245
+Sugar beet,prototype,suggested_balanced,0.21,0.20848957210980767
+Sugar beet,prototype,suggested_balanced,0.22,0.20000155057198665
+Sugar beet,prototype,suggested_balanced,0.23,0.19279765933995963
+Sugar beet,prototype,suggested_balanced,0.24,0.18565038464862443
+Sugar beet,prototype,suggested_balanced,0.25,0.17889491064781518
+Sugar beet,prototype,suggested_balanced,0.26,0.17202873826703335
+Sugar beet,prototype,suggested_balanced,0.27,0.1655565892427705
+Sugar beet,prototype,suggested_balanced,0.28,0.15921993353570207
+Sugar beet,prototype,suggested_balanced,0.29,0.15304194359565104
+Sugar beet,prototype,suggested_balanced,0.3,0.1477493237429155
+Sugar beet,prototype,suggested_balanced,0.31,0.1424497378374462
+Sugar beet,prototype,suggested_balanced,0.32,0.13729855467404395
+Sugar beet,prototype,suggested_balanced,0.33,0.13276248522803324
+Sugar beet,prototype,suggested_balanced,0.34,0.12813421778581235
+Sugar beet,prototype,suggested_balanced,0.35,0.12377500594226687
+Sugar beet,prototype,suggested_balanced,0.36,0.11932386116361204
+Sugar beet,prototype,suggested_balanced,0.37,0.11489470949258795
+Sugar beet,prototype,suggested_balanced,0.38,0.11105450818698659
+Sugar beet,prototype,suggested_balanced,0.39,0.10727358160538436
+Sugar beet,prototype,suggested_balanced,0.4,0.10336138642998549
+Sugar beet,prototype,suggested_balanced,0.41,0.10001254596371667
+Sugar beet,prototype,suggested_balanced,0.42,0.0966177410145788
+Sugar beet,prototype,suggested_balanced,0.43,0.09312771411735654
+Sugar beet,prototype,suggested_balanced,0.44,0.08970121832953881
+Sugar beet,prototype,suggested_balanced,0.45,0.08674654570494011
+Sugar beet,prototype,suggested_balanced,0.46,0.08378068631938718
+Sugar beet,prototype,suggested_balanced,0.47,0.0806488189737955
+Sugar beet,prototype,suggested_balanced,0.48,0.07777152438272004
+Sugar beet,prototype,suggested_balanced,0.49,0.07483989349456022
+Sugar beet,prototype,suggested_balanced,0.5,0.07220752296680999
+Sugar beet,prototype,suggested_balanced,0.51,0.06943071125265632
+Sugar beet,prototype,suggested_balanced,0.52,0.06660391939719734
+Sugar beet,prototype,suggested_balanced,0.53,0.06426561577795675
+Sugar beet,prototype,suggested_balanced,0.54,0.06194834841740915
+Sugar beet,prototype,suggested_balanced,0.55,0.059676639332292614
+Sugar beet,prototype,suggested_balanced,0.56,0.057477897953423174
+Sugar beet,prototype,suggested_balanced,0.57,0.05525909081020641
+Sugar beet,prototype,suggested_balanced,0.58,0.05295787949214337
+Sugar beet,prototype,suggested_balanced,0.59,0.05085690871802351
+Sugar beet,prototype,suggested_balanced,0.6,0.04871943149037006
+Sugar beet,prototype,suggested_balanced,0.61,0.04674343489830557
+Sugar beet,prototype,suggested_balanced,0.62,0.044684809197307884
+Sugar beet,prototype,suggested_balanced,0.63,0.042793564749947666
+Sugar beet,prototype,suggested_balanced,0.64,0.0410280817606522
+Sugar beet,prototype,suggested_balanced,0.65,0.039219209236276864
+Sugar beet,prototype,suggested_balanced,0.66,0.03748252212278258
+Sugar beet,prototype,suggested_balanced,0.67,0.035840685919812265
+Sugar beet,prototype,suggested_balanced,0.68,0.034276463994006634
+Sugar beet,prototype,suggested_balanced,0.69,0.03258227640663347
+Sugar beet,prototype,suggested_balanced,0.7,0.030923132972960232
+Sugar beet,prototype,suggested_balanced,0.71,0.02941387430908915
+Sugar beet,prototype,suggested_balanced,0.72,0.02802390444579206
+Sugar beet,prototype,suggested_balanced,0.73,0.02670782998763721
+Sugar beet,prototype,suggested_balanced,0.74,0.025474274083215898
+Sugar beet,prototype,suggested_balanced,0.75,0.024152674919271866
+Sugar beet,prototype,suggested_balanced,0.76,0.02290474483689231
+Sugar beet,prototype,suggested_balanced,0.77,0.02177891059960979
+Sugar beet,prototype,suggested_balanced,0.78,0.020567623270171254
+Sugar beet,prototype,suggested_balanced,0.79,0.019463817045867415
+Sugar beet,prototype,suggested_balanced,0.8,0.01827341605876398
+Sugar beet,prototype,suggested_balanced,0.81,0.01720888022745881
+Sugar beet,prototype,suggested_balanced,0.82,0.01609994453465069
+Sugar beet,prototype,suggested_balanced,0.83,0.015013282474528489
+Sugar beet,prototype,suggested_balanced,0.84,0.013971271172630972
+Sugar beet,prototype,suggested_balanced,0.85,0.012891209004426862
+Sugar beet,prototype,suggested_balanced,0.86,0.011884651408503921
+Sugar beet,prototype,suggested_balanced,0.87,0.010937194713735887
+Sugar beet,prototype,suggested_balanced,0.88,0.009899031557233817
+Sugar beet,prototype,suggested_balanced,0.89,0.008857000588695985
+Sugar beet,prototype,suggested_balanced,0.9,0.007901545663859033
+Sugar beet,prototype,suggested_balanced,0.91,0.006940719829625741
+Sugar beet,prototype,suggested_balanced,0.92,0.005910272505296188
+Sugar beet,prototype,suggested_balanced,0.93,0.0049442145595659515
+Sugar beet,prototype,suggested_balanced,0.94,0.004117361118877283
+Sugar beet,prototype,suggested_balanced,0.95,0.003260203696767827
+Sugar beet,prototype,suggested_balanced,0.96,0.002511077245787696
+Sugar beet,prototype,suggested_balanced,0.97,0.0017720090908006636
+Sugar beet,prototype,suggested_balanced,0.98,0.0010999383121976791
+Sugar beet,prototype,suggested_balanced,0.99,0.000494757345145258
+Sugar beet,prototype,suggested_balanced,1.0,1.858069254012662e-12
+Sugar beet,prototype,hybrid,0.0,0.9998322271556966
+Sugar beet,prototype,hybrid,0.01,0.8834623799090207
+Sugar beet,prototype,hybrid,0.02,0.8003387678731511
+Sugar beet,prototype,hybrid,0.03,0.7234453242100558
+Sugar beet,prototype,hybrid,0.04,0.6576229283072816
+Sugar beet,prototype,hybrid,0.05,0.6015648736181403
+Sugar beet,prototype,hybrid,0.06,0.5507818785094667
+Sugar beet,prototype,hybrid,0.07,0.5051313697656503
+Sugar beet,prototype,hybrid,0.08,0.46180779515966597
+Sugar beet,prototype,hybrid,0.09,0.4267984700379966
+Sugar beet,prototype,hybrid,0.1,0.39348416013002174
+Sugar beet,prototype,hybrid,0.11,0.3653633534689985
+Sugar beet,prototype,hybrid,0.12,0.3389509834523494
+Sugar beet,prototype,hybrid,0.13,0.3165108348130352
+Sugar beet,prototype,hybrid,0.14,0.29693894788286535
+Sugar beet,prototype,hybrid,0.15,0.27865486955676
+Sugar beet,prototype,hybrid,0.16,0.2622332115313807
+Sugar beet,prototype,hybrid,0.17,0.24590563965186163
+Sugar beet,prototype,hybrid,0.18,0.23303749415430197
+Sugar beet,prototype,hybrid,0.19,0.22038760135354218
+Sugar beet,prototype,hybrid,0.2,0.20968348858039487
+Sugar beet,prototype,hybrid,0.21,0.19941678265817697
+Sugar beet,prototype,hybrid,0.22,0.190292808612058
+Sugar beet,prototype,hybrid,0.23,0.18120717435553868
+Sugar beet,prototype,hybrid,0.24,0.17283350593685232
+Sugar beet,prototype,hybrid,0.25,0.16541392272638278
+Sugar beet,prototype,hybrid,0.26,0.15811894633589263
+Sugar beet,prototype,hybrid,0.27,0.1513793971764592
+Sugar beet,prototype,hybrid,0.28,0.14442719328673703
+Sugar beet,prototype,hybrid,0.29,0.13832624488899278
+Sugar beet,prototype,hybrid,0.3,0.13271641009803592
+Sugar beet,prototype,hybrid,0.31,0.12775557965603324
+Sugar beet,prototype,hybrid,0.32,0.12299355024997416
+Sugar beet,prototype,hybrid,0.33,0.11826955077125745
+Sugar beet,prototype,hybrid,0.34,0.11369250476065773
+Sugar beet,prototype,hybrid,0.35,0.10934008265015871
+Sugar beet,prototype,hybrid,0.36,0.10517730635176703
+Sugar beet,prototype,hybrid,0.37,0.10121387366254198
+Sugar beet,prototype,hybrid,0.38,0.09751091881799645
+Sugar beet,prototype,hybrid,0.39,0.09413878595803149
+Sugar beet,prototype,hybrid,0.4,0.09086790084620111
+Sugar beet,prototype,hybrid,0.41,0.08771298663058191
+Sugar beet,prototype,hybrid,0.42,0.08453295689907336
+Sugar beet,prototype,hybrid,0.43,0.08130038443428178
+Sugar beet,prototype,hybrid,0.44,0.07845383979945464
+Sugar beet,prototype,hybrid,0.45,0.07588244704504377
+Sugar beet,prototype,hybrid,0.46,0.07320433463986253
+Sugar beet,prototype,hybrid,0.47,0.07073500407089262
+Sugar beet,prototype,hybrid,0.48,0.06830277458098455
+Sugar beet,prototype,hybrid,0.49,0.06591142139743367
+Sugar beet,prototype,hybrid,0.5,0.06369871358157242
+Sugar beet,prototype,hybrid,0.51,0.061277050699800495
+Sugar beet,prototype,hybrid,0.52,0.05903140704921228
+Sugar beet,prototype,hybrid,0.53,0.05697141281596663
+Sugar beet,prototype,hybrid,0.54,0.05483090257194112
+Sugar beet,prototype,hybrid,0.55,0.052863992515983615
+Sugar beet,prototype,hybrid,0.56,0.05086176845136503
+Sugar beet,prototype,hybrid,0.57,0.04892128078198765
+Sugar beet,prototype,hybrid,0.58,0.0471041960986226
+Sugar beet,prototype,hybrid,0.59,0.04520696473691366
+Sugar beet,prototype,hybrid,0.6,0.043490854534232404
+Sugar beet,prototype,hybrid,0.61,0.04181954901271101
+Sugar beet,prototype,hybrid,0.62,0.039959130707879265
+Sugar beet,prototype,hybrid,0.63,0.038419527293275246
+Sugar beet,prototype,hybrid,0.64,0.03687601144010244
+Sugar beet,prototype,hybrid,0.65,0.03532310106998282
+Sugar beet,prototype,hybrid,0.66,0.03381884150772452
+Sugar beet,prototype,hybrid,0.67,0.03231578343672181
+Sugar beet,prototype,hybrid,0.68,0.03087701532111442
+Sugar beet,prototype,hybrid,0.69,0.029492233816630575
+Sugar beet,prototype,hybrid,0.7,0.028066579034614292
+Sugar beet,prototype,hybrid,0.71,0.026617713010961164
+Sugar beet,prototype,hybrid,0.72,0.02529584306731647
+Sugar beet,prototype,hybrid,0.73,0.02404764847330021
+Sugar beet,prototype,hybrid,0.74,0.022724611531514727
+Sugar beet,prototype,hybrid,0.75,0.0214619407165636
+Sugar beet,prototype,hybrid,0.76,0.020195136590304585
+Sugar beet,prototype,hybrid,0.77,0.01890261169897615
+Sugar beet,prototype,hybrid,0.78,0.01783113393104263
+Sugar beet,prototype,hybrid,0.79,0.016673593477285142
+Sugar beet,prototype,hybrid,0.8,0.015581777499073524
+Sugar beet,prototype,hybrid,0.81,0.014533074935732748
+Sugar beet,prototype,hybrid,0.82,0.013489759895857545
+Sugar beet,prototype,hybrid,0.83,0.012451881380372232
+Sugar beet,prototype,hybrid,0.84,0.011396501784552315
+Sugar beet,prototype,hybrid,0.85,0.010380585147215404
+Sugar beet,prototype,hybrid,0.86,0.009380335705129639
+Sugar beet,prototype,hybrid,0.87,0.008419918163177664
+Sugar beet,prototype,hybrid,0.88,0.007513038274696071
+Sugar beet,prototype,hybrid,0.89,0.0066742288686798545
+Sugar beet,prototype,hybrid,0.9,0.00577386759439924
+Sugar beet,prototype,hybrid,0.91,0.004922104464718524
+Sugar beet,prototype,hybrid,0.92,0.004107406656438273
+Sugar beet,prototype,hybrid,0.93,0.00335792762596554
+Sugar beet,prototype,hybrid,0.94,0.0027045394148176305
+Sugar beet,prototype,hybrid,0.95,0.002063147508031271
+Sugar beet,prototype,hybrid,0.96,0.0014790529535886332
+Sugar beet,prototype,hybrid,0.97,0.000967127555956182
+Sugar beet,prototype,hybrid,0.98,0.0005433851681498902
+Sugar beet,prototype,hybrid,0.99,0.00019851223597466827
+Sugar beet,prototype,hybrid,1.0,2.079225680517993e-12
+Sugar beet,prototype,random_balanced,0.0,0.9997380339422174
+Sugar beet,prototype,random_balanced,0.01,0.9257328186313757
+Sugar beet,prototype,random_balanced,0.02,0.8633084138752765
+Sugar beet,prototype,random_balanced,0.03,0.803183915999246
+Sugar beet,prototype,random_balanced,0.04,0.7417072221836775
+Sugar beet,prototype,random_balanced,0.05,0.6818677293400832
+Sugar beet,prototype,random_balanced,0.06,0.6275222425550695
+Sugar beet,prototype,random_balanced,0.07,0.578898647148202
+Sugar beet,prototype,random_balanced,0.08,0.5351101661980471
+Sugar beet,prototype,random_balanced,0.09,0.4937751113841846
+Sugar beet,prototype,random_balanced,0.1,0.4546383087146184
+Sugar beet,prototype,random_balanced,0.11,0.4197962188368553
+Sugar beet,prototype,random_balanced,0.12,0.38899130979418484
+Sugar beet,prototype,random_balanced,0.13,0.36203370528361617
+Sugar beet,prototype,random_balanced,0.14,0.3375251579901768
+Sugar beet,prototype,random_balanced,0.15,0.31471617156467135
+Sugar beet,prototype,random_balanced,0.16,0.29233372226156873
+Sugar beet,prototype,random_balanced,0.17,0.2737676842289466
+Sugar beet,prototype,random_balanced,0.18,0.2555238506940316
+Sugar beet,prototype,random_balanced,0.19,0.2401705297401029
+Sugar beet,prototype,random_balanced,0.2,0.22617550668447647
+Sugar beet,prototype,random_balanced,0.21,0.2126899178964723
+Sugar beet,prototype,random_balanced,0.22,0.20063358761184152
+Sugar beet,prototype,random_balanced,0.23,0.1890025832788924
+Sugar beet,prototype,random_balanced,0.24,0.17870324070018984
+Sugar beet,prototype,random_balanced,0.25,0.16961711122403755
+Sugar beet,prototype,random_balanced,0.26,0.16112875465081178
+Sugar beet,prototype,random_balanced,0.27,0.15312328954736576
+Sugar beet,prototype,random_balanced,0.28,0.14545248591585713
+Sugar beet,prototype,random_balanced,0.29,0.13854028284364395
+Sugar beet,prototype,random_balanced,0.3,0.13168188785114876
+Sugar beet,prototype,random_balanced,0.31,0.12491026628730129
+Sugar beet,prototype,random_balanced,0.32,0.11871093219001971
+Sugar beet,prototype,random_balanced,0.33,0.11309591905296668
+Sugar beet,prototype,random_balanced,0.34,0.10759649496142298
+Sugar beet,prototype,random_balanced,0.35,0.1024178815994754
+Sugar beet,prototype,random_balanced,0.36,0.09762966179806909
+Sugar beet,prototype,random_balanced,0.37,0.09305680895279822
+Sugar beet,prototype,random_balanced,0.38,0.08883336086809213
+Sugar beet,prototype,random_balanced,0.39,0.08488080296431277
+Sugar beet,prototype,random_balanced,0.4,0.08116883340729719
+Sugar beet,prototype,random_balanced,0.41,0.07741898969221872
+Sugar beet,prototype,random_balanced,0.42,0.07402873128660237
+Sugar beet,prototype,random_balanced,0.43,0.07054713314842076
+Sugar beet,prototype,random_balanced,0.44,0.06771489696060862
+Sugar beet,prototype,random_balanced,0.45,0.06471669672194791
+Sugar beet,prototype,random_balanced,0.46,0.061643767492519874
+Sugar beet,prototype,random_balanced,0.47,0.05886644224281523
+Sugar beet,prototype,random_balanced,0.48,0.05624843852976524
+Sugar beet,prototype,random_balanced,0.49,0.05395248599813962
+Sugar beet,prototype,random_balanced,0.5,0.05146317003694112
+Sugar beet,prototype,random_balanced,0.51,0.04891583114198239
+Sugar beet,prototype,random_balanced,0.52,0.046711679819616436
+Sugar beet,prototype,random_balanced,0.53,0.04472848593581591
+Sugar beet,prototype,random_balanced,0.54,0.042638881502986004
+Sugar beet,prototype,random_balanced,0.55,0.040658384629839395
+Sugar beet,prototype,random_balanced,0.56,0.0388366647862316
+Sugar beet,prototype,random_balanced,0.57,0.03707249564111692
+Sugar beet,prototype,random_balanced,0.58,0.0353413834946289
+Sugar beet,prototype,random_balanced,0.59,0.03368666682939092
+Sugar beet,prototype,random_balanced,0.6,0.03210411322136464
+Sugar beet,prototype,random_balanced,0.61,0.03051785894200376
+Sugar beet,prototype,random_balanced,0.62,0.029013760489445203
+Sugar beet,prototype,random_balanced,0.63,0.02760828545147287
+Sugar beet,prototype,random_balanced,0.64,0.026291422685387977
+Sugar beet,prototype,random_balanced,0.65,0.024905133476577412
+Sugar beet,prototype,random_balanced,0.66,0.02360146189967116
+Sugar beet,prototype,random_balanced,0.67,0.02233283524991614
+Sugar beet,prototype,random_balanced,0.68,0.021085615213879638
+Sugar beet,prototype,random_balanced,0.69,0.0199012587858467
+Sugar beet,prototype,random_balanced,0.7,0.01871956221825355
+Sugar beet,prototype,random_balanced,0.71,0.01762195711288328
+Sugar beet,prototype,random_balanced,0.72,0.016624637334648806
+Sugar beet,prototype,random_balanced,0.73,0.015594277286277825
+Sugar beet,prototype,random_balanced,0.74,0.014546845127162422
+Sugar beet,prototype,random_balanced,0.75,0.01355850932663294
+Sugar beet,prototype,random_balanced,0.76,0.012704321806511487
+Sugar beet,prototype,random_balanced,0.77,0.011829012362645108
+Sugar beet,prototype,random_balanced,0.78,0.010923750594057147
+Sugar beet,prototype,random_balanced,0.79,0.010128903207638928
+Sugar beet,prototype,random_balanced,0.8,0.009390361383509904
+Sugar beet,prototype,random_balanced,0.81,0.008625508492267953
+Sugar beet,prototype,random_balanced,0.82,0.007935530962350112
+Sugar beet,prototype,random_balanced,0.83,0.007284887910043669
+Sugar beet,prototype,random_balanced,0.84,0.006681627072217866
+Sugar beet,prototype,random_balanced,0.85,0.006019543773193137
+Sugar beet,prototype,random_balanced,0.86,0.005465008178035302
+Sugar beet,prototype,random_balanced,0.87,0.004892109778077858
+Sugar beet,prototype,random_balanced,0.88,0.004375754682640509
+Sugar beet,prototype,random_balanced,0.89,0.0038449831777268573
+Sugar beet,prototype,random_balanced,0.9,0.003412847837902744
+Sugar beet,prototype,random_balanced,0.91,0.002984539851602186
+Sugar beet,prototype,random_balanced,0.92,0.00259307863580327
+Sugar beet,prototype,random_balanced,0.93,0.002209541233195722
+Sugar beet,prototype,random_balanced,0.94,0.001819472094664043
+Sugar beet,prototype,random_balanced,0.95,0.0014162602970062554
+Sugar beet,prototype,random_balanced,0.96,0.001077348976054604
+Sugar beet,prototype,random_balanced,0.97,0.0007541405441953142
+Sugar beet,prototype,random_balanced,0.98,0.00044798634196596687
+Sugar beet,prototype,random_balanced,0.99,0.00020758031036294256
+Sugar beet,prototype,random_balanced,1.0,1.6675549829869851e-12
+Sugar beet,prototype,suggested,0.0,0.9973482516031789
+Sugar beet,prototype,suggested,0.01,0.8950623080262188
+Sugar beet,prototype,suggested,0.02,0.8230697942079069
+Sugar beet,prototype,suggested,0.03,0.752197207257157
+Sugar beet,prototype,suggested,0.04,0.6883703992219286
+Sugar beet,prototype,suggested,0.05,0.634031294648804
+Sugar beet,prototype,suggested,0.06,0.5832015004767123
+Sugar beet,prototype,suggested,0.07,0.5386561645199439
+Sugar beet,prototype,suggested,0.08,0.49743998098948594
+Sugar beet,prototype,suggested,0.09,0.4611675092243523
+Sugar beet,prototype,suggested,0.1,0.4246716382931359
+Sugar beet,prototype,suggested,0.11,0.39134260945620475
+Sugar beet,prototype,suggested,0.12,0.36054525674827154
+Sugar beet,prototype,suggested,0.13,0.3330242328494891
+Sugar beet,prototype,suggested,0.14,0.30753210440151446
+Sugar beet,prototype,suggested,0.15,0.28453354034117107
+Sugar beet,prototype,suggested,0.16,0.26348155539428453
+Sugar beet,prototype,suggested,0.17,0.24436096316420697
+Sugar beet,prototype,suggested,0.18,0.2282215563964548
+Sugar beet,prototype,suggested,0.19,0.2122061355728152
+Sugar beet,prototype,suggested,0.2,0.19695519515500537
+Sugar beet,prototype,suggested,0.21,0.18440539235609
+Sugar beet,prototype,suggested,0.22,0.17230480095026357
+Sugar beet,prototype,suggested,0.23,0.16126039303298556
+Sugar beet,prototype,suggested,0.24,0.15096628674000245
+Sugar beet,prototype,suggested,0.25,0.14150097445334342
+Sugar beet,prototype,suggested,0.26,0.13319482971380725
+Sugar beet,prototype,suggested,0.27,0.12555644074493388
+Sugar beet,prototype,suggested,0.28,0.118245489799227
+Sugar beet,prototype,suggested,0.29,0.11179390796656086
+Sugar beet,prototype,suggested,0.3,0.1058437497625404
+Sugar beet,prototype,suggested,0.31,0.10037562386522347
+Sugar beet,prototype,suggested,0.32,0.09527622012550029
+Sugar beet,prototype,suggested,0.33,0.09062417966724243
+Sugar beet,prototype,suggested,0.34,0.0860512376774687
+Sugar beet,prototype,suggested,0.35,0.08186030202098304
+Sugar beet,prototype,suggested,0.36,0.0778982079170677
+Sugar beet,prototype,suggested,0.37,0.07440783124046624
+Sugar beet,prototype,suggested,0.38,0.07104890126722341
+Sugar beet,prototype,suggested,0.39,0.06807854965343674
+Sugar beet,prototype,suggested,0.4,0.06503468896766129
+Sugar beet,prototype,suggested,0.41,0.06223509494538593
+Sugar beet,prototype,suggested,0.42,0.059533524752653506
+Sugar beet,prototype,suggested,0.43,0.057069544649668735
+Sugar beet,prototype,suggested,0.44,0.054769146486700615
+Sugar beet,prototype,suggested,0.45,0.052397865719824965
+Sugar beet,prototype,suggested,0.46,0.050084132153649374
+Sugar beet,prototype,suggested,0.47,0.04813282866169477
+Sugar beet,prototype,suggested,0.48,0.04633570756998473
+Sugar beet,prototype,suggested,0.49,0.04450952533480523
+Sugar beet,prototype,suggested,0.5,0.04280027493334915
+Sugar beet,prototype,suggested,0.51,0.041001548416893185
+Sugar beet,prototype,suggested,0.52,0.03937113779325385
+Sugar beet,prototype,suggested,0.53,0.0378742624613253
+Sugar beet,prototype,suggested,0.54,0.036321145262055765
+Sugar beet,prototype,suggested,0.55,0.03483019206456439
+Sugar beet,prototype,suggested,0.56,0.03358202381264863
+Sugar beet,prototype,suggested,0.57,0.03219992005242234
+Sugar beet,prototype,suggested,0.58,0.03092523680427761
+Sugar beet,prototype,suggested,0.59,0.029734711644718748
+Sugar beet,prototype,suggested,0.6,0.028669371672408683
+Sugar beet,prototype,suggested,0.61,0.027537959029808268
+Sugar beet,prototype,suggested,0.62,0.026477305201551005
+Sugar beet,prototype,suggested,0.63,0.025416828424547955
+Sugar beet,prototype,suggested,0.64,0.024465051875421473
+Sugar beet,prototype,suggested,0.65,0.023510883932421178
+Sugar beet,prototype,suggested,0.66,0.022579154780746125
+Sugar beet,prototype,suggested,0.67,0.021736609272503093
+Sugar beet,prototype,suggested,0.68,0.020888910464521793
+Sugar beet,prototype,suggested,0.69,0.020070161548485732
+Sugar beet,prototype,suggested,0.7,0.01926054718541248
+Sugar beet,prototype,suggested,0.71,0.018498790593774884
+Sugar beet,prototype,suggested,0.72,0.01769787571596315
+Sugar beet,prototype,suggested,0.73,0.016973642494386265
+Sugar beet,prototype,suggested,0.74,0.016223067293642535
+Sugar beet,prototype,suggested,0.75,0.015474092255841088
+Sugar beet,prototype,suggested,0.76,0.014773134925110343
+Sugar beet,prototype,suggested,0.77,0.014045184045846315
+Sugar beet,prototype,suggested,0.78,0.013322259703566819
+Sugar beet,prototype,suggested,0.79,0.012742581140208209
+Sugar beet,prototype,suggested,0.8,0.012077143559681591
+Sugar beet,prototype,suggested,0.81,0.011456796391840829
+Sugar beet,prototype,suggested,0.82,0.010752207867323449
+Sugar beet,prototype,suggested,0.83,0.010105461272489347
+Sugar beet,prototype,suggested,0.84,0.009513813553899464
+Sugar beet,prototype,suggested,0.85,0.008902486806781296
+Sugar beet,prototype,suggested,0.86,0.008267683978594897
+Sugar beet,prototype,suggested,0.87,0.0076816398233467975
+Sugar beet,prototype,suggested,0.88,0.007074481818743483
+Sugar beet,prototype,suggested,0.89,0.006478970046312038
+Sugar beet,prototype,suggested,0.9,0.005876812023741129
+Sugar beet,prototype,suggested,0.91,0.005295637203818981
+Sugar beet,prototype,suggested,0.92,0.0047318005443112154
+Sugar beet,prototype,suggested,0.93,0.004212527260808563
+Sugar beet,prototype,suggested,0.94,0.0036920638915852733
+Sugar beet,prototype,suggested,0.95,0.0032122755278998216
+Sugar beet,prototype,suggested,0.96,0.002689129277824498
+Sugar beet,prototype,suggested,0.97,0.0022133053499709954
+Sugar beet,prototype,suggested,0.98,0.001726896164176761
+Sugar beet,prototype,suggested,0.99,0.0011405234065328118
+Sugar beet,prototype,suggested,1.0,1.45042212924551e-05
+Sugar beet,prototype,random,0.0,0.9998039786780725
+Sugar beet,prototype,random,0.01,0.9437643181862935
+Sugar beet,prototype,random,0.02,0.8926956585779131
+Sugar beet,prototype,random,0.03,0.8437002075455938
+Sugar beet,prototype,random,0.04,0.7940477644976838
+Sugar beet,prototype,random,0.05,0.7468611064045585
+Sugar beet,prototype,random,0.06,0.7041631489000537
+Sugar beet,prototype,random,0.07,0.6639158142869164
+Sugar beet,prototype,random,0.08,0.6260888300506722
+Sugar beet,prototype,random,0.09,0.5905719691596165
+Sugar beet,prototype,random,0.1,0.5585514264566992
+Sugar beet,prototype,random,0.11,0.5273276354172293
+Sugar beet,prototype,random,0.12,0.4979736646166405
+Sugar beet,prototype,random,0.13,0.4692002635745147
+Sugar beet,prototype,random,0.14,0.44056779887738373
+Sugar beet,prototype,random,0.15,0.41612594367979405
+Sugar beet,prototype,random,0.16,0.3925550865606745
+Sugar beet,prototype,random,0.17,0.3706450456124838
+Sugar beet,prototype,random,0.18,0.3495349329334244
+Sugar beet,prototype,random,0.19,0.32845152114621656
+Sugar beet,prototype,random,0.2,0.30891260508108354
+Sugar beet,prototype,random,0.21,0.2913073316278769
+Sugar beet,prototype,random,0.22,0.2751029708276823
+Sugar beet,prototype,random,0.23,0.2590995281367636
+Sugar beet,prototype,random,0.24,0.2448980554098651
+Sugar beet,prototype,random,0.25,0.2314293220223707
+Sugar beet,prototype,random,0.26,0.2190171492288926
+Sugar beet,prototype,random,0.27,0.20708673725005533
+Sugar beet,prototype,random,0.28,0.1962618425741458
+Sugar beet,prototype,random,0.29,0.18549571269578102
+Sugar beet,prototype,random,0.3,0.175350057119959
+Sugar beet,prototype,random,0.31,0.1658790647170093
+Sugar beet,prototype,random,0.32,0.15708014323216823
+Sugar beet,prototype,random,0.33,0.1490539174542147
+Sugar beet,prototype,random,0.34,0.14147141856070267
+Sugar beet,prototype,random,0.35,0.13371802159840696
+Sugar beet,prototype,random,0.36,0.12702256501595754
+Sugar beet,prototype,random,0.37,0.12032239607288886
+Sugar beet,prototype,random,0.38,0.11438485655360786
+Sugar beet,prototype,random,0.39,0.10840821555784208
+Sugar beet,prototype,random,0.4,0.10296685617603485
+Sugar beet,prototype,random,0.41,0.09799469993218657
+Sugar beet,prototype,random,0.42,0.09298975859739811
+Sugar beet,prototype,random,0.43,0.08849709612795631
+Sugar beet,prototype,random,0.44,0.08395974040992482
+Sugar beet,prototype,random,0.45,0.07956031166283928
+Sugar beet,prototype,random,0.46,0.07578200329180929
+Sugar beet,prototype,random,0.47,0.07196399591052205
+Sugar beet,prototype,random,0.48,0.06830158213636106
+Sugar beet,prototype,random,0.49,0.06508037139735251
+Sugar beet,prototype,random,0.5,0.06208394518033378
+Sugar beet,prototype,random,0.51,0.059017848320931376
+Sugar beet,prototype,random,0.52,0.05624089501529561
+Sugar beet,prototype,random,0.53,0.05367392833476048
+Sugar beet,prototype,random,0.54,0.05110341009234842
+Sugar beet,prototype,random,0.55,0.048615257877093976
+Sugar beet,prototype,random,0.56,0.04636085479735619
+Sugar beet,prototype,random,0.57,0.04423559639723984
+Sugar beet,prototype,random,0.58,0.04216290116913268
+Sugar beet,prototype,random,0.59,0.040150651159266526
+Sugar beet,prototype,random,0.6,0.038272161045864506
+Sugar beet,prototype,random,0.61,0.03651477375115264
+Sugar beet,prototype,random,0.62,0.03470333589323138
+Sugar beet,prototype,random,0.63,0.03294199593194891
+Sugar beet,prototype,random,0.64,0.03140229776250514
+Sugar beet,prototype,random,0.65,0.02985493697468422
+Sugar beet,prototype,random,0.66,0.02838120192015836
+Sugar beet,prototype,random,0.67,0.026951989941177534
+Sugar beet,prototype,random,0.68,0.02554911230319834
+Sugar beet,prototype,random,0.69,0.024113441430475335
+Sugar beet,prototype,random,0.7,0.02283943964219115
+Sugar beet,prototype,random,0.71,0.021665432638977578
+Sugar beet,prototype,random,0.72,0.020471706337152895
+Sugar beet,prototype,random,0.73,0.01927373653234421
+Sugar beet,prototype,random,0.74,0.018248242904696288
+Sugar beet,prototype,random,0.75,0.01716503964949978
+Sugar beet,prototype,random,0.76,0.016143207603930843
+Sugar beet,prototype,random,0.77,0.015078036137242123
+Sugar beet,prototype,random,0.78,0.014052802829007005
+Sugar beet,prototype,random,0.79,0.01311782708792375
+Sugar beet,prototype,random,0.8,0.012218410279943526
+Sugar beet,prototype,random,0.81,0.01135072994207531
+Sugar beet,prototype,random,0.82,0.010535480675281539
+Sugar beet,prototype,random,0.83,0.00963123333526028
+Sugar beet,prototype,random,0.84,0.008796641942847239
+Sugar beet,prototype,random,0.85,0.008089620284881138
+Sugar beet,prototype,random,0.86,0.007391545758941076
+Sugar beet,prototype,random,0.87,0.006665750180076091
+Sugar beet,prototype,random,0.88,0.005907306064939166
+Sugar beet,prototype,random,0.89,0.005225176322588343
+Sugar beet,prototype,random,0.9,0.00457733804690863
+Sugar beet,prototype,random,0.91,0.00395585638927809
+Sugar beet,prototype,random,0.92,0.0034272890224144037
+Sugar beet,prototype,random,0.93,0.0028700966574586317
+Sugar beet,prototype,random,0.94,0.002365294040167165
+Sugar beet,prototype,random,0.95,0.0018869300074727535
+Sugar beet,prototype,random,0.96,0.0014520585445988443
+Sugar beet,prototype,random,0.97,0.0010078525018974993
+Sugar beet,prototype,random,0.98,0.0006188599214829171
+Sugar beet,prototype,random,0.99,0.0002890205202881191
+Sugar beet,prototype,random,1.0,1.7261747586871934e-12

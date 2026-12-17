@@ -195,6 +195,160 @@ For the 'needs scanning' strategy: how many plants the farmer would look at befo
 | class average | Sugar beet | crop | 26 [24, 31] | 75.5 | 190 |
 | class average | Sugar beet | weed | 1 [1, 1] | 1.0 | 1 |
 
+### Follow-up: moving the crop/weed cut-off
+
+`scripts/run_cutoff.py` · commit `12a5a84ca4dd` · 2026-12-17T22:59:32+00:00 · embeddings `c42032d5389b`
+
+The same trials as above on new seeds, scored after 10 added tags at three cut-offs. 'Moved to match crop-kill': each strategy's cut-off is set so that its crop-kill equals that of 'a crop, then a random weed' at zero. Cut-offs are chosen on 300 calibration trials (seed 1010) using true species, and reported on 300 other trials (seed 1111). The cut-off value is a difference in cosine similarity.
+
+| classifier | crop | strategy | cut-off | cut-off value | trials | crop-kill | weed-miss |
+|---|---|---|---|---|---|---|---|
+| nearest tag | Maize | a crop, then the least-sure plant | zero (as above) | +0.000 | 300 | 12.3% [11.4%, 13.2%] | 16.9% [15.7%, 18.2%] |
+| nearest tag | Maize | a crop, then the least-sure plant | moved for best balanced accuracy | +0.018 | 300 | 15.8% [14.8%, 16.9%] | 12.6% [11.6%, 13.7%] |
+| nearest tag | Maize | a crop, then the least-sure plant | moved to match crop-kill | +0.001 | 300 | 12.5% [11.6%, 13.5%] | 16.5% [15.4%, 17.8%] |
+| nearest tag | Maize | random plant every time | zero (as above) | +0.000 | 300 | 38.3% [36.4%, 40.3%] | 5.2% [4.7%, 5.8%] |
+| nearest tag | Maize | random plant every time | moved for best balanced accuracy | -0.046 | 300 | 28.9% [26.9%, 30.9%] | 11.9% [10.9%, 13.0%] |
+| nearest tag | Maize | random plant every time | moved to match crop-kill | -0.192 | 300 | 12.0% [10.4%, 13.6%] | 52.8% [50.3%, 55.2%] |
+| nearest tag | Maize | a crop, then a random weed | zero (as above) | +0.000 | 300 | 11.5% [10.7%, 12.3%] | 20.5% [19.2%, 21.8%] |
+| nearest tag | Maize | a crop, then a random weed | moved for best balanced accuracy | +0.025 | 300 | 16.2% [15.3%, 17.2%] | 13.9% [12.9%, 15.0%] |
+| nearest tag | Maize | a crop, then a random weed | moved to match crop-kill | +0.000 | 300 | 11.5% [10.7%, 12.3%] | 20.5% [19.3%, 21.8%] |
+| nearest tag | Maize | least-sure plant every time | zero (as above) | +0.000 | 300 | 34.7% [33.1%, 36.3%] | 3.0% [2.6%, 3.5%] |
+| nearest tag | Maize | least-sure plant every time | moved for best balanced accuracy | -0.039 | 300 | 24.2% [22.6%, 25.9%] | 8.6% [7.8%, 9.5%] |
+| nearest tag | Maize | least-sure plant every time | moved to match crop-kill | -0.111 | 300 | 11.8% [10.3%, 13.2%] | 34.7% [32.9%, 36.6%] |
+| nearest tag | Maize | least-sure crop, then least-sure weed (needs scanning) | zero (as above) | +0.000 | 300 | 7.2% [6.6%, 7.8%] | 24.1% [22.7%, 25.4%] |
+| nearest tag | Maize | least-sure crop, then least-sure weed (needs scanning) | moved for best balanced accuracy | +0.034 | 300 | 14.1% [13.2%, 14.9%] | 13.4% [12.3%, 14.5%] |
+| nearest tag | Maize | least-sure crop, then least-sure weed (needs scanning) | moved to match crop-kill | +0.030 | 300 | 13.0% [12.2%, 13.8%] | 14.4% [13.3%, 15.6%] |
+| nearest tag | Common wheat | a crop, then the least-sure plant | zero (as above) | +0.000 | 300 | 13.7% [12.5%, 14.8%] | 32.4% [31.2%, 33.6%] |
+| nearest tag | Common wheat | a crop, then the least-sure plant | moved for best balanced accuracy | +0.013 | 300 | 17.0% [15.7%, 18.3%] | 28.1% [26.9%, 29.3%] |
+| nearest tag | Common wheat | a crop, then the least-sure plant | moved to match crop-kill | +0.003 | 300 | 14.5% [13.3%, 15.8%] | 31.2% [30.1%, 32.4%] |
+| nearest tag | Common wheat | random plant every time | zero (as above) | +0.000 | 300 | 47.8% [45.7%, 49.9%] | 12.2% [11.4%, 12.9%] |
+| nearest tag | Common wheat | random plant every time | moved for best balanced accuracy | -0.042 | 300 | 33.2% [31.0%, 35.3%] | 23.0% [21.9%, 24.1%] |
+| nearest tag | Common wheat | random plant every time | moved to match crop-kill | -0.124 | 300 | 15.2% [13.4%, 16.9%] | 50.8% [49.1%, 52.4%] |
+| nearest tag | Common wheat | a crop, then a random weed | zero (as above) | +0.000 | 300 | 14.0% [12.8%, 15.2%] | 33.3% [32.3%, 34.4%] |
+| nearest tag | Common wheat | a crop, then a random weed | moved for best balanced accuracy | +0.015 | 300 | 18.3% [17.0%, 19.6%] | 27.9% [26.8%, 28.9%] |
+| nearest tag | Common wheat | a crop, then a random weed | moved to match crop-kill | +0.000 | 300 | 14.0% [12.8%, 15.1%] | 33.3% [32.3%, 34.4%] |
+| nearest tag | Common wheat | least-sure plant every time | zero (as above) | +0.000 | 300 | 51.6% [49.5%, 53.7%] | 8.5% [7.9%, 9.3%] |
+| nearest tag | Common wheat | least-sure plant every time | moved for best balanced accuracy | -0.047 | 300 | 33.0% [30.9%, 35.1%] | 20.7% [19.6%, 21.9%] |
+| nearest tag | Common wheat | least-sure plant every time | moved to match crop-kill | -0.115 | 300 | 14.7% [13.2%, 16.3%] | 50.4% [48.7%, 52.1%] |
+| nearest tag | Common wheat | least-sure crop, then least-sure weed (needs scanning) | zero (as above) | +0.000 | 300 | 8.8% [7.9%, 9.7%] | 34.4% [33.3%, 35.5%] |
+| nearest tag | Common wheat | least-sure crop, then least-sure weed (needs scanning) | moved for best balanced accuracy | +0.016 | 300 | 13.0% [11.9%, 14.2%] | 28.6% [27.5%, 29.7%] |
+| nearest tag | Common wheat | least-sure crop, then least-sure weed (needs scanning) | moved to match crop-kill | +0.022 | 300 | 14.9% [13.7%, 16.1%] | 26.4% [25.4%, 27.5%] |
+| nearest tag | Sugar beet | a crop, then the least-sure plant | zero (as above) | +0.000 | 300 | 6.9% [6.2%, 7.6%] | 43.1% [41.4%, 44.8%] |
+| nearest tag | Sugar beet | a crop, then the least-sure plant | moved for best balanced accuracy | +0.058 | 300 | 18.8% [17.6%, 20.1%] | 23.5% [22.1%, 25.1%] |
+| nearest tag | Sugar beet | a crop, then the least-sure plant | moved to match crop-kill | +0.004 | 300 | 7.4% [6.8%, 8.1%] | 41.5% [39.9%, 43.2%] |
+| nearest tag | Sugar beet | random plant every time | zero (as above) | +0.000 | 300 | 23.1% [21.6%, 24.7%] | 17.7% [16.6%, 18.8%] |
+| nearest tag | Sugar beet | random plant every time | moved for best balanced accuracy | +0.001 | 300 | 23.5% [22.0%, 25.0%] | 17.3% [16.3%, 18.5%] |
+| nearest tag | Sugar beet | random plant every time | moved to match crop-kill | -0.116 | 300 | 6.8% [5.9%, 7.7%] | 55.9% [53.8%, 57.9%] |
+| nearest tag | Sugar beet | a crop, then a random weed | zero (as above) | +0.000 | 300 | 7.2% [6.6%, 7.9%] | 41.2% [39.9%, 42.7%] |
+| nearest tag | Sugar beet | a crop, then a random weed | moved for best balanced accuracy | +0.052 | 300 | 17.7% [16.7%, 18.7%] | 21.9% [20.7%, 23.0%] |
+| nearest tag | Sugar beet | a crop, then a random weed | moved to match crop-kill | +0.000 | 300 | 7.2% [6.6%, 7.8%] | 41.2% [39.9%, 42.5%] |
+| nearest tag | Sugar beet | least-sure plant every time | zero (as above) | +0.000 | 300 | 22.0% [20.6%, 23.6%] | 15.3% [14.1%, 16.6%] |
+| nearest tag | Sugar beet | least-sure plant every time | moved for best balanced accuracy | -0.005 | 300 | 20.7% [19.3%, 22.2%] | 16.5% [15.2%, 17.9%] |
+| nearest tag | Sugar beet | least-sure plant every time | moved to match crop-kill | -0.076 | 300 | 8.4% [7.4%, 9.5%] | 41.8% [39.8%, 43.8%] |
+| nearest tag | Sugar beet | least-sure crop, then least-sure weed (needs scanning) | zero (as above) | +0.000 | 300 | 2.4% [2.1%, 2.7%] | 55.6% [54.4%, 56.8%] |
+| nearest tag | Sugar beet | least-sure crop, then least-sure weed (needs scanning) | moved for best balanced accuracy | +0.062 | 300 | 16.2% [15.0%, 17.5%] | 28.3% [26.8%, 29.7%] |
+| nearest tag | Sugar beet | least-sure crop, then least-sure weed (needs scanning) | moved to match crop-kill | +0.033 | 300 | 7.1% [6.4%, 7.8%] | 40.6% [39.2%, 42.0%] |
+| class average | Maize | a crop, then the least-sure plant | zero (as above) | +0.000 | 300 | 19.9% [18.6%, 21.1%] | 7.8% [7.0%, 8.8%] |
+| class average | Maize | a crop, then the least-sure plant | moved for best balanced accuracy | -0.013 | 300 | 16.9% [15.6%, 18.1%] | 10.4% [9.3%, 11.4%] |
+| class average | Maize | a crop, then the least-sure plant | moved to match crop-kill | +0.011 | 300 | 23.0% [21.7%, 24.3%] | 6.1% [5.3%, 6.9%] |
+| class average | Maize | random plant every time | zero (as above) | +0.000 | 300 | 38.7% [36.9%, 40.5%] | 7.0% [6.4%, 7.6%] |
+| class average | Maize | random plant every time | moved for best balanced accuracy | -0.039 | 300 | 31.3% [29.5%, 33.3%] | 13.0% [12.0%, 14.1%] |
+| class average | Maize | random plant every time | moved to match crop-kill | -0.094 | 300 | 22.1% [20.2%, 24.0%] | 27.3% [25.5%, 29.2%] |
+| class average | Maize | a crop, then a random weed | zero (as above) | +0.000 | 300 | 21.6% [20.2%, 23.1%] | 13.6% [12.5%, 14.7%] |
+| class average | Maize | a crop, then a random weed | moved for best balanced accuracy | +0.004 | 300 | 22.4% [20.9%, 23.8%] | 12.8% [11.7%, 13.9%] |
+| class average | Maize | a crop, then a random weed | moved to match crop-kill | +0.000 | 300 | 21.6% [20.1%, 23.0%] | 13.6% [12.5%, 14.7%] |
+| class average | Maize | least-sure plant every time | zero (as above) | +0.000 | 300 | 30.4% [28.7%, 32.0%] | 2.5% [2.1%, 2.9%] |
+| class average | Maize | least-sure plant every time | moved for best balanced accuracy | -0.034 | 300 | 18.6% [16.9%, 20.3%] | 8.1% [7.3%, 9.0%] |
+| class average | Maize | least-sure plant every time | moved to match crop-kill | -0.026 | 300 | 21.2% [19.5%, 22.9%] | 6.2% [5.5%, 6.9%] |
+| class average | Maize | least-sure crop, then least-sure weed (needs scanning) | zero (as above) | +0.000 | 300 | 8.7% [7.9%, 9.5%] | 15.0% [13.5%, 16.6%] |
+| class average | Maize | least-sure crop, then least-sure weed (needs scanning) | moved for best balanced accuracy | +0.016 | 300 | 13.0% [11.9%, 14.1%] | 10.0% [8.8%, 11.4%] |
+| class average | Maize | least-sure crop, then least-sure weed (needs scanning) | moved to match crop-kill | +0.042 | 300 | 23.6% [22.1%, 25.1%] | 4.8% [3.9%, 5.8%] |
+| class average | Common wheat | a crop, then the least-sure plant | zero (as above) | +0.000 | 300 | 18.8% [17.3%, 20.3%] | 25.3% [24.0%, 26.5%] |
+| class average | Common wheat | a crop, then the least-sure plant | moved for best balanced accuracy | -0.000 | 300 | 18.8% [17.2%, 20.2%] | 25.3% [24.2%, 26.6%] |
+| class average | Common wheat | a crop, then the least-sure plant | moved to match crop-kill | -0.015 | 300 | 14.0% [12.7%, 15.3%] | 30.5% [29.2%, 31.8%] |
+| class average | Common wheat | random plant every time | zero (as above) | +0.000 | 300 | 38.8% [36.5%, 41.0%] | 17.9% [16.9%, 18.9%] |
+| class average | Common wheat | random plant every time | moved for best balanced accuracy | -0.032 | 300 | 28.1% [25.8%, 30.5%] | 26.4% [25.1%, 27.5%] |
+| class average | Common wheat | random plant every time | moved to match crop-kill | -0.094 | 300 | 13.7% [11.7%, 15.6%] | 47.0% [45.4%, 48.6%] |
+| class average | Common wheat | a crop, then a random weed | zero (as above) | +0.000 | 300 | 15.3% [13.8%, 16.8%] | 30.8% [29.5%, 32.0%] |
+| class average | Common wheat | a crop, then a random weed | moved for best balanced accuracy | +0.019 | 300 | 21.2% [19.5%, 23.0%] | 24.6% [23.4%, 25.8%] |
+| class average | Common wheat | a crop, then a random weed | moved to match crop-kill | +0.000 | 300 | 15.3% [13.6%, 16.7%] | 30.8% [29.6%, 32.1%] |
+| class average | Common wheat | least-sure plant every time | zero (as above) | +0.000 | 300 | 50.4% [48.1%, 52.8%] | 8.7% [8.0%, 9.4%] |
+| class average | Common wheat | least-sure plant every time | moved for best balanced accuracy | -0.041 | 300 | 27.3% [24.8%, 29.7%] | 22.9% [21.6%, 24.2%] |
+| class average | Common wheat | least-sure plant every time | moved to match crop-kill | -0.073 | 300 | 14.7% [12.8%, 16.7%] | 41.4% [39.4%, 43.2%] |
+| class average | Common wheat | least-sure crop, then least-sure weed (needs scanning) | zero (as above) | +0.000 | 300 | 8.6% [7.3%, 10.0%] | 29.0% [27.7%, 30.2%] |
+| class average | Common wheat | least-sure crop, then least-sure weed (needs scanning) | moved for best balanced accuracy | +0.010 | 300 | 12.1% [10.5%, 13.8%] | 24.8% [23.6%, 26.1%] |
+| class average | Common wheat | least-sure crop, then least-sure weed (needs scanning) | moved to match crop-kill | +0.020 | 300 | 16.6% [14.8%, 18.4%] | 21.1% [19.9%, 22.4%] |
+| class average | Sugar beet | a crop, then the least-sure plant | zero (as above) | +0.000 | 300 | 14.9% [14.1%, 15.9%] | 28.0% [26.4%, 29.7%] |
+| class average | Sugar beet | a crop, then the least-sure plant | moved for best balanced accuracy | +0.030 | 300 | 22.0% [20.9%, 23.1%] | 19.0% [17.6%, 20.6%] |
+| class average | Sugar beet | a crop, then the least-sure plant | moved to match crop-kill | -0.004 | 300 | 14.2% [13.4%, 15.1%] | 29.3% [27.6%, 30.9%] |
+| class average | Sugar beet | random plant every time | zero (as above) | +0.000 | 300 | 28.3% [26.6%, 30.1%] | 19.3% [18.3%, 20.2%] |
+| class average | Sugar beet | random plant every time | moved for best balanced accuracy | +0.006 | 300 | 29.8% [28.0%, 31.5%] | 17.7% [16.8%, 18.7%] |
+| class average | Sugar beet | random plant every time | moved to match crop-kill | -0.059 | 300 | 15.9% [14.5%, 17.3%] | 39.4% [37.6%, 41.1%] |
+| class average | Sugar beet | a crop, then a random weed | zero (as above) | +0.000 | 300 | 15.1% [14.2%, 16.0%] | 31.2% [29.9%, 32.6%] |
+| class average | Sugar beet | a crop, then a random weed | moved for best balanced accuracy | +0.039 | 300 | 23.0% [21.9%, 24.1%] | 19.0% [17.8%, 20.2%] |
+| class average | Sugar beet | a crop, then a random weed | moved to match crop-kill | +0.000 | 300 | 15.1% [14.2%, 16.0%] | 31.2% [29.8%, 32.6%] |
+| class average | Sugar beet | least-sure plant every time | zero (as above) | +0.000 | 300 | 28.4% [26.6%, 30.1%] | 11.6% [10.6%, 12.7%] |
+| class average | Sugar beet | least-sure plant every time | moved for best balanced accuracy | -0.014 | 300 | 23.4% [21.8%, 25.0%] | 15.8% [14.5%, 17.0%] |
+| class average | Sugar beet | least-sure plant every time | moved to match crop-kill | -0.042 | 300 | 15.0% [13.6%, 16.4%] | 28.5% [26.7%, 30.2%] |
+| class average | Sugar beet | least-sure crop, then least-sure weed (needs scanning) | zero (as above) | +0.000 | 300 | 6.1% [5.5%, 6.8%] | 45.3% [43.5%, 47.1%] |
+| class average | Sugar beet | least-sure crop, then least-sure weed (needs scanning) | moved for best balanced accuracy | +0.039 | 300 | 16.9% [15.7%, 18.2%] | 24.9% [23.2%, 26.6%] |
+| class average | Sugar beet | least-sure crop, then least-sure weed (needs scanning) | moved to match crop-kill | +0.034 | 300 | 15.1% [13.9%, 16.3%] | 27.0% [25.3%, 28.8%] |
+
+#### Paired differences at the moved cut-offs (same trial, same starting tags)
+
+Each strategy minus 'a crop, then a random weed', in percentage points (negative = fewer errors).
+
+| classifier | cut-off | crop | strategy | crop-kill | weed-miss |
+|---|---|---|---|---|---|
+| nearest tag | moved to match crop-kill | Maize | least-sure crop, then least-sure weed (needs scanning) | +1.5 [+0.5, +2.5] | -6.1 [-7.6, -4.5] |
+| nearest tag | moved to match crop-kill | Maize | a crop, then the least-sure plant | +1.0 [-0.0, +2.0] | -4.0 [-5.5, -2.5] |
+| nearest tag | moved to match crop-kill | Maize | least-sure plant every time | +0.3 [-1.1, +1.8] | +14.2 [+12.3, +16.1] |
+| nearest tag | moved to match crop-kill | Maize | random plant every time | +0.5 [-1.0, +2.1] | +32.3 [+29.9, +34.9] |
+| nearest tag | moved to match crop-kill | Common wheat | least-sure crop, then least-sure weed (needs scanning) | +0.9 [-0.6, +2.5] | -6.9 [-8.2, -5.5] |
+| nearest tag | moved to match crop-kill | Common wheat | a crop, then the least-sure plant | +0.5 [-1.0, +2.0] | -2.1 [-3.4, -0.8] |
+| nearest tag | moved to match crop-kill | Common wheat | least-sure plant every time | +0.8 [-0.9, +2.5] | +17.0 [+15.2, +18.9] |
+| nearest tag | moved to match crop-kill | Common wheat | random plant every time | +1.2 [-0.6, +3.0] | +17.5 [+15.7, +19.3] |
+| nearest tag | moved to match crop-kill | Sugar beet | least-sure crop, then least-sure weed (needs scanning) | -0.1 [-1.1, +0.7] | -0.6 [-2.4, +1.1] |
+| nearest tag | moved to match crop-kill | Sugar beet | a crop, then the least-sure plant | +0.2 [-0.6, +1.0] | +0.3 [-1.5, +2.0] |
+| nearest tag | moved to match crop-kill | Sugar beet | least-sure plant every time | +1.1 [+0.1, +2.3] | +0.6 [-1.6, +2.6] |
+| nearest tag | moved to match crop-kill | Sugar beet | random plant every time | -0.4 [-1.4, +0.6] | +14.7 [+12.4, +17.0] |
+| nearest tag | moved for best balanced accuracy | Maize | least-sure crop, then least-sure weed (needs scanning) | -2.2 [-3.3, -1.0] | -0.5 [-1.9, +0.8] |
+| nearest tag | moved for best balanced accuracy | Maize | a crop, then the least-sure plant | -0.4 [-1.6, +0.8] | -1.3 [-2.7, -0.1] |
+| nearest tag | moved for best balanced accuracy | Maize | least-sure plant every time | +8.0 [+6.3, +9.7] | -5.3 [-6.5, -4.2] |
+| nearest tag | moved for best balanced accuracy | Maize | random plant every time | +12.7 [+10.8, +14.8] | -2.0 [-3.3, -0.7] |
+| nearest tag | moved for best balanced accuracy | Common wheat | least-sure crop, then least-sure weed (needs scanning) | -5.3 [-6.8, -3.7] | +0.7 [-0.7, +2.1] |
+| nearest tag | moved for best balanced accuracy | Common wheat | a crop, then the least-sure plant | -1.3 [-2.9, +0.4] | +0.2 [-1.1, +1.6] |
+| nearest tag | moved for best balanced accuracy | Common wheat | least-sure plant every time | +14.7 [+12.6, +16.8] | -7.1 [-8.5, -5.7] |
+| nearest tag | moved for best balanced accuracy | Common wheat | random plant every time | +14.9 [+12.7, +17.1] | -4.9 [-6.1, -3.6] |
+| nearest tag | moved for best balanced accuracy | Sugar beet | least-sure crop, then least-sure weed (needs scanning) | -1.5 [-2.9, -0.3] | +6.4 [+4.8, +8.0] |
+| nearest tag | moved for best balanced accuracy | Sugar beet | a crop, then the least-sure plant | +1.1 [-0.2, +2.3] | +1.7 [+0.1, +3.3] |
+| nearest tag | moved for best balanced accuracy | Sugar beet | least-sure plant every time | +3.0 [+1.4, +4.7] | -5.3 [-7.0, -3.7] |
+| nearest tag | moved for best balanced accuracy | Sugar beet | random plant every time | +5.8 [+4.2, +7.6] | -4.5 [-6.0, -3.1] |
+| class average | moved to match crop-kill | Maize | least-sure crop, then least-sure weed (needs scanning) | +2.1 [+0.1, +4.0] | -8.8 [-10.2, -7.4] |
+| class average | moved to match crop-kill | Maize | a crop, then the least-sure plant | +1.4 [-0.4, +3.3] | -7.5 [-8.7, -6.3] |
+| class average | moved to match crop-kill | Maize | least-sure plant every time | -0.4 [-2.3, +1.6] | -7.4 [-8.7, -6.1] |
+| class average | moved to match crop-kill | Maize | random plant every time | +0.5 [-1.9, +2.8] | +13.7 [+11.8, +15.6] |
+| class average | moved to match crop-kill | Common wheat | least-sure crop, then least-sure weed (needs scanning) | +1.3 [-0.8, +3.4] | -9.6 [-11.0, -8.3] |
+| class average | moved to match crop-kill | Common wheat | a crop, then the least-sure plant | -1.2 [-3.1, +0.6] | -0.3 [-1.8, +1.3] |
+| class average | moved to match crop-kill | Common wheat | least-sure plant every time | -0.5 [-2.9, +1.8] | +10.6 [+8.2, +12.9] |
+| class average | moved to match crop-kill | Common wheat | random plant every time | -1.5 [-3.8, +0.8] | +16.2 [+14.2, +18.3] |
+| class average | moved to match crop-kill | Sugar beet | least-sure crop, then least-sure weed (needs scanning) | -0.0 [-1.4, +1.4] | -4.2 [-6.3, -2.3] |
+| class average | moved to match crop-kill | Sugar beet | a crop, then the least-sure plant | -0.9 [-1.9, +0.3] | -2.0 [-3.9, -0.1] |
+| class average | moved to match crop-kill | Sugar beet | least-sure plant every time | -0.1 [-1.7, +1.4] | -2.8 [-4.6, -0.9] |
+| class average | moved to match crop-kill | Sugar beet | random plant every time | +0.8 [-0.7, +2.4] | +8.2 [+6.1, +10.1] |
+| class average | moved for best balanced accuracy | Maize | least-sure crop, then least-sure weed (needs scanning) | -9.4 [-11.0, -7.7] | -2.8 [-4.4, -1.1] |
+| class average | moved for best balanced accuracy | Maize | a crop, then the least-sure plant | -5.5 [-7.4, -3.7] | -2.4 [-3.8, -1.0] |
+| class average | moved for best balanced accuracy | Maize | least-sure plant every time | -3.8 [-5.8, -1.8] | -4.6 [-5.9, -3.3] |
+| class average | moved for best balanced accuracy | Maize | random plant every time | +8.9 [+6.5, +11.2] | +0.3 [-1.0, +1.5] |
+| class average | moved for best balanced accuracy | Common wheat | least-sure crop, then least-sure weed (needs scanning) | -9.1 [-11.1, -7.1] | +0.2 [-1.3, +1.6] |
+| class average | moved for best balanced accuracy | Common wheat | a crop, then the least-sure plant | -2.4 [-4.5, -0.2] | +0.7 [-0.8, +2.3] |
+| class average | moved for best balanced accuracy | Common wheat | least-sure plant every time | +6.0 [+3.1, +8.8] | -1.8 [-3.5, +0.0] |
+| class average | moved for best balanced accuracy | Common wheat | random plant every time | +6.9 [+4.3, +9.6] | +1.7 [+0.1, +3.2] |
+| class average | moved for best balanced accuracy | Sugar beet | least-sure crop, then least-sure weed (needs scanning) | -6.1 [-7.7, -4.6] | +5.9 [+4.0, +7.8] |
+| class average | moved for best balanced accuracy | Sugar beet | a crop, then the least-sure plant | -1.0 [-2.4, +0.4] | +0.1 [-1.6, +1.8] |
+| class average | moved for best balanced accuracy | Sugar beet | least-sure plant every time | +0.4 [-1.4, +2.2] | -3.2 [-4.6, -1.7] |
+| class average | moved for best balanced accuracy | Sugar beet | random plant every time | +6.8 [+5.0, +8.7] | -1.2 [-2.6, +0.2] |
+
 ## 4. Readiness score
 
 `scripts/run_readiness.py` · commit `6c37ba7f33fa` · 2026-12-16T03:06:33+00:00 · embeddings `c42032d5389b`

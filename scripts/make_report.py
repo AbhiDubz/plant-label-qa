@@ -179,6 +179,39 @@ def main() -> int:
                    "median plants looked at": f"{r['50%']:.0f} [{r.median_lo:.0f}, {r.median_hi:.0f}]", "mean": f"{r['mean']:.1f}",
                    "90th percentile": f"{r['90%']:.0f}"} for _, r in sc.iterrows()]), ""]
 
+    # ---------------------------------------------------------------- cut-off
+    CUT_NAMES = {"as_is": "zero (as above)", "matched": "moved to match crop-kill",
+                 "balanced": "moved for best balanced accuracy"}
+    cj = json.loads((R / "cutoff" / "run.json").read_text())["args"]
+    c = crop_order(pd.read_csv(R / "cutoff" / "summary.csv"))
+    md += ["### Follow-up: moving the crop/weed cut-off", "", run_line("cutoff"), "",
+           f"The same trials as above on new seeds, scored after {cj['rounds']} added tags at three "
+           "cut-offs. 'Moved to match crop-kill': each strategy's cut-off is set so that its "
+           f"crop-kill equals that of '{ARM_NAMES['random_balanced']}' at zero. Cut-offs are chosen "
+           f"on {cj['trials']} calibration trials (seed {cj['calibration_seed']}) using true "
+           f"species, and reported on {cj['trials']} other trials (seed {cj['seed']}). The cut-off "
+           "value is a difference in cosine similarity.", ""]
+    rows = []
+    for _, r in c.sort_values(["rule"], kind="stable").iterrows():
+        rows.append({"classifier": RULE_NAMES[r.rule], "crop": r.crop, "strategy": ARM_NAMES[r.arm],
+                     "cut-off": CUT_NAMES[r.cutoff], "cut-off value": f"{r.cutoff_value:+.3f}",
+                     "trials": r.n_trials,
+                     "crop-kill": pct(r.crop_kill_mean, r.crop_kill_lo, r.crop_kill_hi),
+                     "weed-miss": pct(r.weed_miss_mean, r.weed_miss_lo, r.weed_miss_hi)})
+    md += [table(rows), ""]
+    cd = crop_order(pd.read_csv(R / "cutoff" / "paired_diff.csv"))
+    cd = cd[cd.cutoff != "as_is"]
+    md += ["#### Paired differences at the moved cut-offs (same trial, same starting tags)", "",
+           f"Each strategy minus '{ARM_NAMES['random_balanced']}', in percentage points "
+           "(negative = fewer errors).", ""]
+    rows = []
+    for _, r in cd.sort_values(["rule", "cutoff"], ascending=[True, False], kind="stable").iterrows():
+        rows.append({"classifier": RULE_NAMES[r.rule], "cut-off": CUT_NAMES[r.cutoff], "crop": r.crop,
+                     "strategy": ARM_NAMES[r.comparison.split(" - ")[0]],
+                     "crop-kill": pts(r.crop_kill_diff, r.crop_kill_diff_lo, r.crop_kill_diff_hi),
+                     "weed-miss": pts(r.weed_miss_diff, r.weed_miss_diff_lo, r.weed_miss_diff_hi)})
+    md += [table(rows), ""]
+
     # ---------------------------------------------------------------- readiness
     lo = pd.read_csv(R / "readiness" / "leave_one_crop_out.csv")
     md += ["## 4. Readiness score", "", run_line("readiness"), "",

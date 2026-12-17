@@ -40,6 +40,7 @@ Weekend 1 and the demo are built and run on real data. Full tables: `results/RES
 
 - **Baseline:** nearest tag is the default classifier (crop-kill keeps falling with more tags; class average stalls for maize and sugar beet). It was the provisional default when the scripts were written and was kept after the baseline run.
 - **Tag-next:** the crop/weed mix of the tags matters far more than which plant is picked. Least-sure suggestions are almost all weeds; they give small ranking gains and no consistent gain once every other tag is a crop.
+- **Cut-off (tag-next follow-up):** the tag-mix gain is not just a moved cut-off. With the cut-off moved to match crop-kill, random tagging misses many more weeds. The gain is at low crop-kill; the trade-off lines meet at high crop-kill.
 - **Look-alike:** flagged sets are not clearly worse when tags are correct. The check is useful for catching a crop plant mis-tapped as weed.
 - **Readiness:** for nearest tag the score is no better than counting tags; for class average it adds signal.
 - **Missing-weed detector (bonus):** does not work (alerts in every control trial).
@@ -51,6 +52,7 @@ The README uses `docs/demo.jpg` (screenshot) and `docs/demo.mp4` and `docs/demo_
 1. **Embed once.** `scripts/embed_dataset.py` writes `data/embeddings/dinov2-small_v2-agml-hf_224.npz` (`emb` = L2-normalised CLS token, raw `cls` and `patch_mean`, `species`, `paths`, run metadata) plus a `.json` sidecar. The model revision is pinned in `embed.py`. Preprocessing resizes the whole image to 224×224 with no centre crop. Load with `plant_label_qa.embed.load_embeddings`.
 2. **Baseline** (`run_baseline.py`, seed 0): one crop vs the 11 other species; k crop + k weed random tags; `nearest` and `prototype` (shown to readers as "class average") rules; k in 1, 2, 3, 5, 10, 20; 500 trials each.
 3. **Tag-next** (`run_tagnext.py`, seed 606): half the plants held out for scoring; start from 2+2 tags; 10 rounds; five strategies (see `checks/suggest.py`); records crop-kill, weed-miss and AUROC. Seeds 404 and 505 were pilots used while designing the strategies. Do not report from them, and do not redesign against seed 606.
+   **Cut-off follow-up** (`run_cutoff.py`, calibration seed 1010, evaluation seed 1111): the same trials scored at a moved cut-off (matched crop-kill, or best balanced accuracy), chosen on the calibration trials with true species. Do not redesign against seed 1111.
 4. **Look-alike** (`run_lookalike.py`, calibration seed 101, evaluation seed 202) and **mis-tap** (`run_mistap.py`, seed 707).
 5. **Readiness** (`run_readiness.py`, seed 909): leave-one-crop-out linear score; always compare against the "k only" control and report same-size correlations. Seed 303 was the first run, before the control and the "tags + unlabeled" score were added. Do not report from it.
 6. **Missing-weed detector** (`run_novelty.py`, seed 808; 10-tag sensitivity run seed 809).
@@ -90,7 +92,7 @@ src/plant_label_qa/   library code (importable, tested)
   metrics.py          crop-kill, weed-miss, AUROC, bootstrap intervals
   experiments.py      shared trial runner, summaries, run.json writer
   runinfo.py          provenance (commit, hashes, args)
-  checks/             lookalike.py, suggest.py, readiness.py, novelty.py
+  checks/             lookalike.py, suggest.py, cutoff.py, readiness.py, novelty.py
   demo.py             everything the demo shows, computed from a tag set
   webapi.py           request parsing and JSON payloads for the web demo
   server.py           web demo server (Starlette)
@@ -120,7 +122,7 @@ uv run pytest                                                        # tests (no
 uv run python -I scripts/unpack_hf_parquet.py --src data/raw/hf-agml  # parquet -> species folders
 uv run python scripts/check_dataset.py --open-all                    # validate images
 uv run python scripts/embed_dataset.py --dataset-version v2-agml-hf  # embed all images
-uv run python scripts/run_baseline.py                                # then run_tagnext, run_lookalike,
+uv run python scripts/run_baseline.py                                # then run_tagnext, run_cutoff, run_lookalike,
                                                                      # run_mistap, run_readiness, run_novelty
 uv run python scripts/make_report.py                                 # rebuild results/RESULTS.md
 uv run python -m plant_label_qa.server                                # demo at http://127.0.0.1:8765

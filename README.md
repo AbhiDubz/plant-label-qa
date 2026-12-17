@@ -13,7 +13,7 @@ Every number in this README comes from a script in this repo. The full tables, w
 
 ## What I found
 
-1. **Which class you tag matters more than which plant you tag.** Each trial starts from 2 crop and 2 weed tags and adds 10 more. Tagging "the plant the model is least sure about" every time left crop-kill at 35.2% [33.5%, 36.9%] for maize, 53.4% [51.4%, 55.5%] for wheat and 22.0% [20.5%, 23.6%] for sugar beet. Making every other tag a crop gave 12.3% [11.4%, 13.3%], 13.7% [12.6%, 14.8%] and 7.4% [6.7%, 8.1%]. The price is a higher weed-miss rate.
+1. **Which class you tag matters more than which plant you tag.** Each trial starts from 2 crop and 2 weed tags and adds 10 more. Tagging "the plant the model is least sure about" every time left crop-kill at 35.2% [33.5%, 36.9%] for maize, 53.4% [51.4%, 55.5%] for wheat and 22.0% [20.5%, 23.6%] for sugar beet. Making every other tag a crop gave 12.3% [11.4%, 13.3%], 13.7% [12.6%, 14.8%] and 7.4% [6.7%, 8.1%]. The price is a higher weed-miss rate. A follow-up test showed this is not just a moved crop/weed cut-off: with the cut-off moved so that random tagging killed as little crop, random tagging missed more weeds by 14.7 to 32.3 points.
 2. **Least-sure suggestions help a little, and mainly on weeds.** With the nearest-tag classifier they lowered weed-miss by 1.9 to 3.8 points compared with random tagging, and slightly improved how well the model ranks crop above weed. Once every other tag was a crop, they made no consistent difference.
 3. **The look-alike warning does not flag worse tag sets when the tags are correct.** Flagged and unflagged sets differed by a few points, in both directions. It is more useful for catching a mis-tap: when a crop plant was wrongly tagged as weed, the closest crop/weed pair included the wrong tag in 52.4% to 70.4% of cases.
 4. **The readiness score mostly counts tags.** For the nearest-tag classifier it was no better overall than a score built from the number of tags alone. For the class-average classifier it added real signal.
@@ -88,7 +88,31 @@ Nearest-tag classifier, after 10 added tags:
 
 **What the tool should say, given this:** "make every other tag a crop plant" is the practical advice that most reduces the costly error, at the price of more missed weeds. The least-sure list is one way to choose the weed tags, with little evidence that it beats picking weeds at random.
 
-This experiment was redesigned twice after pilot runs (I added the alternating strategies and AUROC after seeing that plain least-sure tagging raised crop-kill). The pilots used seeds 404 and 505. The numbers above come from a run with a fresh seed (606), with the strategies fixed before it ran.
+#### Is that just a moved cut-off?
+
+A plant is called crop when it is more similar to the crop tags than to the weed tags. The mix of crop and weed tags shifts where that cut-off falls, so "every other tag a crop" could look better on crop-kill only because it sits at a different point of the same trade-off. To test this, I reran the trials on new seeds and moved each strategy's cut-off until its crop-kill matched that of "a crop, then a random weed". The cut-offs were chosen on 300 calibration trials per crop and scored on 300 others.
+
+Nearest-tag classifier, after 10 added tags:
+
+| crop | strategy and cut-off | crop-kill | weed-miss |
+|---|---|---|---|
+| Maize | a crop, then a random weed; cut-off unchanged | 11.5% [10.7%, 12.3%] | 20.5% [19.2%, 21.8%] |
+| Maize | random plant every time; cut-off moved to match | 12.0% [10.4%, 13.6%] | 52.8% [50.3%, 55.2%] |
+| Common wheat | a crop, then a random weed; cut-off unchanged | 14.0% [12.8%, 15.2%] | 33.3% [32.3%, 34.4%] |
+| Common wheat | random plant every time; cut-off moved to match | 15.2% [13.4%, 16.9%] | 50.8% [49.1%, 52.4%] |
+| Sugar beet | a crop, then a random weed; cut-off unchanged | 7.2% [6.6%, 7.9%] | 41.2% [39.9%, 42.7%] |
+| Sugar beet | random plant every time; cut-off moved to match | 6.8% [5.9%, 7.7%] | 55.9% [53.8%, 57.9%] |
+
+![Trade-off of each strategy as the cut-off moves](results/figures/cutoff_tradeoff_nearest.png)
+
+- **It is not just the cut-off.** At the same crop-kill, random tagging missed more weeds: by 32.3 points [29.9, 34.9] for maize, 17.5 [15.7, 19.3] for wheat and 14.7 [12.4, 17.0] for sugar beet (paired differences within a trial). With the class-average classifier the gaps were 13.7 [11.8, 15.6], 16.2 [14.2, 18.3] and 8.2 [6.1, 10.1] points.
+- **The advantage is at low crop-kill.** In the chart the lines meet at high crop-kill, and for sugar beet the strategies that take whatever plant comes are slightly lower there.
+- **Least-sure tagging without the crop rule is mixed.** At the matched cut-off, "least-sure plant every time" missed more weeds than "a crop, then a random weed" by 14.2 points [12.3, 16.1] for maize and 17.0 [15.2, 18.9] for wheat, but for sugar beet the difference was 0.6 [-1.6, 2.6].
+- **Moving the cut-off for the best balanced accuracy** left random tagging with more crop-kill: by 12.7 points [10.8, 14.8] for maize, 14.9 [12.7, 17.1] for wheat and 5.8 [4.2, 7.6] for sugar beet, with 2.0 to 4.9 points fewer missed weeds.
+
+These cut-offs were set using the true species of the calibration plants, which a farmer in a field does not have. The test shows what a moved cut-off could do at best, not a setting the tool can offer.
+
+This experiment was redesigned twice after pilot runs (I added the alternating strategies and AUROC after seeing that plain least-sure tagging raised crop-kill). The pilots used seeds 404 and 505. The numbers above come from a run with a fresh seed (606), with the strategies fixed before it ran. The cut-off test was added after seeing those numbers. Its design was fixed before it ran, and it uses seeds that no earlier run used (1010 for calibration, 1111 for the reported trials).
 
 ### 3. Look-alike warning
 
@@ -218,6 +242,7 @@ If you have the official zip instead, unzip it into `data/raw/plant-seedlings/` 
 uv run python scripts/embed_dataset.py --dataset-version v2-agml-hf
 uv run python scripts/run_baseline.py
 uv run python scripts/run_tagnext.py
+uv run python scripts/run_cutoff.py
 uv run python scripts/run_lookalike.py
 uv run python scripts/run_mistap.py
 uv run python scripts/run_readiness.py
@@ -233,7 +258,7 @@ uv run python scripts/make_report.py
 - **A stand-in model.** DINOv2 ViT-S is a small general-purpose model, not a model trained on plants. The conclusions are about this embedding and may not transfer to a production plant model.
 - **Plant size is thrown away.** Every image is resized to 224×224, so a seedling and a larger plant look the same size.
 - **The crop/weed task is synthetic.** "Weed" means the 11 other species, including two other crops. Tags are drawn at random and in equal numbers per class; farmers do neither.
-- **A fixed cut-off.** A plant is called crop when it is more similar to the crop tags than the weed tags. The mix of crop and weed tags shifts where that cut-off falls, which probably drives much of the tag-next result. I did not try to calibrate it.
+- **No cut-off a farmer could set.** A plant is called crop when it is more similar to the crop tags than the weed tags, and the mix of crop and weed tags shifts where that cut-off falls. The cut-off test in section 2 shows this does not explain the tag-next result, but it chose its cut-offs with true species labels. I did not build a way to set the cut-off from the tags alone.
 - **Thresholds are tuned to this dataset.** The look-alike threshold is set per crop from calibration trials on the same images (with different seeds), and the readiness score is tested across only three crops.
 - **Dataset source.** The official download was unreachable, so the images come from a third-party copy whose image count matches V2. I could not compare it file by file with the original.
 - **The demo is untested with real users.**
