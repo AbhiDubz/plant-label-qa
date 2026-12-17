@@ -2,6 +2,12 @@
 
 Checks the quality of few-shot crop/weed examples before a plant classifier runs.
 
+![The demo: tagged plant photos on the left, checks on the tags on the right](docs/demo.jpg)
+
+*One example tag set, not a result from the experiments. Plant photos: Plant Seedlings Dataset, Aarhus University, CC BY-SA 4.0.*
+
+**Watch the demo video:** [narrated](docs/demo_narrated.mp4) (computer-generated voice) or [silent](docs/demo.mp4), both with captions.
+
 **The setting.** Some robotic weeders use a few-shot plant model: a farmer taps a few plants on a tablet, marks each "crop" or "weed", and the model labels every other plant by comparing it with those examples. Nothing is retrained. If the examples ("tags") are poor, the machine kills crop or leaves weeds. This project asks: **can we tell how good the tags are before the machine runs, and tell the farmer what to fix?**
 
 It builds the few-shot classifier on a public seedling dataset, measures its two errors separately, and tests three checks plus one bonus. Some checks worked, some did not, and the results below say which.
@@ -190,13 +196,7 @@ One possible reason is that plants of one species look very different at differe
 
 ## Demo
 
-A tap-to-tag page built for a tablet.
-
-![The demo: tagged plant photos on the left, checks on the tags on the right](docs/demo.jpg)
-
-*One example tag set, not a result from the experiments. Plant photos: Plant Seedlings Dataset, Aarhus University, CC BY-SA 4.0.*
-
-**Watch the demo video:** [narrated](docs/demo_narrated.mp4) (computer-generated voice) or [silent](docs/demo.mp4), both with captions.
+A tap-to-tag page built for a tablet. The screenshot and videos are at the top of this page.
 
 To run it yourself, start the server, then open http://127.0.0.1:8765.
 
@@ -263,9 +263,11 @@ uv run python scripts/make_report.py
 - **Dataset source.** The official download was unreachable, so the images come from a third-party copy whose image count matches V2. I could not compare it file by file with the original.
 - **The demo is untested with real users.**
 
-## Dataset license and citation
+## License and citation
 
-The images are licensed CC BY-SA 4.0. Any use requires citing:
+The code is released under the [MIT License](LICENSE).
+
+The dataset images are licensed CC BY-SA 4.0, and so are the demo screenshot and videos in `docs/`, which show them. Any use requires citing:
 
 > T. M. Giselsson, M. Dyrmann, R. N. Jørgensen, P. K. Jensen, H. S. Midtiby. *A Public Image Database for Benchmark of Plant Seedling Classification Algorithms.* arXiv:1711.05458, 2017.
 

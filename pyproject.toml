@@ -3,6 +3,8 @@ name = "plant-label-qa"
 version = "0.1.0"
 description = "Quality checks for few-shot crop/weed tags before a plant classifier runs."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "matplotlib>=3.11.2",
